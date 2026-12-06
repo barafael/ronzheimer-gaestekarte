@@ -1,3 +1,8 @@
 .surreal-credentials
 __pycache__/
 *.pyc
+
+# SurrealDB-WAL wächst im laufenden Betrieb (Container ronzheimer-surrealdb).
+# Daten-Snapshot: `docker stop ronzheimer-surrealdb` (flusht WAL in sstables),
+# dann `git add -A db && git commit`, danach `docker start ronzheimer-surrealdb`.
+db/ronzheimer.db/wal/
