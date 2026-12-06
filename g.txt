@@ -1,0 +1,562 @@
+2025-01-04 Isabelle Daniel | 
+2025-01-06 Anna Thalhammer | 
+2025-01-08 Michael Bröcker | 
+2025-01-09 Fred Pleitgen | 
+2025-01-11 Andrea Maurer | 
+2025-01-12 Gordon Repinski | 
+2025-01-13 Martin Schmidt | 
+2025-01-14 Mariam Lau | 
+2025-01-15 Helene Bubrowski | 
+2025-01-16 Peter Neumann | 
+2025-01-20 Bojan Pancevski | 
+2025-01-22 Ulf Poschardt | 
+2025-01-23 Annalena Baerbock | 
+2025-01-23 Michael Bröcker | 
+2025-01-27 Daniel Thym | 
+2025-01-29 Veit Medick | 
+2025-01-30 Robin Alexander | 
+2025-02-02 Manuel Ostermann | 
+2025-02-03 Kanzleramtschef Wolfgang Schmidt | 
+2025-02-05 Thomas Jäger | 
+2025-02-07 Fred Pleitgen | 
+2025-02-11 Jasmin Riedl | 
+2025-02-12 Carlo Masala | 
+2025-02-14 Wladimir Klitschko | 
+2025-02-18 Michael Bröcker | 
+2025-02-20 Björn Duphorn | 
+2025-02-21 Benedikt Franke | 
+2025-02-22 Marie Hoffmann | 
+2025-02-23 Markus Lanz | 
+2025-02-25 Angelika Hellemann | 
+2025-02-26 Veit Medick | 
+2025-02-27 Kerstin Münstermann | 
+2025-02-28 Carlo Masala | 
+2025-03-02 Fred Pleitgen | 
+2025-03-03 Peter Neumann | 
+2025-03-06 Bela Anda | 
+2025-03-07 Katrin Eigendorf | 
+2025-03-08 Michael Bröcker | 
+2025-03-11 Angelika Hellemann | 
+2025-03-13 Fred Pleitgen | 
+2025-03-14 Kerstin Münstermann | 
+2025-03-16 Bojan Pancevski (WSJ) | 
+2025-03-17 Dorothea Schupelius | 
+2025-03-20 Sönke Iwersen | 
+2025-03-21 Deniz Yücel | 
+2025-03-24 Michael Bröcker | 
+2025-03-25 Carlo Masala | 
+2025-03-25 Peter Neumann | 
+2025-03-27 Armin Laschet | 
+2025-03-28 Angelika Hellemann | 
+2025-03-29 Bojan Pancevski | 
+2025-04-01 Fred Pleitgen | 
+2025-04-02 Michaela Wiegel | 
+2025-04-04 Peter Altmaier | 
+2025-04-05 Erich Vad | 
+2025-04-06 Susanne Wiegand | 
+2025-04-07 Daniel Stelter | 
+2025-04-08 KT Guttenberg | 
+2025-04-09 Michael Bröcker | 
+2025-04-10 Lars Klingbeil | 
+2025-04-15 Fred Pleitgen | 
+2025-04-17 Claudia Major | 
+2025-04-21 Frederik Schindler | 
+2025-04-22 Manfred Lütz | 
+2025-04-23 Peter Neumann | 
+2025-04-24 Nico Lange | 
+2025-04-25 Juliane Schäuble | 
+2025-04-26 Naomi Seibt | 
+2025-04-28 Michael Bröcker | 
+2025-04-29 Eva Quadbeck | 
+2025-04-30 Gustav Gressel | 
+2025-05-01 Angelika Hellemann | 
+2025-05-02 Peter Neumann | 
+2025-05-04 Martin Debes | 
+2025-05-06 Angelika Hellemann | 
+2025-05-08 Gordon Repinski | 
+2025-05-08 Alexander von Schönburg | 
+2025-05-09 Daniel Thym | 
+2025-05-10 Wolfgang Schmidt | 
+2025-05-10 Friedrich Merz | 
+2025-05-11 Fred Pleitgen | 
+2025-05-14 Wolfgang Ischinger | 
+2025-05-15 Mariam Lau | 
+2025-05-17 Claudia Major | 
+2025-05-18 Johannes Hano | 
+2025-05-19 Manfred Lütz | 
+2025-05-20 Benedikt Franke | 
+2025-05-23 Bojan Pancevski | 
+2025-05-24 Jan Solwyn | 
+2025-05-25 Michael Gritzbach | 
+2025-05-26 Ibrahim Naber | 
+2025-05-27 Andrey Gurkov | 
+2025-05-28 Robin Alexander | 
+2025-05-29 Julian Röpcke | 
+2025-05-30 Noam Petri | 
+2025-05-31 Sönke Iwersen | 
+2025-06-01 Angela Köckritz | 
+2025-06-01 Nico Lange | 
+2025-06-03 Fred Pleitgen | 
+2025-06-04 Daniel Thym | 
+2025-06-04 Roderich Kiesewetter | 
+2025-06-07 Bojan Pancevski | 
+2025-06-08 Rolf Schumann | 
+2025-06-09 Hans von der Burchard | 
+2025-06-10 Fritz Espenlaub | 
+2025-06-12 Wolodymyr Selenskyj | 
+2025-06-13 Ralf Stegner | 
+2025-06-13 Peter Neumann | 
+2025-06-14 Sarah Cohen Fantl | 
+2025-06-15 Danial Ilkhanipour | 
+2025-06-17 Jan Philipp Burgard | 
+2025-06-18 Bijan Djir-Sarai | 
+2025-06-20 Carlo Masala | 
+2025-06-22 Carlo Masala | 
+2025-06-23 Peter Neumann und Bijan Djir-Sarai | 
+2025-06-23 Nico Lange | 
+2025-06-25 Kerstin Münstermann | 
+2025-06-26 Thomas Steinmann | 
+2025-06-27 Angelika Hellemann | 
+2025-06-27 Angelika Hellemann | 
+2025-06-29 Fritz Espenlaub | 
+2025-07-01 Robin Alexander | 
+2025-07-02 Fred Pleitgen | 
+2025-07-03 Michael Bröcker | 
+2025-07-04 Olivia Kortas | 
+2025-07-08 Gilda Sahebi | 
+2025-07-09 Michael Bröcker | 
+2025-07-10 Steffen Schwarzkopf | 
+2025-07-11 Carlo Masala | 
+2025-07-11 Angelika Hellemann | 
+2025-07-13 Wolfgang Bosbach | 
+2025-07-14 Peter Neumann | 
+2025-07-15 Ricarda Lang | 
+2025-07-16 Bojan Pancevski | 
+2025-07-17 Khesrau Behroz | 
+2025-07-18 Michael Bröcker | 
+2025-07-21 Düzen Tekkal | 
+2025-07-22 Philipp Ruch | 
+2025-07-23 Gerrit Seebald | 
+2025-07-24 Vassili Golod | 
+2025-07-25 Sandra Navidi | 
+2025-07-29 Philippa Sigl-Glöckner | 
+2025-07-30 Reza Pahlavi (Sohn des Schahs) | 
+2025-07-31 Rewert Hoffer | 
+2025-07-31 Christoph Wanner | 
+2025-08-02 Georg Ismar | 
+2025-08-04 Nico Lange | 
+2025-08-05 Holger Schäfer | 
+2025-08-06 Kerstin Münstermann | 
+2025-08-06 Ken Weinstein | 
+2025-08-07 Fred Pleitgen | 
+2025-08-10 Bojan Pancevski | 
+2025-08-13 Michael Bröcker | 
+2025-08-17 Fred Pleitgen | 
+2025-08-18 Stefanie Bolzen | 
+2025-08-20 Peter Rough | 
+2025-08-21 Claudia Major | 
+2025-08-22 Bojan Pancevski | 
+2025-08-23 Torsten Heinrich | 
+2025-08-25 Michael Bröcker | 
+2025-08-26 Angelika Hellemann | 
+2025-08-27 Frank Urbaniok | 
+2025-08-28 Wilhelmine Stenglin | 
+2025-08-29 Kai Diekmann | 
+2025-08-30 Korbinian Frenzel | 
+2025-08-31 Moritz Schularick | 
+2025-09-02 Florian Flade | 
+2025-09-03 Maurice Höfgen | 
+2025-09-04 Kerstin Münstermann | 
+2025-09-05 Nico Lange | 
+2025-09-07 Tobias Scholz | 
+2025-09-08 Michaela Wiegel | 
+2025-09-09 Peter Neumann | 
+2025-09-10 Wolfram Weimer | 
+2025-09-11 Gustav Gressel | 
+2025-09-11 Armin Petschner-Multari | 
+2025-09-13 Jörg Sartor | 
+2025-09-15 Michael Bröcker | 
+2025-09-16 Polens Präsident Karol Nawrocki | 
+2025-09-17 Fred Pleitgen | 
+2025-09-18 Annett Meiritz | 
+2025-09-19 Georg Restle | 
+2025-09-20 Julian Röpcke | 
+2025-09-21 Filipp Piatov | 
+2025-09-22 Ferdinand Gehringer | 
+2025-09-23 Roman Lehberger | 
+2025-09-24 Florence Gaub | 
+2025-09-25 Sonja Álvarez | 
+2025-09-26 Julie Kurz | 
+2025-09-27 Daniel Stelter | 
+2025-09-28 Michael Schöllhorn | 
+2025-09-29 Daniel Thym | 
+2025-09-30 Peter Neumann | 
+2025-10-02 Carlo Masala | 
+2025-10-03 Ahmad Mansour | 
+2025-10-04 Angelika Hellemann | 
+2025-10-05 Oliver Pocher | 
+2025-10-07 Johann Wadephul | 
+2025-10-08 Michaela Wiegel | 
+2025-10-09 Michael Bröcker | 
+2025-10-11 Mathias Döpfner | 
+2025-10-12 Georg Mascolo & Katja Gloger | 
+2025-10-14 Jan Philipp Burgard | 
+2025-10-15 Helene Bubrowski | 
+2025-10-16 Peter Tauber | 
+2025-10-17 Andrey Gurkov | 
+2025-10-19 Jan-Henrik Dobers | 
+2025-10-20 Andrij Melnyk | 
+2025-10-21 Robin Alexander | 
+2025-10-22 Eva Quadbeck | 
+2025-10-23 Karl-Theodor zu Guttenberg | 
+2025-10-24 Bojan Pancevski | 
+2025-10-25 Ricarda Lang | 
+2025-10-26 Ulrike Döpfner | 
+2025-10-27 Florian Flade | 
+2025-10-28 Ibrahim Naber | 
+2025-10-29 Stephan Grünewald | 
+2025-10-30 Jürgen Kerner (IG Metall) | 
+2025-10-31 Peter Rough | 
+2025-11-01 Susanne Käss | 
+2025-11-02 Peter Neumann | 
+2025-11-04 Wladimir Klitschko | 
+2025-11-05 Daniel Thym | 
+2025-11-07 Annett Meiritz | 
+2025-11-08 Aladin El-Mafaalani | 
+2025-11-09 Thilo Mischke | 
+2025-11-10 Justus Bender | 
+2025-11-12 Sebastian Kurz | 
+2025-11-13 Julie Kurz | 
+2025-11-14 Jan Philipp Burgard | 
+2025-11-15 Michael Bröcker | 
+2025-11-16 Christian Putsch | 
+2025-11-17 Gordon Repinski | 
+2025-11-18 Andreas Peichl | 
+2025-11-19 Julian Röpcke | 
+2025-11-20 Veit Medick | 
+2025-11-22 Ferdinand von Schirach | 
+2025-11-23 Sandra Maischberger | 
+2025-11-24 Fred Pleitgen | 
+2025-11-25 Gustav Gressel | 
+2025-11-26 Helene Bubrowski | 
+2025-11-27 Florian Flade | 
+2025-11-28 Juliane Schäuble | 
+2025-11-29 Claudia Major & Carlo Masala | 
+2025-11-30 Julia Friedrichs | 
+2025-12-02 Frederik Schindler | 
+2025-12-05 Gabor Steingart | 
+2025-12-06 Kerstin Münstermann | 
+2025-12-08 Benedikt Franke | 
+2025-12-10 Peter Neumann | 
+2025-12-11 Franz-Stefan Gady | 
+2025-12-12 Anna Clauß | 
+2025-12-13 Cathryn Clüver Ashbrook | 
+2025-12-14 Jerome Evans | 
+2025-12-15 Pauline von Pezold | 
+2025-12-16 Fred Pleitgen | 
+2025-12-17 Wolfgang Schmidt | 
+2025-12-19 Michael Bröcker | 
+2025-12-21 Jakob Augstein | 
+2025-12-22 Gudrun Engel | 
+2025-12-24 Giovanni di Lorenzo | 
+2025-12-27 Micky Beisenherz | 
+2025-12-28 Leonid Wolkow | 
+2025-12-30 Julian Röpcke | 
+2025-12-31 Peter Neumann | 
+2026-01-02 Düzen Tekkal | 
+2026-01-03 Bijan Djir-Sarai | 
+2026-01-03 Peter Neumann | 
+2026-01-04 Holger Stark | 
+2026-01-06 Tobias Käufer | 
+2026-01-07 Claudia Major | 
+2026-01-08 Axel Lier | 
+2026-01-09 Annett Meiritz | 
+2026-01-12 Michael Bröcker | 
+2026-01-13 Torsten Heinrich | 
+2026-01-13 Natalie Amiri | 
+2026-01-15 Juliane Schäuble | 
+2026-01-15 Fred Pleitgen | 
+2026-01-17 Hendrik Wieduwilt | 
+2026-01-19 Wolfgang Schmidt | 
+2026-01-20 Rebecca Barth | 
+2026-01-22 Peter Rough | 
+2026-01-23 Mariam Lau | 
+2026-01-24 Ralf Fücks | 
+2026-01-25 Sönke Neitzel | 
+2026-01-26 Tim Röhn | 
+2026-01-27 Florian Flade | 
+2026-01-28 Katrin Eigendorf | 
+2026-01-30 Veronika Grimm | 
+2026-01-31 Melanie Amann | 
+2026-02-01 Johannes Volkmann | 
+2026-02-02 Julius van de Laar | 
+2026-02-03 Anne McElvoy | 
+2026-02-04 Christian Odendahl | 
+2026-02-05 Annika Leister | 
+2026-02-06 Ruben Mawick | 
+2026-02-07 Felix Banaszak | 
+2026-02-08 Lars Petersen | 
+2026-02-09 Julian Röpcke | 
+2026-02-10 Jana Hensel | 
+2026-02-12 Thomas Kehl | 
+2026-02-13 Franz-Stefan Gady | 
+2026-02-14 Matthias Strohn | 
+2026-02-16 Philippa Sigl-Glöckner | 
+2026-02-17 Martin Debes | 
+2026-02-18 Kristina Schröder | 
+2026-02-19 Bojan Pancevski | 
+2026-02-20 Gerhard Schindler | 
+2026-02-21 Georg Mascolo & Katja Gloger | 
+2026-02-22 Josef Braml | 
+2026-02-23 Roderich Kiesewetter | 
+2026-02-25 Julius van de Laar | 
+2026-02-26 Janka Oertel | 
+2026-02-27 Peter Neumann | 
+2026-02-28 Michel Friedman | 
+2026-02-28 Peter Neumann | 
+2026-03-02 Julian Röpcke & Bijan Djir-Sarai | 
+2026-03-04 Stefanie Bolzen | 
+2026-03-05 Bodo Ramelow | 
+2026-03-06 Hasnain Kazim | 
+2026-03-07 Carlo Masala | 
+2026-03-08 Michel Abdollahi | 
+2026-03-10 Eva Quadbeck | 
+2026-03-11 Moritz Schularick | 
+2026-03-12 Torsten Heinrich | 
+2026-03-13 Annett Meiritz | 
+2026-03-14 Fred Pleitgen | 
+2026-03-16 Bojan Pancevski | 
+2026-03-17 Daniel Thym | 
+2026-03-18 Norbert Röttgen | 
+2026-03-19 Daniel Stelter | 
+2026-03-20 Claudia Major | 
+2026-03-21 Angelika Hellemann | 
+2026-03-22 René Pfister | 
+2026-03-24 Daniel Sturm | 
+2026-03-25 Susanne Petersohn | 
+2026-03-26 Nico Lange | 
+2026-03-27 Michael Bröcker | 
+2026-03-28 Sarah Tacke | 
+2026-03-29 Julia Jäkel | 
+2026-03-31 Ahmad Mansour | 
+2026-04-01 Torsten Heinrich | 
+2026-04-02 Wolfgang Schmidt | 
+2026-04-04 Nicholas Potter | 
+2026-04-05 Peter Neumann | 
+2026-04-06 Annika Leister | 
+2026-04-07 Torsten Heinrich | 
+2026-04-08 Nico Lange | 
+2026-04-09 Bijan Djir-Sarai | 
+2026-04-10 Jana Puglierin | 
+2026-04-11 Daniel Hegedüs | 
+2026-04-12 Susanne Wiegand | 
+2026-04-14 Veit Medick | 
+2026-04-15 Constanze Stelzenmüller | 
+2026-04-16 Klaus Brinkbäumer | 
+2026-04-17 Jan Beckers | 
+2026-04-18 Bojan Pancevski (1/2) | 
+2026-04-19 Bojan Pancevski (2/2) | 
+2026-04-21 Kerstin Münstermann | 
+2026-04-23 Hendrik Wieduwilt | 
+2026-04-24 Karl-Theodor zu Guttenberg | 
+2026-04-25 Gerhard Conrad (1/2) | 
+2026-04-26 Gerhard Conrad (2/2) | 
+2026-04-26 Helge Fuhst | 
+2026-04-28 Nikolaus Blome | 
+2026-04-29 Peter Neumann | 
+2026-04-30 Annette Dittert | 
+2026-05-01 Peter Altmaier | 
+2026-05-03 Nico Lange | 
+2026-05-05 Sabine Adler | 
+2026-05-07 Wladimir Klitschko | 
+2026-05-08 Golineh Atai | 
+2026-05-09 Filipp Piatov | 
+2026-05-09 Katja Hoyer | 
+2026-05-09 Fred Pleitgen | 
+2026-05-11 Ruud Koopmans | 
+2026-05-12 Peter Matuschek | 
+2026-05-13 Béla Anda | 
+2026-05-14 Torsten Heinrich | 
+2026-05-15 Anne-Marie Großmann | 
+2026-05-16 Marina Rudyak | 
+2026-05-17 Denis Trubetskoy | 
+2026-05-18 Jan Fleischhauer | 
+2026-05-19 Andrey Gurkov | 
+2026-05-20 Lars-Hendrik Röller (Ex-Merkel-Berater) | 
+2026-05-21 Peter Neumann | 
+2026-05-22 Melanie Amann | 
+2026-05-23 Rüdiger von Fritsch (1/2) | 
+2026-05-23 Götz Aly | 
+2026-05-24 Rüdiger von Fritsch (2/2) | 
+2026-05-26 Gregor Peter Schmitz | 
+2026-05-27 Annett Meiritz | 
+2026-05-28 Daniel Sturm | 
+2026-05-29 Hanna Notte | 
+2026-05-31 Martin Greive | 
+2026-06-01 Bojan Pancevski | 
+2026-06-02 Philipp Raasch | 
+2026-06-03 Martin Debes | 
+2026-06-04 Güner Balci | 
+2026-06-05 Sabine Adler | 
+2026-06-06 Marcel Fratzscher | 
+2026-06-06 Irina Scherbakowa | 
+2026-06-07 Jochen Bittner | 
+2026-06-09 Natalie Amiri | 
+2026-06-10 Fred Göcken | 
+2026-06-11 Sigmar Gabriel | 
+2026-06-12 Ulf Poschardt | 
+2026-06-13 Peer Steinbrück (1/2) | 
+2026-06-14 Peer Steinbrück (2/2) | 
+2026-06-15 Hans-Joachim Watzke | 
+2026-06-16 Constanze Stelzenmüller | 
+2026-06-17 Torsten Heinrich | 
+2026-06-18 Julia Löhr | 
+2026-06-19 Fred Pleitgen | 
+2026-06-20 Anne Brorhilker | 
+2026-06-20 Martin Schulze Wessel | 
+2026-06-21 Jan Josef Liefers | 
+2026-06-23 Yasmin Fahimi | 
+2026-06-24 Pascal Reddig | 
+2026-06-26 Andreas Rödder | 
+2026-06-27 Gesine Dornblüth | 
+2026-06-28 Rainer Esser | 
+2026-06-30 Jochen Sengpiehl | 
+2026-07-01 Reiner Holznagel | 
+2026-07-02 Florian Flade | 
+2026-07-03 Martin Greive | 
+2026-07-04 Dagmar Rosenfeld | 
+2026-07-04 Dominik Geppert | 
+2026-07-05 Julie Kurz | 
+2026-07-07 Claudia Major | 
+2026-07-08 Julia Becker | 
+2026-07-09 Nico Lange | 
+2026-07-10 Felix Zimmermann | 
+2026-07-11 Mirko Drotschmann (MrWissen2go) | 
+2026-07-12 Markus Frohnmaier | 
+2026-07-14 Peter Neumann | 
+2026-07-16 Tim Kruithoff | 
+2026-07-17 Justus Bender | 
+2026-07-17 Jens Spahn | 
+2026-07-19 Kerstin Münstermann | 
+2026-07-19 Werner Plumpe | 
+2026-07-21 Bastian Brauns | 
+2026-07-22 Matthias Gebauer | 
+2026-07-23 Alisha Mendgen | 
+2026-07-24 Sander Tordoir | 
+2026-07-25 Sabine Adler (1/2) | 
+2026-07-26 Sabine Adler (2/2) | 
+2026-07-26 Peter Neumann | 
+2026-07-28 Ahmad Mansour | 
+2026-07-29 Tugay Saraç | 
+2026-07-30 Michael Bröcker | 
+2026-07-31 Jeff Rathke | 
+2026-08-01 Gerald Knaus | 
+2026-08-01 Claudia Weber | 
+2026-08-02 Alexander Graf Lambsdorff | 
+2026-08-04 Tim Röhn | 
+2026-08-05 Eckart Lohse | 
+2026-08-05 Peter Neumann | 
+2026-08-07 Hanna Notte | 
+2026-08-08 Philip Mollenkott | 
+2026-08-09 Steffen Kampeter | 
+2026-08-11 Katja Hoyer | 
+2026-08-12 Fred Pleitgen | 
+2026-08-14 Jörg Kachelmann | 
+2026-08-15 Jan „Monchi“ Gorkow (1/2) | 
+2026-08-16 Matthias Strohn | 
+2026-08-18 Annette Dittert | 
+2026-08-19 Johannes Volkmann | 
+2026-08-20 Andrea Maurer | 
+2026-08-21 Andrey Gurkov | 
+2026-08-23 Angelika Hellemann | 
+2026-08-25 Janina Mütze | 
+2026-08-26 Torsten Heinrich | 
+2026-08-27 Liana Fix | 
+2026-08-28 Simon Jäger | 
+2026-08-31 Alexander Stubb | 
+2026-09-01 Stefan Thumann | 
+2026-09-01 Wolfgang Schmidt | 
+2026-09-03 Ralf Fücks | 
+2026-09-04 Sarah Tacke | 
+2026-09-05 Alastair Campbell | 
+2026-09-07 Michael Bröcker, Filipp Piatov und Paul Ronzheimer | 
+2026-09-08 Dagmar Rosenfeld | 
+2026-09-09 Johann Wadephul | 
+2026-09-10 Manfred Lütz | 
+2026-09-11 Annika Leister | 
+2026-09-12 Wolfgang Ischinger | 
+2026-09-15 Constanze Stelzenmüller | 
+2026-09-16 Roland Koch | 
+2026-09-17 Michael Bröcker | 
+2026-09-18 Marie-Astrid Langer | 
+2026-09-19 Christoph Werner (dm-Chef) | 
+2026-09-20 Ex-BND-Chef Gerhard Schindler | 
+2026-09-21 Paul Ronzheimer, Daniel Sturm und Filipp Piatov | 
+2026-09-22 Ahmad Mansour | 
+2026-09-23 Sabine Adler | 
+2026-09-24 Karina Mößbauer | 
+2026-09-25 Julia Löhr | 
+2026-09-26 Sascha Chaimowicz | 
+2026-09-26 Norbert Frei | 
+2026-09-27 Johannes Winkel | 
+2026-09-29 Anke Myrrhe | 
+2026-09-30 Peter Matuschek | 
+2026-10-01 Peter Neumann | 
+2026-10-02 Michael Thumann | 
+2026-10-03 Maxim Biller | 
+2026-10-04 Maxim Biller | 
+2026-10-05 Katherina Reiche | 
+2026-10-06 Carlo Masala | 
+2026-10-06 Florian Flade | 
+2026-10-08 Kerstin Münstermann | 
+2026-10-10 René Pfister | 
+2026-10-10 Dominik Geppert | 
+2026-10-11 Dmytro Kuleba | 
+2026-10-13 Angelika Hellemann | 
+2026-10-14 Michael Bröcker | 
+2026-10-15 Kristina Kausch | 
+2026-10-17 Evan Gershkovich (1/2) | 
+2026-10-18 Evan Gershkovich (2/2) | 
+2026-10-18 Evan Gershkovich (2/2) | 
+2026-10-20 Michaela Wiegel | 
+2026-10-21 Florian Hager (ARD-Chef) | 
+2026-10-22 Petr Pavel | 
+2026-10-23 Bojan Pancevski | 
+2026-10-24 Richard David Precht (1/2) | 
+2026-10-25 Richard David Precht (2/2) | 
+2026-10-27 Hans-Werner Sinn | 
+2026-10-29 Anna Sauerbrey | 
+2026-10-30 Christoph Hickmann | 
+2026-10-31 Sascha Lobo | 
+2026-11-01 Markus Lanz | 
+2026-11-03 Désirée Schrade | 
+2026-11-04 Annett Meiritz, Paul Ronzheimer & Filipp Piatov | 
+2026-11-05 Hardy Ostry | 
+2026-11-06 Gregor Gysi | 
+2026-11-07 Gerald Hüther (1/2 | 
+2026-11-07 Linda von Keyserlingk | 
+2026-11-08 Gerald Hüther (2/2) | 
+2026-11-10 Fred Pleitgen | 
+2026-11-11 Karl-Theodor zu Guttenberg | 
+2026-11-12 Maja Göpel | 
+2026-11-13 Marie-Astrid Langer | 
+2026-11-15 Jürgen Kaube (FAZ-Herausgeber) | 
+2026-11-17 Martin Greive | 
+2026-11-18 Rebecca Barth | 
+2026-11-19 Claudia Major | 
+2026-11-20 Hanna Notte | 
+2026-11-21 Mariam Lau | 
+2026-11-21 Viktor Krieger | 
+2026-11-22 General Christoph Huber | 
+2026-11-24 Luisa Neubauer | 
+2026-11-26 Pauline von Pezold | 
+2026-11-27 Christian Angermayer | 
+2026-11-28 Arndt Freytag von Loringhoven (1/2) | 
+2026-11-29 Arndt Freytag von Loringhoven (2/2) | 
+2026-12-01 Ulrich Wickert | 
+2026-12-02 Florian Schroeder | 
+2026-12-03 Radosław Sikorski | 
+2026-12-04 Margarete Klein | 
+2026-12-05 Robert Habeck (1/2) | 
+2026-12-05 Michael Wolffsohn | 
+2026-12-06 Robert Habeck (2/2) | 
