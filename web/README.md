@@ -96,8 +96,9 @@ PUBLIC_URL=/ronzheimer-gaestekarte/ web/build.sh
 Die Einordnung ist keine Vermessung, sondern eine mit Quellen belegte Einschätzung. `0` heißt
 Mitte, `NONE` heißt „nicht belegbar“ — fehlende Werte werden nie als 0 gelesen. Nur 24 der 307
 Gäste haben alle drei Achsen und stehen deshalb im 3D-Raum; alle anderen sind über Suche, Filter
-und die Liste unter dem Diagramm erreichbar. Die vierte (außenpolitische) Achse ist im Schema
-angelegt, in Runde 1 aber noch nicht vergeben.
+und die Liste unter dem Diagramm erreichbar. Außen- und Sicherheitspolitik ist keine eigene Achse:
+Sie ist ein Faktor, der in die drei Achsen einfließt, wo er für sie aussagekräftig ist. In Runde 1
+blieb sie weitgehend außen vor.
 
 ## Lizenzen
 

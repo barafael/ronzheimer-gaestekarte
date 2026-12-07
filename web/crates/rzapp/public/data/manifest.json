@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "c155788b1e23546d",
+ "version": "324bbf024ab756f5",
  "load": [
   "schema.surql",
   "data/person.surql",
@@ -11,7 +11,7 @@
  "files": [
   {
    "path": "schema.surql",
-   "bytes": 5832
+   "bytes": 5642
   },
   {
    "path": "data/person.surql",

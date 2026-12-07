@@ -151,12 +151,14 @@ fn About() -> impl IntoView {
             <p>"Jede Achse läuft von −2 bis +2. 0 ist die Mitte; "<code>"NONE"</code>" heißt, dass sich die Position nicht belegen ließ."</p>
             <ul class="axis-help wide">
                 <li><b>"Links ↔ Rechts"</b>" — wirtschafts- und gesellschaftspolitische Gesamtposition, −2 links, +2 rechts."</li>
-                <li><b>"Liberal ↔ Autoritär"</b>" — −2 liberal, +2 autoritär bzw. ordnungsorientiert; Außenpolitik fließt ein, wo sie passt."</li>
+                <li><b>"Liberal ↔ Autoritär"</b>" — −2 liberal, +2 autoritär bzw. ordnungsorientiert."</li>
                 <li><b>"Kollektivistisch ↔ Individualistisch"</b>" — −2 kollektivistisch, +2 individualistisch, vor allem Wirtschaft und Soziales."</li>
             </ul>
             <p class="small muted">
-                "Eine vierte, außenpolitische Achse ist im Schema angelegt, aber in der ersten Recherche-Runde noch nicht "
-                "vergeben. Sie erscheint deshalb hier nicht."
+                "Außen- und Sicherheitspolitik ist keine eigene Achse. Sie ist ein Faktor, der in die drei Achsen "
+                "einfließt, wo er für die Einordnung aussagekräftig ist: Wer etwa Bündnisse und Völkerrecht "
+                "grundsätzlich infrage stellt, kann auf der liberal–autoritären Achse anders liegen als jemand, "
+                "der Menschenrechte und multilaterale Institutionen betont."
             </p>
             <p>
                 "Die drei Achsen sind empirisch gekoppelt. Bei den 24 vollständig eingeordneten Gästen korrelieren "
@@ -190,7 +192,7 @@ fn About() -> impl IntoView {
             <ul>
                 <li>"Nur 24 der 307 Gäste haben alle drei Achsen. Nur sie erscheinen im 3D-Raum; alle anderen sind über Suche, Filter und die Liste unter dem Diagramm erreichbar."</li>
                 <li>"Fehlende Werte werden nicht als 0 behandelt. Die Option „Unvollständige bei 0 einblenden“ ist ausdrücklich als Krücke markiert (hohle Punkte)."</li>
-                <li>"Die Außenpolitik-Achse ist noch leer; die zweite Recherche-Runde ist im Datenstand noch nicht importiert."</li>
+                <li>"Außenpolitik ist keine eigene Achse, sondern ein Faktor für die drei Achsen. In der ersten Recherche-Runde blieb sie weitgehend außen vor; die zweite Runde ist im Datenstand noch nicht importiert."</li>
                 <li>"Ein Podcast-Gast zu sein, heißt nicht, dass jemand zu jedem Thema spricht. Die Achsen fassen zusammen, was öffentlich belegt ist."</li>
             </ul>
 

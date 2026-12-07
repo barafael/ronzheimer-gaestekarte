@@ -60,8 +60,8 @@ for i in range(1, 11):
 
 
 def status_of(g):
-    n = sum(g.get(k) is not None for k in ('lr', 'ki', 'la', 'ap'))
-    return 'eingeordnet' if n == 4 else ('teilweise' if n else 'n.e.')
+    n = sum(g.get(k) is not None for k in ('lr', 'ki', 'la'))
+    return 'eingeordnet' if n == 3 else ('teilweise' if n else 'n.e.')
 
 
 def nn(d):
@@ -85,13 +85,12 @@ for g in r1:
     persons[pid] = g
     p = {
         'name': name, 'identity': opt(g.get('identity')), 'identity_uncertain': bool(g.get('identity_uncertain')),
-        'affiliation': opt(g.get('affiliation')), 'lr': g.get('lr'), 'ki': g.get('ki'), 'la': g.get('la'), 'ap': None,
+        'affiliation': opt(g.get('affiliation')), 'lr': g.get('lr'), 'ki': g.get('ki'), 'la': g.get('la'),
         'confidence': opt(g.get('confidence')), 'current_round': 'web_r1', 'researched': bool(g.get('sources')),
     }
-    # Runde 1 hatte noch drei Achsen: Status bezieht sich auf die vier Achsen von jetzt an
     p['status'] = status_of(p)
     stmts.append(f"UPSERT type::record('person', {json.dumps(pid)}) CONTENT {json.dumps(nn(p), ensure_ascii=False)};")
-    a = {k: p[k] for k in ('lr', 'ki', 'la', 'ap', 'confidence', 'identity', 'identity_uncertain', 'affiliation')}
+    a = {k: p[k] for k in ('lr', 'ki', 'la', 'confidence', 'identity', 'identity_uncertain', 'affiliation')}
     a.update({'round': 'web_r1', 'status': g.get('status') or p['status'], 'evidence': opt(g.get('evidence')),
               'note': opt(g.get('note')), 'sources': g.get('sources') or []})
     rec = f"type::record('person', {json.dumps(pid)})"

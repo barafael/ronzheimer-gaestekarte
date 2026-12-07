@@ -13,7 +13,9 @@ R = os.path.join(HERE, 'research')
 TOPICS = {'ukraine_russland', 'usa_trump', 'nato_bundeswehr', 'israel_nahost', 'china', 'eu_integration', 'migration',
           'innere_sicherheit', 'buergerrechte', 'sozialstaat', 'steuern_finanzen', 'wirtschaft_markt', 'klima_energie',
           'gesellschaft_identitaet', 'afd_brandmauer', 'sonstiges'}
-AXES = ('lr', 'ki', 'la', 'ap')
+# Außen- und Sicherheitspolitik ist keine eigene Achse, sondern fließt als Faktor in diese
+# drei Achsen ein. Stances zu Außenpolitik bleiben ohne Achsenwert, wenn sie sich nicht zuordnen lassen.
+AXES = ('lr', 'ki', 'la')
 CONF = {'hoch', 'mittel', 'niedrig'}
 
 
@@ -56,7 +58,7 @@ for i in range(1, 11):
         if any(r.get(a) is not None for a in AXES) and not sources:
             problems.append(f'{name}: Achsenwerte ohne Quelle')
         nvals = sum(r.get(a) is not None for a in AXES)
-        status = 'eingeordnet' if nvals == 4 else ('teilweise' if nvals else 'n.e.')
+        status = 'eingeordnet' if nvals == len(AXES) else ('teilweise' if nvals else 'n.e.')
         note = r.get('note') or ''
         if r.get('verified'):
             note = (note + ' | Geprüft: ' + '; '.join(map(str, r['verified']))).strip(' |')
@@ -98,7 +100,7 @@ print('Importiert: Batches', done, '| Stances:', n_stances)
 print(query("""RETURN {
   status: (SELECT status, count() AS n FROM person GROUP BY status),
   runde: (SELECT current_round, count() AS n FROM person GROUP BY current_round),
-  mit_ap: count(SELECT id FROM person WHERE ap != NONE),
+  mit_achsen: count(SELECT id FROM person WHERE lr != NONE OR ki != NONE OR la != NONE),
   stances: count(SELECT id FROM stance)
 };"""))
 print('Probleme:', problems or 'keine')
