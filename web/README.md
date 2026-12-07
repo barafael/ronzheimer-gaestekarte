@@ -82,6 +82,15 @@ web/build.sh                  # -> web/crates/rzapp/dist/
 braucht `Cross-Origin-Opener-Policy`/`Cross-Origin-Embedder-Policy` **nicht**, weil SurrealDB hier
 ohne Threads und ohne SharedArrayBuffer läuft.
 
+Für eine Projektseite unter `/<repo>/` den Pfad beim Bauen mitgeben:
+
+```bash
+PUBLIC_URL=/ronzheimer-gaestekarte/ web/build.sh
+```
+
+`.github/workflows/pages.yml` erledigt das automatisch und veröffentlicht bei jedem Push auf
+`main`.
+
 ## Daten und Deutung
 
 Die Einordnung ist keine Vermessung, sondern eine mit Quellen belegte Einschätzung. `0` heißt

@@ -158,6 +158,15 @@ fn About() -> impl IntoView {
                 "Eine vierte, außenpolitische Achse ist im Schema angelegt, aber in der ersten Recherche-Runde noch nicht "
                 "vergeben. Sie erscheint deshalb hier nicht."
             </p>
+            <p>
+                "Die drei Achsen sind empirisch gekoppelt. Bei den 24 vollständig eingeordneten Gästen korrelieren "
+                "links–rechts und liberal–autoritär mit r = 0,82, links–rechts und kollektivistisch–individualistisch "
+                "mit r = 0,71, die beiden übrigen mit r = 0,65. Die erste Hauptkomponente erklärt 82 % der Varianz und "
+                "liegt fast genau auf der Diagonalen. Die sichtbare Diagonale in der Punktwolke ist deshalb kein "
+                "Darstellungsfehler: Rechte Einordnungen gehen in dieser Runde häufig mit autoritären und "
+                "individualistischen Einordnungen einher — und umgekehrt. Wer die Achsen unabhängig auswerten will, "
+                "kann das im Notizbuch tun."
+            </p>
 
             <h2>"Wie die Einordnung entsteht"</h2>
             <p>

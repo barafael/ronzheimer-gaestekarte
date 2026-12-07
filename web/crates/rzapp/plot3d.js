@@ -28,9 +28,9 @@
       tickvals: [-2, -1, 0, 1, 2],
       ticktext: [low + " −2", "−1", "0", "+1", "+2 " + high],
       tickfont: { size: 10, color: "#94a3b8" },
-      gridcolor: "#223049",
-      zerolinecolor: "#3b4d6b",
-      zerolinewidth: 2,
+      gridcolor: "#263650",
+      zerolinecolor: "#7c8db5",
+      zerolinewidth: 2.5,
       showbackground: true,
       backgroundcolor: "rgba(17,26,43,0.55)",
       showspikes: false,
@@ -65,6 +65,29 @@
       }];
     }
     return l;
+  }
+
+  // The three coordinate planes at x, y or z = 0. They are deliberately faint so the points stay
+  // readable, but they make the octants visible from every camera angle.
+  function zeroPlanes() {
+    const lo = -2.3, hi = 2.3;
+    const plane = (name, arg) => ({
+      type: "surface",
+      name: name,
+      x: arg.x, y: arg.y, z: arg.z,
+      surfacecolor: [[0, 0], [0, 0]],
+      colorscale: [[0, "rgba(148,163,184,0.9)"], [1, "rgba(148,163,184,0.9)"]],
+      cmin: 0, cmax: 1,
+      showscale: false,
+      opacity: 0.075,
+      hoverinfo: "skip",
+      showlegend: false,
+    });
+    return [
+      plane("x = 0", { x: [[0, 0], [0, 0]], y: [[lo, hi], [lo, hi]], z: [[lo, lo], [hi, hi]] }),
+      plane("y = 0", { x: [[lo, hi], [lo, hi]], y: [[0, 0], [0, 0]], z: [[lo, lo], [hi, hi]] }),
+      plane("z = 0", { x: [[lo, hi], [lo, hi]], y: [[lo, lo], [hi, hi]], z: [[0, 0], [0, 0]] }),
+    ];
   }
 
   window.rzCloudRender = function (pointsJson, optsJson) {
@@ -106,7 +129,8 @@
       name: "Gäste",
     };
 
-    const data = [trace];
+    const data = zeroPlanes();
+    data.push(trace);
     const sel = opts.selected && points.find((p) => p.id === opts.selected);
     if (sel) {
       const j = opts.jitter ? 0.13 : 0;
@@ -138,8 +162,9 @@
       });
       el.on("plotly_click", (ev) => {
         if (!ev.points || !ev.points.length) return;
-        if (ev.points[0].curveNumber !== 0) return;
-        const i = ev.points[0].pointNumber;
+        const pt = ev.points[0];
+        if (!pt.data || pt.data.name !== "Gäste") return;
+        const i = pt.pointNumber;
         const id = (el.__rzIds || [])[i];
         if (id && window.rzOnSelect) window.rzOnSelect(id);
       });
