@@ -1,0 +1,4 @@
+# Zielverzeichnis von trunk; nicht einchecken.
+/target
+/dist
+crates/rzapp/dist

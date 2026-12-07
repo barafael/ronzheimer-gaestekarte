@@ -1,0 +1,207 @@
+//! Die Ronzheimer-Gästekarte. Eine statische, clientseitige Seite: der Korpus läuft als SurrealDB
+//! (WebAssembly) in einem Web-Worker (crates/rzworker); diese Krate ist die Leptos-Oberfläche.
+//! Aufgebaut nach dem Omdurman-Archiv und dem bavovniatko-Knowledge-Base-Explorer.
+
+mod data;
+mod dossier;
+mod kb;
+mod notebook;
+mod person;
+mod router;
+mod ui;
+mod viewer;
+
+use leptos::prelude::*;
+use wasm_bindgen::prelude::*;
+
+use kb::{Kb, Status};
+use notebook::Notebook as NotebookPage;
+use person::PersonPage;
+use router::{Route, Router, href};
+use viewer::Viewer as CloudPage;
+
+/// Die aktuell angeklickte Person; `plot3d.js` setzt sie über `window.rzOnSelect`.
+#[derive(Clone, Copy)]
+pub struct Selection(pub RwSignal<Option<String>>);
+
+fn main() {
+    console_error_panic_hook::set_once();
+    leptos::mount::mount_to_body(App);
+}
+
+fn install_select_callback(selected: RwSignal<Option<String>>) {
+    let cb = Closure::<dyn FnMut(String)>::new(move |id: String| selected.set(Some(id)));
+    if let Some(w) = web_sys::window() {
+        let _ = js_sys::Reflect::set(&w, &JsValue::from_str("rzOnSelect"), cb.as_ref());
+    }
+    cb.forget();
+}
+
+#[component]
+fn App() -> impl IntoView {
+    let kb = Kb::start();
+    provide_context(kb);
+    let Router(route) = Router::start();
+    provide_context(Router(route));
+    let selected = RwSignal::new(None::<String>);
+    provide_context(Selection(selected));
+    install_select_callback(selected);
+
+    view! {
+        <header class="site-header">
+            <a class="brand" href="#/">
+                <span class="title">"Die Ronzheimer-Gästekarte"</span>
+                <span class="subtitle">"Drei Achsen · 307 Gäste · ein Podcast"</span>
+            </a>
+            <nav>
+                <a class="tab" class:active=move || matches!(route.get(), Route::Home | Route::Person(_)) href="#/">
+                    "Punktwolke"
+                </a>
+                <a class="tab" class:active=move || matches!(route.get(), Route::Notebook(_)) href="#/notebook">
+                    "Notizbuch"
+                </a>
+                <a class="tab" class:active=move || matches!(route.get(), Route::About) href="#/about">
+                    "Über die Karte"
+                </a>
+            </nav>
+            <div class="header-side"><LoadStatus /></div>
+        </header>
+        <main>
+            {move || match route.get() {
+                Route::Home => view! { <CloudPage /> }.into_any(),
+                Route::Person(key) => view! { <PersonPage slug=key /> }.into_any(),
+                Route::Notebook(q) => view! { <NotebookPage initial=q /> }.into_any(),
+                Route::About => view! { <About /> }.into_any(),
+            }}
+        </main>
+        <footer class="site-footer">
+            <div>
+                {move || {
+                    let t = kb.tables.get();
+                    let n = |k: &str| t.get(k).copied().unwrap_or(0);
+                    view! {
+                        <span>{format!(
+                            "{} Gäste · {} Folgen · {} Auftritte · {} Bewertungen",
+                            n("person"), n("episode"), n("appeared_in"), n("assessment")
+                        )}</span>
+                    }
+                }}
+                " · Datenstand 6. Dezember 2026 · "
+                <a href=href(&Route::About)>"Methode und Grenzen"</a>
+            </div>
+            <div class="fine">
+                "SurrealDB 3.3 läuft als WebAssembly im Browser ("
+                <a href="https://github.com/surrealdb/surrealdb/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">"Business Source License 1.1"</a>
+                ") · Abfragen verlassen deinen Rechner nicht."
+            </div>
+        </footer>
+    }
+}
+
+#[component]
+fn LoadStatus() -> impl IntoView {
+    let kb = expect_context::<Kb>();
+    move || match kb.status.get() {
+        Status::Loading(p) => {
+            let pct = (p.done_bytes as f64 / p.total_bytes.max(1) as f64 * 100.0).round();
+            view! {
+                <div class="status loading" title=p.file.clone()>
+                    <span>{format!("Datenbank lädt … {pct}%")}</span>
+                    <progress max="100" value=pct.to_string()></progress>
+                </div>
+            }
+            .into_any()
+        }
+        Status::Ready { tables, ms, .. } => {
+            let rows: u64 = tables.values().sum();
+            view! {
+                <div class="status ready">{format!("{rows} Datensätze · {:.1} s", ms / 1000.0)}</div>
+            }
+            .into_any()
+        }
+        Status::Failed(e) => {
+            view! { <div class="status failed">{format!("Laden fehlgeschlagen: {e}")}</div> }
+                .into_any()
+        }
+    }
+}
+
+#[component]
+fn About() -> impl IntoView {
+    let kb = expect_context::<Kb>();
+    view! {
+        <article class="about prose">
+            <div class="page-head">
+                <h1>"Über diese Karte"</h1>
+                <p class="lede">
+                    "Die Gäste des Podcasts von Paul Ronzheimer und Filipp Piatov, eingeordnet auf drei Achsen — "
+                    "und als Datenbank, die man selbst befragen kann."
+                </p>
+            </div>
+
+            <h2>"Was hier steht"</h2>
+            <p>
+                "Grundlage sind 714 Folgen aus dem offiziellen RSS-Feed (2025 und 2026) und 307 Personen, die darin "
+                "als Gäste auftreten, mit 588 Auftritten. Für jede Person wurde im Web recherchiert, wie sie "
+                "politisch einzuordnen ist. Das Ergebnis steht in der SurrealDB-Datenbank "
+                <code>"db/ronzheimer.db"</code>" und wird auf dieser Seite in den Browser geladen."
+            </p>
+
+            <h2>"Die drei Achsen"</h2>
+            <p>"Jede Achse läuft von −2 bis +2. 0 ist die Mitte; "<code>"NONE"</code>" heißt, dass sich die Position nicht belegen ließ."</p>
+            <ul class="axis-help wide">
+                <li><b>"Links ↔ Rechts"</b>" — wirtschafts- und gesellschaftspolitische Gesamtposition, −2 links, +2 rechts."</li>
+                <li><b>"Liberal ↔ Autoritär"</b>" — −2 liberal, +2 autoritär bzw. ordnungsorientiert; Außenpolitik fließt ein, wo sie passt."</li>
+                <li><b>"Kollektivistisch ↔ Individualistisch"</b>" — −2 kollektivistisch, +2 individualistisch, vor allem Wirtschaft und Soziales."</li>
+            </ul>
+            <p class="small muted">
+                "Eine vierte, außenpolitische Achse ist im Schema angelegt, aber in der ersten Recherche-Runde noch nicht "
+                "vergeben. Sie erscheint deshalb hier nicht."
+            </p>
+
+            <h2>"Wie die Einordnung entsteht"</h2>
+            <p>
+                "Zu jeder Person sammelt die Recherche öffentliche Quellen und formuliert eine Begründung. "
+                "Der Status sagt, wie weit das gediehen ist: "
+                <span class="badge status-eingeordnet">"eingeordnet"</span>", "
+                <span class="badge status-teilweise">"teilweise"</span>" oder "
+                <span class="badge status-ne">"nicht eingeordnet"</span>". Die Konfidenz "
+                <span class="badge conf-hoch">"hoch"</span>", "
+                <span class="badge conf-mittel">"mittel"</span>", "
+                <span class="badge conf-niedrig">"niedrig"</span>" bewertet die Belastbarkeit der Belege. "
+                "Im Dossier jeder Person stehen Begründung, Anmerkungen und Quellen."
+            </p>
+            <p>
+                "Das ist keine objektive Vermessung. Es ist eine nachvollziehbare, mit Quellen belegte Einschätzung, "
+                "die sich mit neuer Recherche ändern kann — und die man mit den Rohdaten im Notizbuch selbst "
+                "überprüfen und anders auswerten kann."
+            </p>
+
+            <h2>"Was hier fehlt"</h2>
+            <ul>
+                <li>"Nur 24 der 307 Gäste haben alle drei Achsen. Nur sie erscheinen im 3D-Raum; alle anderen sind über Suche, Filter und die Liste unter dem Diagramm erreichbar."</li>
+                <li>"Fehlende Werte werden nicht als 0 behandelt. Die Option „Unvollständige bei 0 einblenden“ ist ausdrücklich als Krücke markiert (hohle Punkte)."</li>
+                <li>"Die Außenpolitik-Achse ist noch leer; die zweite Recherche-Runde ist im Datenstand noch nicht importiert."</li>
+                <li>"Ein Podcast-Gast zu sein, heißt nicht, dass jemand zu jedem Thema spricht. Die Achsen fassen zusammen, was öffentlich belegt ist."</li>
+            </ul>
+
+            <h2>"Technik"</h2>
+            <p>
+                "Diese Seite ist statisch. SurrealDB 3.3 läuft als WebAssembly in einem Web-Worker, lädt den Korpus "
+                "beim Besuch in den Arbeitsspeicher und wird danach für Gäste schreibgeschützt versiegelt. "
+                "Das Notizbuch führt echtes SurrealQL gegen diese In-Memory-Datenbank aus; die Punktwolke zeichnet "
+                "Plotly. Kein Server sieht deine Abfragen. Gebaut mit Leptos, nach dem Vorbild des "
+                "Omdurman-Archivs und des bavovniatko-Explorers."
+            </p>
+            <h2>"Datenstand"</h2>
+            <div class="chips wide">
+                {move || {
+                    let t = kb.tables.get();
+                    t.into_iter().map(|(table, n)| view! {
+                        <span class="chip">{format!("{table} {n}")}</span>
+                    }).collect_view()
+                }}
+            </div>
+        </article>
+    }
+}

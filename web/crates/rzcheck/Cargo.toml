@@ -1,0 +1,12 @@
+[package]
+name = "rzcheck"
+description = "Nativer Check: den Browser-Datensatz wie der Worker laden, versiegeln, alle Beispielabfragen und Schreibversuche prüfen"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+rzcore = { workspace = true, features = ["engine"] }
+serde_json.workspace = true
+tokio = { version = "1", features = ["macros", "rt", "fs"] }

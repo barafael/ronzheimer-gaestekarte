@@ -6,6 +6,7 @@
 --   ap  zurückhaltend/entspannungsorientiert (-2) … wehrhaft/abschreckungsorientiert (+2)  (Außen-/Sicherheitspolitik)
 
 DEFINE TABLE IF NOT EXISTS person SCHEMAFULL
+  PERMISSIONS FOR select FULL
   COMMENT 'Ein Podcast-Gast mit aktuellem Einordnungsstand';
 DEFINE FIELD IF NOT EXISTS name               ON person TYPE string;
 DEFINE FIELD IF NOT EXISTS identity           ON person TYPE option<string>;
@@ -26,6 +27,7 @@ DEFINE FIELD IF NOT EXISTS updated_at         ON person TYPE datetime VALUE time
 DEFINE INDEX IF NOT EXISTS person_name ON person FIELDS name UNIQUE;
 
 DEFINE TABLE IF NOT EXISTS episode SCHEMAFULL
+  PERMISSIONS FOR select FULL
   COMMENT 'Eine Folge aus dem offiziellen RSS-Feed';
 DEFINE FIELD IF NOT EXISTS guid        ON episode TYPE string;
 DEFINE FIELD IF NOT EXISTS date        ON episode TYPE datetime;
@@ -36,10 +38,12 @@ DEFINE INDEX IF NOT EXISTS episode_guid ON episode FIELDS guid UNIQUE;
 DEFINE INDEX IF NOT EXISTS episode_date ON episode FIELDS date;
 
 DEFINE TABLE IF NOT EXISTS appeared_in TYPE RELATION IN person OUT episode SCHEMAFULL
+  PERMISSIONS FOR select FULL
   COMMENT 'person -> appeared_in -> episode';
 DEFINE INDEX IF NOT EXISTS appeared_unique ON appeared_in FIELDS in, out UNIQUE;
 
 DEFINE TABLE IF NOT EXISTS assessment SCHEMAFULL
+  PERMISSIONS FOR select FULL
   COMMENT 'Eine Bewertungsrunde für eine Person (Historie bleibt erhalten)';
 DEFINE FIELD IF NOT EXISTS person      ON assessment TYPE record<person>;
 DEFINE FIELD IF NOT EXISTS round       ON assessment TYPE string
@@ -60,6 +64,7 @@ DEFINE FIELD IF NOT EXISTS created_at  ON assessment TYPE datetime DEFAULT time:
 DEFINE INDEX IF NOT EXISTS assessment_person_round ON assessment FIELDS person, round UNIQUE;
 
 DEFINE TABLE IF NOT EXISTS stance SCHEMAFULL
+  PERMISSIONS FOR select FULL
   COMMENT 'Eine einzelne, belegte Position einer Person zu einem Thema';
 DEFINE FIELD IF NOT EXISTS person   ON stance TYPE record<person>;
 DEFINE FIELD IF NOT EXISTS round    ON stance TYPE string;
