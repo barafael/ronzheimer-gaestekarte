@@ -79,7 +79,8 @@
       colorscale: [[0, "rgba(148,163,184,0.9)"], [1, "rgba(148,163,184,0.9)"]],
       cmin: 0, cmax: 1,
       showscale: false,
-      opacity: 0.075,
+      opacity: 0.12,
+      lighting: { ambient: 1, diffuse: 0, specular: 0 },
       hoverinfo: "skip",
       showlegend: false,
     });
