@@ -7,12 +7,12 @@ pub const GALLERY: &[(&str, &str)] = &[
         "SELECT count() AS n FROM person\nWHERE lr IS NOT NONE AND la IS NOT NONE AND ki IS NOT NONE\nGROUP ALL;",
     ),
     (
-        "Die Verteilung der Links-Rechts-Achse",
-        "SELECT lr, count() AS gaeste\nFROM person\nWHERE lr IS NOT NONE\nGROUP BY lr\nORDER BY lr;",
+        "Die Verteilung der Links-Rechts-Achse (gerundet)",
+        "SELECT math::round(lr) AS lr_band, count() AS gaeste\nFROM person\nWHERE lr IS NOT NONE\nGROUP BY lr_band\nORDER BY lr_band;",
     ),
     (
-        "Wer steht am rechten Rand?",
-        "SELECT name, lr, la, ki, confidence\nFROM person\nWHERE lr = 2\nORDER BY name;",
+        "Wer steht am rechten Rand (lr ≥ 1.5)?",
+        "SELECT name, lr, la, ki, confidence\nFROM person\nWHERE lr >= 1.5\nORDER BY lr DESC, name;",
     ),
     (
         "Vollständig eingeordnete Gäste, nach Autoritarismus",
@@ -57,5 +57,13 @@ pub const GALLERY: &[(&str, &str)] = &[
     (
         "Welche Achsen-Kombinationen kommen vor?",
         "SELECT lr, la, ki, count() AS n\nFROM person\nGROUP BY lr, la, ki\nORDER BY n DESC\nLIMIT 15;",
+    ),
+    (
+        "Welche Themen haben die meisten belegten Positionen?",
+        "SELECT topic, count() AS n\nFROM stance\nWHERE round = \"web_r3\"\nGROUP BY topic\nORDER BY n DESC;",
+    ),
+    (
+        "Belegte Positionen zu Ukraine und Russland",
+        "SELECT person.name AS gast, position, date, source\nFROM stance\nWHERE round = \"web_r3\" AND topic = \"ukraine_russland\"\nORDER BY date DESC\nLIMIT 20;",
     ),
 ];

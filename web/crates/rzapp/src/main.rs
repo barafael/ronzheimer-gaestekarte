@@ -81,12 +81,12 @@ fn App() -> impl IntoView {
                     let n = |k: &str| t.get(k).copied().unwrap_or(0);
                     view! {
                         <span>{format!(
-                            "{} Gäste · {} Folgen · {} Auftritte · {} Bewertungen",
-                            n("person"), n("episode"), n("appeared_in"), n("assessment")
+                            "{} Gäste · {} Folgen · {} Auftritte · {} Bewertungen · {} Positionen",
+                            n("person"), n("episode"), n("appeared_in"), n("assessment"), n("stance")
                         )}</span>
                     }
                 }}
-                " · Datenstand 6. Dezember 2026 · "
+                " · Datenstand 7. Dezember 2026 · "
                 <a href=href(&Route::About)>"Methode und Grenzen"</a>
             </div>
             <div class="fine">
@@ -148,7 +148,7 @@ fn About() -> impl IntoView {
             </p>
 
             <h2>"Die drei Achsen"</h2>
-            <p>"Jede Achse läuft von −2 bis +2. 0 ist die Mitte; "<code>"NONE"</code>" heißt, dass sich die Position nicht belegen ließ."</p>
+            <p>"Jede Achse läuft kontinuierlich von −2,0 bis +2,0 (auf eine Nachkommastelle kalibriert). 0,0 ist die Mitte; "<code>"NONE"</code>" heißt, dass sich die Position nicht belegen ließ."</p>
             <ul class="axis-help wide">
                 <li><b>"Links ↔ Rechts"</b>" — wirtschafts- und gesellschaftspolitische Gesamtposition, −2 links, +2 rechts."</li>
                 <li><b>"Liberal ↔ Autoritär"</b>" — −2 liberal, +2 autoritär bzw. ordnungsorientiert."</li>
@@ -190,9 +190,9 @@ fn About() -> impl IntoView {
 
             <h2>"Was hier fehlt"</h2>
             <ul>
-                <li>"Nur 24 der 307 Gäste haben alle drei Achsen. Nur sie erscheinen im 3D-Raum; alle anderen sind über Suche, Filter und die Liste unter dem Diagramm erreichbar."</li>
-                <li>"Fehlende Werte werden nicht als 0 behandelt. Die Option „Unvollständige bei 0 einblenden“ ist ausdrücklich als Krücke markiert (hohle Punkte)."</li>
-                <li>"Außenpolitik ist keine eigene Achse, sondern ein Faktor für die drei Achsen. In der ersten Recherche-Runde blieb sie weitgehend außen vor; die zweite Runde ist im Datenstand noch nicht importiert."</li>
+                <li>"Nur 30 der 307 Gäste haben alle drei Achsen. Nur sie erscheinen im 3D-Raum; auf den drei 2D-Projektionen sind alle Gäste mit dem jeweiligen Achsenpaar sichtbar, alle übrigen über Suche, Filter und die Gästeliste."</li>
+                <li>"Fehlende Werte werden nie als 0 behandelt."</li>
+                <li>"Außen- und Sicherheitspolitik ist keine eigene Achse, sondern ein Faktor für die drei Achsen, wo sie aussagekräftig ist. Weitere außen- und innenpolitische Einzelaussagen stehen als belegte Positionen (Stances) im Dossier."</li>
                 <li>"Ein Podcast-Gast zu sein, heißt nicht, dass jemand zu jedem Thema spricht. Die Achsen fassen zusammen, was öffentlich belegt ist."</li>
             </ul>
 

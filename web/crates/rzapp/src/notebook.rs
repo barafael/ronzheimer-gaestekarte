@@ -106,7 +106,9 @@ pub fn Notebook(initial: Option<String>) -> impl IntoView {
                         <dt>"appeared_in"</dt>
                         <dd>"588 Kanten: in → person, out → episode"</dd>
                         <dt>"assessment"</dt>
-                        <dd>"307 Bewertungen: evidence, note, sources, Achsen"</dd>
+                        <dd>"921 Bewertungen (Runde 1–3): evidence, note, sources, Float-Achsen"</dd>
+                        <dt>"stance"</dt>
+                        <dd>"1436 Einzelpositionen (Runde 2 & 3): person, round, topic, axis, value, position, date, source"</dd>
                     </dl>
                     <p class="small muted">
                         "Welche Tabellen geladen sind, zeigt die Fußzeile. Die Einordnung erklärt die "

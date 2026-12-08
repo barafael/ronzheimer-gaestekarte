@@ -8,7 +8,8 @@ schreibt daraus SurrealQL-Dateien, die der Web-Worker beim Seitenaufruf lädt:
     data/person.surql       307 Personen
     data/episode.surql      714 Folgen
     data/appeared_in.surql  588 Auftritte
-    data/assessment.surql   307 Bewertungen
+    data/assessment.surql   614 Bewertungen (Runde 1 & 2)
+    data/stance.surql       belegte Einzelpositionen (Runde 2)
     manifest.json           Ladereihenfolge, Größen, Inhaltsversion
 
     python3 web/export.py            # Datensatz schreiben
@@ -27,7 +28,7 @@ sys.path.insert(0, CORPUS)
 
 import sdb  # noqa: E402
 
-DATETIME_FIELDS = {"date", "updated_at", "created_at"}
+DATETIME_FIELDS = {("episode", "date"), ("person", "updated_at"), ("assessment", "created_at")}
 LINK_FIELDS = {"person", "in", "out"}
 
 TABLES = [
@@ -35,6 +36,7 @@ TABLES = [
     ("episode", "data/episode.surql"),
     ("appeared_in", "data/appeared_in.surql"),
     ("assessment", "data/assessment.surql"),
+    ("stance", "data/stance.surql"),
 ]
 
 
@@ -49,8 +51,8 @@ def rid(value):
     return f"{table}:`{key}`"
 
 
-def value_literal(key, value):
-    if key in DATETIME_FIELDS and isinstance(value, str):
+def value_literal(table, key, value):
+    if (table, key) in DATETIME_FIELDS and isinstance(value, str):
         return f"d{json.dumps(value, ensure_ascii=False)}"
     if key in LINK_FIELDS and isinstance(value, str):
         return rid(value)
@@ -65,7 +67,7 @@ def rows_to_surql(table):
         for key in sorted(row):
             if key == "id" or row[key] is None:
                 continue
-            parts.append(f"{json.dumps(key, ensure_ascii=False)}: {value_literal(key, row[key])}")
+            parts.append(f"{json.dumps(key, ensure_ascii=False)}: {value_literal(table, key, row[key])}")
         if "in" in row and "out" in row:
             # Relationen entstehen nur mit RELATE; CREATE ... CONTENT verweigert in/out.
             extra = [p for p in parts if not p.startswith(('"in":', '"out":'))]
@@ -99,7 +101,7 @@ def manifest(entries):
         "load": [f["path"] for f in files],
         "files": files,
         "attribution": (
-            "Gäste und Einordnungen: Recherche zur Ronzheimer-Gästekarte, Stand 6. Dezember 2026. "
+            "Gäste und Einordnungen: Recherche zur Ronzheimer-Gästekarte (Runde 2), Stand 7. Dezember 2026. "
             "Folgen: offizieller RSS-Feed. Läuft mit SurrealDB (Business Source License 1.1)."
         ),
     }

@@ -1,21 +1,22 @@
 {
  "format": 1,
- "version": "324bbf024ab756f5",
+ "version": "71f55749e9bd28e3",
  "load": [
   "schema.surql",
   "data/person.surql",
   "data/episode.surql",
   "data/appeared_in.surql",
-  "data/assessment.surql"
+  "data/assessment.surql",
+  "data/stance.surql"
  ],
  "files": [
   {
    "path": "schema.surql",
-   "bytes": 5642
+   "bytes": 5688
   },
   {
    "path": "data/person.surql",
-   "bytes": 134240
+   "bytes": 166362
   },
   {
    "path": "data/episode.surql",
@@ -27,8 +28,12 @@
   },
   {
    "path": "data/assessment.surql",
-   "bytes": 295754
+   "bytes": 2041861
+  },
+  {
+   "path": "data/stance.surql",
+   "bytes": 964054
   }
  ],
- "attribution": "Gäste und Einordnungen: Recherche zur Ronzheimer-Gästekarte, Stand 6. Dezember 2026. Folgen: offizieller RSS-Feed. Läuft mit SurrealDB (Business Source License 1.1)."
+ "attribution": "Gäste und Einordnungen: Recherche zur Ronzheimer-Gästekarte (Runde 2), Stand 7. Dezember 2026. Folgen: offizieller RSS-Feed. Läuft mit SurrealDB (Business Source License 1.1)."
 }

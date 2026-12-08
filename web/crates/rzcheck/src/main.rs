@@ -55,8 +55,8 @@ async fn main() {
         ("person", 307u64),
         ("episode", 714),
         ("appeared_in", 588),
-        ("assessment", 307),
-        ("stance", 0),
+        ("assessment", 921),
+        ("stance", 1436),
     ];
     for (t, n) in expected {
         if tables.get(t).copied() != Some(n) {
