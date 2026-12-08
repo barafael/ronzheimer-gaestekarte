@@ -107,9 +107,73 @@ def manifest(entries):
     }
 
 
+def build_viewer_bundle(counts):
+    people = query("SELECT * FROM person ORDER BY name;")
+    assessments = query("SELECT * FROM assessment WHERE round = 'web_r3';")
+    stances = query("SELECT * FROM stance WHERE round = 'web_r3';")
+
+    by_person = {}
+    for a in assessments:
+        pid = a.get("person")
+        if isinstance(pid, dict):
+            pid = pid.get("id")
+        if pid:
+            by_person[pid] = a
+
+    stances_by_person = {}
+    for st in stances:
+        pid = st.get("person")
+        if isinstance(pid, dict):
+            pid = pid.get("id")
+        pos = (st.get("position") or "").strip()
+        if not pid or not pos:
+            continue
+        stances_by_person.setdefault(pid, []).append({
+            "topic": st.get("topic") or "sonstiges",
+            "axis": st.get("axis"),
+            "value": st.get("value"),
+            "position": pos,
+            "quote": (st.get("quote") or "").strip() or None,
+            "date": (st.get("date") or "").strip() or None,
+            "source": (st.get("source") or "").strip() or None,
+        })
+
+    out_people = []
+    for p in people:
+        pid = p.get("id") or ""
+        a = by_person.get(pid) or {}
+        key = pid.split(":", 1)[1] if ":" in pid else pid
+        key = key.strip("`")
+        st_list = stances_by_person.get(pid, [])
+        st_list.sort(key=lambda s: (s.get("date") or "", s.get("topic") or ""), reverse=True)
+        out_people.append({
+            "id": pid,
+            "key": key,
+            "name": a.get("name") or p.get("name") or "",
+            "identity": a.get("identity") or p.get("identity") or "",
+            "affiliation": a.get("affiliation") or p.get("affiliation") or "",
+            "status": a.get("status") or p.get("status") or "n.e.",
+            "confidence": a.get("confidence") or p.get("confidence") or "",
+            "identity_uncertain": bool(a.get("identity_uncertain", p.get("identity_uncertain", False))),
+            "lr": a.get("lr") if a.get("lr") is not None else p.get("lr"),
+            "ki": a.get("ki") if a.get("ki") is not None else p.get("ki"),
+            "la": a.get("la") if a.get("la") is not None else p.get("la"),
+            "evidence": a.get("evidence") or "",
+            "note": a.get("note") or "",
+            "sources": [s for s in (a.get("sources") or []) if isinstance(s, str)],
+            "stances": st_list,
+        })
+    return {"tables": counts, "people": out_people}
+
+
 def main():
     try:
         entries = files()
+        counts_map = {
+            table: query(f"SELECT count() FROM {table} GROUP ALL;")[0]["count"]
+            for table, _ in TABLES
+        }
+        viewer_json = json.dumps(build_viewer_bundle(counts_map), ensure_ascii=False, separators=(",", ":"))
     except Exception as e:  # noqa: BLE001
         sys.exit(
             f"SurrealDB nicht erreichbar ({e}).\n"
@@ -132,16 +196,16 @@ def main():
         os.makedirs(os.path.dirname(dst), exist_ok=True)
         with open(dst, "w", encoding="utf-8") as f:
             f.write(text)
+    with open(os.path.join(OUT, "viewer.json"), "w", encoding="utf-8") as f:
+        f.write(viewer_json)
     with open(mpath, "w", encoding="utf-8") as f:
         json.dump(m, f, indent=1, ensure_ascii=False)
         f.write("\n")
 
-    counts = ", ".join(
-        f"{rel.split('/')[-1][:-6]} {query(f'SELECT count() FROM {table} GROUP ALL;')[0]['count']}"
-        for table, rel in TABLES
-    )
+    counts = ", ".join(f"{table} {n}" for table, n in counts_map.items())
     print(
-        f"{len(entries)} Dateien, {sum(f['bytes'] for f in m['files']) // 1024} KiB, "
+        f"{len(entries) + 1} Dateien, {(sum(f['bytes'] for f in m['files']) + len(viewer_json.encode())) // 1024} KiB "
+        f"(viewer.json {len(viewer_json.encode()) // 1024} KiB), "
         f"Version {m['version']} -> {os.path.relpath(OUT)}\n{counts}"
     )
 

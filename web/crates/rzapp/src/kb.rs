@@ -1,6 +1,5 @@
-//! Client für den Korpus-Worker (crates/rzworker): startet ihn, verfolgt das Laden und macht aus
-//! seinen Antworten Futures. Worker und offene Antworten liegen thread-lokal; der reaktive Zustand
-//! ist ein `Copy`-Handle im Leptos-Kontext.
+//! Client für den Korpus-Worker (crates/rzworker): startet ihn bei Bedarf (z. B. im Notizbuch),
+//! verfolgt das Laden und macht aus seinen Antworten Futures.
 
 use std::cell::RefCell;
 use std::collections::HashMap;
@@ -15,6 +14,7 @@ use web_sys::{MessageEvent, Worker};
 
 #[derive(Debug, Clone, PartialEq)]
 pub enum Status {
+    Idle,
     Loading(Progress),
     Ready {
         manifest: Manifest,
@@ -50,18 +50,29 @@ thread_local! {
 }
 
 impl Kb {
-    pub fn start() -> Kb {
-        let status = RwSignal::new(Status::Loading(Progress {
-            file: "manifest.json".into(),
+    /// Erzeugt das Handle im Zustand `Idle`, ohne den schweren SurrealDB-Worker sofort zu starten.
+    pub fn new() -> Kb {
+        let status = RwSignal::new(Status::Idle);
+        Kb {
+            status,
+            ready: Memo::new(move |_| status.with(|s| matches!(s, Status::Ready { .. }))),
+            tables: RwSignal::new(Tables::new()),
+        }
+    }
+
+    /// Startet den SurrealDB-Worker genau einmal (idempotent).
+    pub fn ensure_started(&self) {
+        let already = INNER.with(|i| i.borrow().is_some());
+        if already {
+            return;
+        }
+        let kb = *self;
+        kb.status.set(Status::Loading(Progress {
+            file: "wasm".into(),
             done_bytes: 0,
             total_bytes: 1,
             ms: 0.0,
         }));
-        let kb = Kb {
-            status,
-            ready: Memo::new(move |_| status.with(|s| matches!(s, Status::Ready { .. }))),
-            tables: RwSignal::new(Tables::new()),
-        };
         let worker = Worker::new(&format!("./rzworker_loader.js?v={BUILD}"))
             .expect("Datenbank-Worker starten");
         let onmessage = Closure::<dyn FnMut(MessageEvent)>::new(move |ev: MessageEvent| {
@@ -109,10 +120,10 @@ impl Kb {
                 pending: HashMap::new(),
             })
         });
-        kb
     }
 
     pub async fn query(&self, q: String) -> QueryResult {
+        self.ensure_started();
         let rx = INNER.with(|i| {
             let mut i = i.borrow_mut();
             let inner = i.as_mut()?;

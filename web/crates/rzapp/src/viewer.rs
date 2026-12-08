@@ -6,11 +6,10 @@ use serde::Serialize;
 use wasm_bindgen::JsCast;
 use wasm_bindgen::prelude::*;
 
-use crate::Selection;
-use crate::data::{self, Person, axis_word, signed};
+use crate::data::{Person, axis_word, signed};
 use crate::dossier::Dossier;
-use crate::kb::Kb;
 use crate::router::{Route, href};
+use crate::{Selection, ViewerData};
 
 const CONFS: [(&str, &str); 4] = [
     ("hoch", "hoch"),
@@ -154,7 +153,7 @@ fn truncate(s: &str, max: usize) -> String {
 
 #[component]
 pub fn Viewer() -> impl IntoView {
-    let kb = expect_context::<Kb>();
+    let vd = expect_context::<ViewerData>();
     let selection = expect_context::<Selection>();
     let search = RwSignal::new(String::new());
     let conf = RwSignal::new([true; 4]);
@@ -163,18 +162,6 @@ pub fn Viewer() -> impl IntoView {
     let jitter = RwSignal::new(true);
     let labels = RwSignal::new(true);
 
-    let data = LocalResource::new(move || {
-        let ready = kb.ready.get();
-        async move {
-            if ready {
-                let r = kb.query(data::LOAD_QUERY.to_string()).await;
-                data::parse_people(&r)
-            } else {
-                Err(String::new())
-            }
-        }
-    });
-
     let has_active_filter = Memo::new(move |_| {
         !search.get().trim().is_empty()
             || conf.get().iter().any(|&b| !b)
@@ -182,7 +169,12 @@ pub fn Viewer() -> impl IntoView {
     });
 
     let view = Memo::new(move |_| {
-        let people = data.get().and_then(Result::ok).unwrap_or_default();
+        let people = vd
+            .0
+            .get()
+            .and_then(Result::ok)
+            .map(|b| b.people)
+            .unwrap_or_default();
         let q = search.get().trim().to_lowercase();
         let cf = conf.get();
         let sf = status.get();
@@ -218,7 +210,7 @@ pub fn Viewer() -> impl IntoView {
 
     let selected_person = Memo::new(move |_| {
         let id = selection.0.get()?;
-        let people = data.get()?.ok()?;
+        let people = vd.0.get()?.ok()?.people;
         people.into_iter().find(|p| p.id == id)
     });
 
@@ -356,7 +348,7 @@ pub fn Viewer() -> impl IntoView {
                         </span>
                     </div>
 
-                    {move || match data.get() {
+                    {move || match vd.0.get() {
                         Some(Err(e)) if !e.is_empty() => view! { <p class="error">{e}</p> }.into_any(),
                         _ => ().into_any(),
                     }}

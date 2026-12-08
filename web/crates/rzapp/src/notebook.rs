@@ -13,6 +13,7 @@ use crate::ui::{highlight, value_view};
 #[component]
 pub fn Notebook(initial: Option<String>) -> impl IntoView {
     let kb = expect_context::<Kb>();
+    kb.ensure_started();
     let src = RwSignal::new(initial.unwrap_or_else(|| GALLERY[0].1.to_string()));
     let result: RwSignal<Option<QueryResult>> = RwSignal::new(None);
     let busy = RwSignal::new(false);

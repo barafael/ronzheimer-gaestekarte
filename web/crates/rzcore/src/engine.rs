@@ -22,7 +22,7 @@ const DB: &str = "gaeste";
 const TABLES: [&str; 5] = ["person", "episode", "appeared_in", "assessment", "stance"];
 
 /// Statements per request while loading the data files (one `CREATE` per line).
-const LINES_PER_BATCH: usize = 50;
+const LINES_PER_BATCH: usize = 250;
 
 #[derive(Debug, thiserror::Error)]
 pub enum Error {

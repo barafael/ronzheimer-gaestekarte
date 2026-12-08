@@ -14,7 +14,8 @@ mod viewer;
 use leptos::prelude::*;
 use wasm_bindgen::prelude::*;
 
-use kb::{Kb, Status};
+use data::ViewerBundle;
+use kb::{BUILD, Kb, Status};
 use notebook::Notebook as NotebookPage;
 use person::PersonPage;
 use router::{Route, Router, href};
@@ -23,6 +24,10 @@ use viewer::Viewer as CloudPage;
 /// Die aktuell angeklickte Person; `plot3d.js` setzt sie über `window.rzOnSelect`.
 #[derive(Clone, Copy)]
 pub struct Selection(pub RwSignal<Option<String>>);
+
+/// Sofort geladener Datensatz für Karte & Dossiers (`data/viewer.json`).
+#[derive(Clone, Copy)]
+pub struct ViewerData(pub LocalResource<Result<ViewerBundle, String>>);
 
 fn main() {
     console_error_panic_hook::set_once();
@@ -39,8 +44,10 @@ fn install_select_callback(selected: RwSignal<Option<String>>) {
 
 #[component]
 fn App() -> impl IntoView {
-    let kb = Kb::start();
+    let kb = Kb::new();
     provide_context(kb);
+    let viewer_data = LocalResource::new(|| async { data::fetch_viewer_bundle(BUILD).await });
+    provide_context(ViewerData(viewer_data));
     let Router(route) = Router::start();
     provide_context(Router(route));
     let selected = RwSignal::new(None::<String>);
@@ -77,7 +84,11 @@ fn App() -> impl IntoView {
         <footer class="site-footer">
             <div>
                 {move || {
-                    let t = kb.tables.get();
+                    let t = viewer_data
+                        .get()
+                        .and_then(Result::ok)
+                        .map(|b| b.tables)
+                        .unwrap_or_else(|| kb.tables.get());
                     let n = |k: &str| t.get(k).copied().unwrap_or(0);
                     view! {
                         <span>{format!(
@@ -101,12 +112,31 @@ fn App() -> impl IntoView {
 #[component]
 fn LoadStatus() -> impl IntoView {
     let kb = expect_context::<Kb>();
+    let vd = expect_context::<ViewerData>();
     move || match kb.status.get() {
+        Status::Idle => match vd.0.get() {
+            Some(Ok(b)) => view! {
+                <div class="status ready">{format!("{} Gäste · bereit", b.people.len())}</div>
+            }
+            .into_any(),
+            Some(Err(e)) => {
+                view! { <div class="status failed">{format!("Laden fehlgeschlagen: {e}")}</div> }
+                    .into_any()
+            }
+            None => view! { <div class="status loading">"Gästekarte lädt …"</div> }.into_any(),
+        },
+        Status::Loading(p) if p.file == "wasm" => view! {
+            <div class="status loading" title="SurrealDB WebAssembly-Engine wird geladen">
+                <span>"SurrealDB-Engine lädt …"</span>
+                <progress></progress>
+            </div>
+        }
+        .into_any(),
         Status::Loading(p) => {
             let pct = (p.done_bytes as f64 / p.total_bytes.max(1) as f64 * 100.0).round();
             view! {
                 <div class="status loading" title=p.file.clone()>
-                    <span>{format!("Datenbank lädt … {pct}%")}</span>
+                    <span>{format!("Notizbuch-DB lädt … {pct}%")}</span>
                     <progress max="100" value=pct.to_string()></progress>
                 </div>
             }
@@ -129,6 +159,7 @@ fn LoadStatus() -> impl IntoView {
 #[component]
 fn About() -> impl IntoView {
     let kb = expect_context::<Kb>();
+    let vd = expect_context::<ViewerData>();
     view! {
         <article class="about prose">
             <div class="page-head">
@@ -207,7 +238,12 @@ fn About() -> impl IntoView {
             <h2>"Datenstand"</h2>
             <div class="chips wide">
                 {move || {
-                    let t = kb.tables.get();
+                    let t = vd
+                        .0
+                        .get()
+                        .and_then(Result::ok)
+                        .map(|b| b.tables)
+                        .unwrap_or_else(|| kb.tables.get());
                     t.into_iter().map(|(table, n)| view! {
                         <span class="chip">{format!("{table} {n}")}</span>
                     }).collect_view()
