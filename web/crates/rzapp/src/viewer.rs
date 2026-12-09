@@ -9,7 +9,7 @@ use wasm_bindgen::prelude::*;
 use crate::data::{Person, axis_word, signed};
 use crate::dossier::Dossier;
 use crate::router::{Route, href};
-use crate::{Selection, ViewerData};
+use crate::{Podcast, Selection, UngeskriptetData, ViewerData};
 
 const CONFS: [(&str, &str); 4] = [
     ("hoch", "hoch"),
@@ -152,8 +152,9 @@ fn truncate(s: &str, max: usize) -> String {
 }
 
 #[component]
-pub fn Viewer() -> impl IntoView {
+pub fn Viewer(#[prop(default = Podcast::Ronzheimer)] podcast: Podcast) -> impl IntoView {
     let vd = expect_context::<ViewerData>();
+    let ud = expect_context::<UngeskriptetData>();
     let selection = expect_context::<Selection>();
     let search = RwSignal::new(String::new());
     let conf = RwSignal::new([true; 4]);
@@ -162,6 +163,11 @@ pub fn Viewer() -> impl IntoView {
     let jitter = RwSignal::new(true);
     let labels = RwSignal::new(true);
 
+    let bundle = move || match podcast {
+        Podcast::Ronzheimer => vd.0.get(),
+        Podcast::Ungeskriptet => ud.0.get(),
+    };
+
     let has_active_filter = Memo::new(move |_| {
         !search.get().trim().is_empty()
             || conf.get().iter().any(|&b| !b)
@@ -169,9 +175,7 @@ pub fn Viewer() -> impl IntoView {
     });
 
     let view = Memo::new(move |_| {
-        let people = vd
-            .0
-            .get()
+        let people = bundle()
             .and_then(Result::ok)
             .map(|b| b.people)
             .unwrap_or_default();
@@ -210,7 +214,7 @@ pub fn Viewer() -> impl IntoView {
 
     let selected_person = Memo::new(move |_| {
         let id = selection.0.get()?;
-        let people = vd.0.get()?.ok()?.people;
+        let people = bundle()?.ok()?.people;
         people.into_iter().find(|p| p.id == id)
     });
 
@@ -233,13 +237,24 @@ pub fn Viewer() -> impl IntoView {
         status.set([true; 3]);
     };
 
+    let (page_title, page_lede, show_nb) = match podcast {
+        Podcast::Ronzheimer => (
+            "Ronzheimer — 307 Gäste",
+            "Politische Einordnung der Gäste von Paul Ronzheimer und Filipp Piatov (2025/2026) — mit Quellen, Begründung und eigener Datenbank im Browser.",
+            true,
+        ),
+        Podcast::Ungeskriptet => (
+            "{ungeskriptet} — 198 Gäste",
+            "Politische Einordnung der Gäste von Ben Berndt ({ungeskriptet}, 2025/2026) auf denselben drei Achsen — unabhängig recherchiert und blind-auditiert.",
+            false,
+        ),
+    };
+
     view! {
         <section class="viewer-page">
             <div class="page-head compact">
-                <h1>"Drei Achsen, 307 Gäste"</h1>
-                <p class="lede">
-                    "Politische Einordnung der Gäste von Paul Ronzheimer und Filipp Piatov — mit Quellen, Begründung und eigener Datenbank im Browser."
-                </p>
+                <h1>{page_title}</h1>
+                <p class="lede">{page_lede}</p>
             </div>
 
             <div class="toolbar panel">
@@ -348,7 +363,7 @@ pub fn Viewer() -> impl IntoView {
                         </span>
                     </div>
 
-                    {move || match vd.0.get() {
+                    {move || match bundle() {
                         Some(Err(e)) if !e.is_empty() => view! { <p class="error">{e}</p> }.into_any(),
                         _ => ().into_any(),
                     }}
@@ -360,16 +375,20 @@ pub fn Viewer() -> impl IntoView {
                             let name = p.name.clone();
                             let key = p.key.clone();
                             let count = view.get().matched.len();
+                            let person_href = match podcast {
+                                Podcast::Ronzheimer => href(&Route::Person(key)),
+                                Podcast::Ungeskriptet => href(&Route::UngeskriptetPerson(key)),
+                            };
                             view! {
                                 <div class="inspector-nav">
                                     <button class="back-btn" on:click=move |_| selection.0.set(None)>
                                         {format!("← Alle Gäste ({count})")}
                                     </button>
-                                    <a class="ext-link" href=href(&Route::Person(key))>"Eigene Seite ↗"</a>
+                                    <a class="ext-link" href=person_href>"Eigene Seite ↗"</a>
                                 </div>
                                 <div class="inspector-body">
                                     <h2 class="dossier-title">{name}</h2>
-                                    <Dossier person=p link=false />
+                                    <Dossier person=p link=false show_notebook=show_nb />
                                 </div>
                             }.into_any()
                         }

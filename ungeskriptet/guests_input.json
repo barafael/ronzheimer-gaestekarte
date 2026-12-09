@@ -1,0 +1,2616 @@
+{
+ "episode_count": 249,
+ "appearance_count": 256,
+ "guest_count": 198,
+ "overlap_count": 12,
+ "guests": [
+  {
+   "name": "Ahmed Kayed",
+   "slug": "ahmed_kayed",
+   "snippet": "Ehemaliges Mitglied der Boyband Overground, Partyveranstalter und Musikmanager über Ruhm und Schattenseiten der Musikszene.",
+   "episodes": [
+    {
+     "date": "2025-09-07",
+     "title": "#223 Hinter den Kulissen der Superstars - Was läuft da schief? (Akay)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Ahmed Sharif",
+   "slug": "ahmed_sharif",
+   "snippet": "Ehemaliger Drogenschmuggler sowie heutiger Creator und Food-Influencer, spricht über seine kriminelle Vergangenheit und seinen Lebensweg.",
+   "episodes": [
+    {
+     "date": "2026-06-10",
+     "title": "#303 - Ex-Schmuggler: So habe ich Tonnen gehandelt"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Alex Fischer",
+   "slug": "alex_fischer",
+   "snippet": "Unternehmer, Bestsellerautor und Experte für systemisches Denken, der über gesellschaftliche Debatten und Politik spricht.",
+   "episodes": [
+    {
+     "date": "2025-05-28",
+     "title": "#194 Warum Deutschland den Verstand verliert (Alex Fischer)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Alexander Novak",
+   "slug": "alexander_novak",
+   "snippet": "Vater, der gemeinsam mit seiner Frau nach langjährigem Kinderwunsch über eine Leihmutterschaft in der Ukraine Eltern wurde.",
+   "episodes": [
+    {
+     "date": "2025-08-28",
+     "title": "#220 Babys auf Bestellung: Ist eine ethische Leihmutterschaft möglich?"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Alexander Teske",
+   "slug": "alexander_teske",
+   "snippet": "Ehemaliger Tagesschau-Redakteur, der über die Arbeitsweise hinter den Kulissen des öffentlich-rechtlichen Rundfunks spricht.",
+   "episodes": [
+    {
+     "date": "2025-03-15",
+     "title": "#173 Tagesschau: Das korrupte System des ÖRR (Ex-Redakteur Alexander Teske)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Aline Jost",
+   "slug": "aline_jost",
+   "snippet": "Schauspielerin und Sängerin, die über das Koma ihres Mannes nach der Corona-Impfung spricht.",
+   "episodes": [
+    {
+     "date": "2026-10-03",
+     "title": "#337 - Sie haben meinen Mann ins Koma geimpft - Aline Jost"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Andreas Zeeck",
+   "slug": "andreas_zeeck",
+   "snippet": "Gelernter Banker und Mallorca-Paparazzo, erzählt von seinem Auswandern, Promifotografie und der Boulevard-Presse.",
+   "episodes": [
+    {
+     "date": "2026-06-03",
+     "title": "#301 - Ich weiß Dinge über Promis, die niemand wissen darf"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "André Kohn",
+   "slug": "andre_kohn",
+   "snippet": "Feuerwehrmann und Einsatzleiter in Oberhausen, berichtet über 20 Jahre Einsatzerfahrung, gesellschaftliche Veränderungen und seine Rheuma-Heilung.",
+   "episodes": [
+    {
+     "date": "2026-02-11",
+     "title": "#269 - Ich darf nicht sagen, was ich sehe (Feuerwehrmann)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Andy Yen",
+   "slug": "andy_yen",
+   "snippet": "Gründer von Proton, spricht in deutscher Synchronfassung über Privatsphäre, Big Tech und Europas digitale Souveränität.",
+   "episodes": [
+    {
+     "date": "2026-04-08",
+     "title": "#285 - Big Tech und der Staat haben sich gegen Dich verschworen (KI gen. deutsche Sync)"
+    },
+    {
+     "date": "2026-04-08",
+     "title": "#285 - Big Tech and the government have conspired against you"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Anne Lemcke",
+   "slug": "anne_lemcke",
+   "snippet": "Mitgründerin von Ankerkraut, die über den Aufbau des Start-ups, den Millionen-Exit an Nestlé und den anschließenden Shitstorm spricht.",
+   "episodes": [
+    {
+     "date": "2026-08-26",
+     "title": "#326 - F*ck You Money ist nicht real (Ankerkraut-Gründer)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Annette Müller",
+   "slug": "annette_mueller",
+   "snippet": "Heilerin und Leiterin der Heilerschule San Esprit, die nach einem schweren Unfall zum energetischen Heilen fand.",
+   "episodes": [
+    {
+     "date": "2026-10-07",
+     "title": "#339 - Unsichtbare Kräfte wirken in dir (Wunder sind möglich)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Anton Waletzki",
+   "slug": "anton_waletzki",
+   "snippet": "Gründer des Flugtaxi-Unternehmens TIMEMACHINE („MR.TIMEMACHINE8“) über selbstbestimmtes Fliegen und Flugtaxis als Alternative zum Auto.",
+   "episodes": [
+    {
+     "date": "2025-07-21",
+     "title": "Flugtaxi statt Auto: Die Zukunft des Reisens"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Arafat Abou-Chaker",
+   "slug": "arafat_abou_chaker",
+   "snippet": "Ehemaliger Bushido-Manager, spricht über seine Kindheit in Kreuzberg, Vorwürfe zur Clan-Kriminalität und seinen Prozess.",
+   "episodes": [
+    {
+     "date": "2026-05-23",
+     "title": "#298 - Arafat Abou-Chaker: \"Der wahre Clan ist der Staat\""
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Aron Pielka",
+   "slug": "aron_pielka",
+   "snippet": "Clip aus Folge #216 mit Aron Pielka (alias Shlomo Finkelstein) über den Umgang mit Häftlingen im Gefängnis.",
+   "episodes": [
+    {
+     "date": "2025-08-26",
+     "title": "CLIP: So werden S*xualstraftäter im Knast behandelt (Shlomo Finkelstein)"
+    },
+    {
+     "date": "2025-08-13",
+     "title": "#216 Die da oben wollen mich hinter Gittern (Shlomo Finkelstein)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Bea Merscher",
+   "slug": "bea_merscher",
+   "snippet": "Kinderärztin und Aktivistin, die das GKV-Spargesetz und den Zustand des deutschen Gesundheitssystems kritisiert.",
+   "episodes": [
+    {
+     "date": "2026-09-23",
+     "title": "#334 - Deutschland 2027: Arme Kinder werden sterben - Kinderärztin"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Behzad Karim Khani",
+   "slug": "behzad_karim_khani",
+   "snippet": "Schriftsteller und Mitherausgeber der neu aufgelegten „Weltbühne“, der Ben Berndt kritische Fragen zu dessen Podcast stellt.",
+   "episodes": [
+    {
+     "date": "2026-11-02",
+     "title": "#348 - Kritischer Journalist hält mir meine schlimmsten Zitate vor"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Benedikt Held",
+   "slug": "benedikt_held",
+   "snippet": "Gründer der Redefabrik und Kommunikationsexperte über Charisma, Authentizität und kommunikativen Erfolg.",
+   "episodes": [
+    {
+     "date": "2025-07-09",
+     "title": "#206 Wie die Mächtigen der Welt wirklich kommunizieren (Benedikt Held)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Bernd Siggelkow",
+   "slug": "bernd_siggelkow",
+   "snippet": "Einstiger Pastor und Gründer der Kinderhilfsorganisation „Die Arche“, spricht über Kinderarmut, Bildung und Migration in Deutschland.",
+   "episodes": [
+    {
+     "date": "2026-07-08",
+     "title": "#311 - Merkel hat unsere Kinder geopfert (Arche-Gründer)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Bert Wollersheim",
+   "slug": "bert_wollersheim",
+   "snippet": "Ehemaliger Bordell-Betreiber im Düsseldorfer Rotlichtmilieu, spricht über seinen Aufstieg, Luxus und seinen finanziellen Absturz.",
+   "episodes": [
+    {
+     "date": "2026-04-15",
+     "title": "287 - Der Absturz: Er hat das größte Bordell-Imperium verloren"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Bianca Heinicke",
+   "slug": "bianca_heinicke",
+   "snippet": "Ehemalige YouTuberin (BibisBeautyPalace) und Unternehmerin, spricht über ihren Rückzug aus Social Media, Therapie und ihre Rückkehr.",
+   "episodes": [
+    {
+     "date": "2026-02-21",
+     "title": "#272 Ich war reich, berühmt - und hasste mein Leben"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Birgit Fischer",
+   "slug": "birgit_fischer",
+   "snippet": "Hellseherin, die nach einem Burnout über Energie, Heilung und Prophezeiungen für 2026 spricht.",
+   "episodes": [
+    {
+     "date": "2025-12-31",
+     "title": "#257 - 2026: Ich weiß, was passieren wird (Hellseherin)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Björn Höcke",
+   "slug": "bjoern_hoecke",
+   "snippet": "AfD-Politiker, führt ein ungeskriptetes Gespräch über Politik, aus dem nachträglich zwei Stellen entfernt wurden.",
+   "episodes": [
+    {
+     "date": "2026-04-29",
+     "title": "#291 - Ich habe mich getraut, Björn Höcke einzuladen"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Boris von Jutrzenka-Trzebiatowski",
+   "slug": "boris_von_jutrzenka_trzebiatowski",
+   "snippet": "Politischer YouTuber („Boris von Morgenstern“), der mit BiasedSkeptic über Objektivität, Politik und Gesellschaft debattiert.",
+   "episodes": [
+    {
+     "date": "2025-02-05",
+     "title": "#161 Rechter YouTuber im Kreuzfeuer: Die Abrechnung (Morgenstern vs BiasedSkeptic)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Carsten Borgmeier",
+   "slug": "carsten_borgmeier",
+   "snippet": "Gründer der TV-Nachrichtenagentur Non-Stop-News und Penthouse-Verleger, spricht über Strukturen im deutschen Mediengeschäft.",
+   "episodes": [
+    {
+     "date": "2026-03-25",
+     "title": "#281 - Deshalb sind die Medien links – und du zahlst dafür"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Christian Bischoff",
+   "slug": "christian_bischoff",
+   "snippet": "Mindset- und Motivationstrainer sowie ehemaliger Bundesliga-Basketballspieler, spricht über Schultouren und mentale Kontrolle.",
+   "episodes": [
+    {
+     "date": "2026-03-11",
+     "title": "#277 - 90% deiner Probleme existieren nur in deinem Kopf"
+    },
+    {
+     "date": "2025-03-12",
+     "title": "#172 So durchschaue ich Menschen sofort"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Christian Dürr",
+   "slug": "christian_duerr",
+   "snippet": "FDP-Parteivorsitzender und ehemaliger Fraktionsvorsitzender, spricht über das Ampel-Aus, den Neuanfang seiner Partei und die AfD.",
+   "episodes": [
+    {
+     "date": "2026-05-30",
+     "title": "#300 - FDP-Chef: Die AfD ist rassistisch und menschenverachtend"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Christian Jungwirth",
+   "slug": "christian_jungwirth",
+   "snippet": "MMA-Kämpfer bei Oktagon, spricht über seine Vergangenheit als Drogendealer, U-Haft, Hooligan-Kämpfe und seinen Neuanfang.",
+   "episodes": [
+    {
+     "date": "2026-02-14",
+     "title": "#270 - Mit 26 Drogendealer, mit 32 MMA-Champion"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Christian Lindner",
+   "slug": "christian_lindner",
+   "snippet": "FDP-Vorsitzender und ehemaliger Bundesfinanzminister, der über das Scheitern der Ampel und Wirtschaftspolitik spricht.",
+   "episodes": [
+    {
+     "date": "2025-02-18",
+     "title": "#165 Christian Lindner: Auf 1 Mio € verzichtet, um das Richtige zu tun"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Christian Rieck",
+   "slug": "christian_rieck",
+   "snippet": "Professor und Experte für Spieltheorie, der politische Überzeugungen und gesellschaftliche Dynamiken analysiert.",
+   "episodes": [
+    {
+     "date": "2025-02-26",
+     "title": "#168 Die Grünen tun, was sie der AfD vorwerfen (Prof. Dr. Rieck)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Christian Wolf",
+   "slug": "christian_wolf",
+   "snippet": "Unternehmer und Influencer im direkten Schlagabtausch mit Jan Leyk nach einem hitzigen Online-Streit.",
+   "episodes": [
+    {
+     "date": "2025-07-19",
+     "title": "#209 Streit eskaliert komplett: Christian Wolf vs Jan Leyk"
+    },
+    {
+     "date": "2025-03-08",
+     "title": "#171 Ernährungslügen: Der wahre Grund, warum Du dick & krank wirst (Christian Wolf)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Christian Zippel",
+   "slug": "christian_zippel",
+   "snippet": "Autor und Coach, der in diesem Ausschnitt über fehlende Authentizität und Überarbeitung spricht.",
+   "episodes": [
+    {
+     "date": "2025-09-19",
+     "title": "CLIP : Arbeiten bis zum Tod - ist es das wirklich wert? (Dr. Christian Zippel)"
+    },
+    {
+     "date": "2025-09-09",
+     "title": "CLIP: Was brauchst du für ein glückliches Leben? (Dr. Christian Zippel)"
+    },
+    {
+     "date": "2025-08-23",
+     "title": "#219 Du bist nicht authentisch – Das macht dich krank"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Christoph Heuermann",
+   "slug": "christoph_heuermann",
+   "snippet": "Als „staatenlos“ bekannter Steuernomade, der über die Flaggentheorie, Auswandern und legale Steuervermeidung spricht.",
+   "episodes": [
+    {
+     "date": "2026-07-29",
+     "title": "#318 - Ist es Zeit für mich, das Land zu verlassen?"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Christoph Juhn",
+   "slug": "christoph_juhn",
+   "snippet": "Steuerberater, der darüber spricht, warum viele Unternehmer Deutschland verlassen wollen und wie Vermögende Steuern gestalten.",
+   "episodes": [
+    {
+     "date": "2025-11-01",
+     "title": "#240 Elite bereitet sich auf Crash vor - Was machst du?"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Christoph Kneidinger",
+   "slug": "christoph_kneidinger",
+   "snippet": "Mitglied der Band Mountain Crew, das über die Realität der Musikindustrie und rund 130 Live-Auftritte im Jahr spricht.",
+   "episodes": [
+    {
+     "date": "2026-01-08",
+     "title": "#259 - Sie lachten über diesen Song - Jetzt singen ihn Millionen"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Constantin Buschmann",
+   "slug": "constantin_buschmann",
+   "snippet": "Geschäftsführer der Luxusmarke BRABUS, der über Unternehmensführung, Verantwortung und Leistungsbereitschaft in Deutschland spricht.",
+   "episodes": [
+    {
+     "date": "2025-04-12",
+     "title": "#181 Leistung ist hier verpönt – und das zerstört Deutschland (Constantin Buschmann)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Daniel Abt",
+   "slug": "daniel_abt",
+   "snippet": "Ehemaliger Formel-E-Werksfahrer und Unternehmer im Familienbetrieb ABT, der die deutsche Autoindustrie kritisiert.",
+   "episodes": [
+    {
+     "date": "2026-11-04",
+     "title": "#349 - Wir verlieren das, worauf wir stolz waren (Ex-Rennfahrer)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Daniele Ganser",
+   "slug": "daniele_ganser",
+   "snippet": "Historiker und Friedensforscher, der in diesem Ausschnitt aus Folge #238 Chinas Aufstieg mit der Entwicklung westlicher Staaten vergleicht.",
+   "episodes": [
+    {
+     "date": "2025-11-14",
+     "title": "CLIP: China baut das größte Imperium - während wir uns selbst zerstören"
+    },
+    {
+     "date": "2025-11-04",
+     "title": "CLIP: Der wahre Feind sitzt nicht in Moskau"
+    },
+    {
+     "date": "2025-10-28",
+     "title": "CLIP: Merz will uns alle opfern - für Amerika!"
+    },
+    {
+     "date": "2025-10-25",
+     "title": "#238 - Historiker packt aus: \"Putin hat recht!\""
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Dieter Lange",
+   "slug": "dieter_lange",
+   "snippet": "Langjähriger Coach, Redner und Abenteurer, der über Urvertrauen, Weisheitslehren und das Verhältnis von Geld und Glück spricht.",
+   "episodes": [
+    {
+     "date": "2025-11-29",
+     "title": "#248 Das Universum sorgt für dich - ich bin der lebende Beweis"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Dominic von Proeck",
+   "slug": "dominic_von_proeck",
+   "snippet": "KI-Pionier und Gründer des Schulungs-Unternehmens Leaders of AI, der über den Einsatz von KI-Agenten und Führung spricht.",
+   "episodes": [
+    {
+     "date": "2026-07-15",
+     "title": "#313 - Masterclass: Alles, was du über KI wissen musst"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Elias Gudwis",
+   "slug": "elias_gudwis",
+   "snippet": "Studierter Philosoph und Betreiber einer Ghostwriting-Agentur, der über Genetik, Veranlagung und Chancengleichheit spricht.",
+   "episodes": [
+    {
+     "date": "2026-10-31",
+     "title": "#347 - Er enthüllt die Forschung, die keiner sehen darf (Philosoph)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Elina Novak",
+   "slug": "elina_novak",
+   "snippet": "Mutter, die gemeinsam mit ihrem Mann nach langjährigem Kinderwunsch über eine Leihmutterschaft in der Ukraine Eltern wurde.",
+   "episodes": [
+    {
+     "date": "2025-08-28",
+     "title": "#220 Babys auf Bestellung: Ist eine ethische Leihmutterschaft möglich?"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Eloy Quent",
+   "slug": "eloy_quent",
+   "snippet": "Ehemaliger Polizist, der in diesem Ausschnitt aus Folge #175 über Kriminalität und Justiz in Deutschland spricht.",
+   "episodes": [
+    {
+     "date": "2025-06-06",
+     "title": "CLIP: Deshalb werden Täter in Deutschland nicht mehr bestraft (Ex-Polizist)"
+    },
+    {
+     "date": "2025-03-22",
+     "title": "#175 Ex-Polizist: Ausländerkriminalität außer Kontrolle (Eloy Quent)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Emilia",
+   "slug": "emilia",
+   "snippet": "OnlyFans-Creatorin (@emilialeexo), die Einblicke in ihre Arbeit und die Motivation zahlender Kunden gibt.",
+   "episodes": [
+    {
+     "date": "2025-03-19",
+     "title": "#174 Goldgrube Only-Fans: Warum selbst verheiratete Männer zahlen"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Erik Ahrens",
+   "slug": "erik_ahrens",
+   "snippet": "Ehemaliger Politikberater und Publizist, der über Politik, Identität und gesellschaftliche Tabus spricht.",
+   "episodes": [
+    {
+     "date": "2025-06-04",
+     "title": "#196 Verbotene Folge: Selbst für Naz*s zu rechts (Erik Ahrens)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Eugen Drewermann",
+   "slug": "eugen_drewermann",
+   "snippet": "Theologe und Tiefenpsychologe, der in diesem Ausschnitt aus Folge #212 über Erziehung, Gewalt und gesellschaftliche Eskalation spricht.",
+   "episodes": [
+    {
+     "date": "2025-09-16",
+     "title": "CLIP: So werden junge Menschen zu Tätern erzogen (Eugen Drewerman)"
+    },
+    {
+     "date": "2025-07-30",
+     "title": "#212 So treiben sie uns in den 3. Weltkrieg (Dr. Eugen Drewermann)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Fabio Perlungo",
+   "slug": "fabio_perlungo",
+   "snippet": "Rapper des Hip-Hop-Duos Genetikk (bekannt als Karuzo/Kappa), der über Kunstfreiheit und das Canceln während der Corona-Zeit spricht.",
+   "episodes": [
+    {
+     "date": "2025-09-10",
+     "title": "#224 Wir haben das System angegriffen - und wurden gecancelt (Genetikk)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Fabio Schäfer",
+   "slug": "fabio_schaefer",
+   "snippet": "Extremsportler und Teilnehmer von „7 vs. Wild“, der über Panikattacken, MMA-Kämpfe und Survival-Abenteuer spricht.",
+   "episodes": [
+    {
+     "date": "2025-03-05",
+     "title": "#170 - 7 vs. Wild, MMA-Kämpfe & Leben unter Bären (Fabio Schäfer)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Fedor Holz",
+   "slug": "fedor_holz",
+   "snippet": "Poker-Weltstar und Multimillionär, der über Entscheidungsfindung unter extremem Druck und Lebensstrategien spricht.",
+   "episodes": [
+    {
+     "date": "2025-10-29",
+     "title": "#239 Menschen sind Algorithmen - Ich kenne den Code"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Fernando Schiffer",
+   "slug": "fernando_schiffer",
+   "snippet": "Ehemaliges Mitglied der Hells Angels und der Bandidos, der über seinen Ausstieg aus dem Rockermilieu berichtet.",
+   "episodes": [
+    {
+     "date": "2025-05-15",
+     "title": "#190 Sind die Hells Angels wirklich böse? (Ex-Mitglied Fernando S.)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Florian Hansemann",
+   "slug": "florian_hansemann",
+   "snippet": "Professioneller Hacker, der erklärt, wie Cyberkriminelle in Unternehmen und Smartphones eindringen.",
+   "episodes": [
+    {
+     "date": "2025-11-06",
+     "title": "#241: Cyber-Soldat: So arbeiten Hacker wirklich!"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Frank Thelen",
+   "slug": "frank_thelen",
+   "snippet": "Tech-Investor und „Höhle der Löwen“-Juror, spricht über KI, humanoide Roboter, die Zukunft der Arbeit und Venture Capital.",
+   "episodes": [
+    {
+     "date": "2026-02-07",
+     "title": "#268 - KI übernimmt in 2 Jahren - wir sind nicht bereit"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Frank Urbaniok",
+   "slug": "frank_urbaniok",
+   "snippet": "Forensischer Psychologe, der über die Begutachtung von Gewalttätern, Migration und Kriminalität spricht.",
+   "episodes": [
+    {
+     "date": "2026-08-08",
+     "title": "#321 - Ich weiß, warum die Elite so krank ist (Forensiker)"
+    }
+   ],
+   "in_ronzheimer_r3": true
+  },
+  {
+   "name": "Frauke Petry",
+   "slug": "frauke_petry",
+   "snippet": "Ehemalige AfD-Vorsitzende, spricht über die Geschichte der AfD, Björn Höcke und die gekürzte Vorgängerfolge.",
+   "episodes": [
+    {
+     "date": "2026-06-24",
+     "title": "#307 - Deshalb musste der Höcke Podcast zensiert werden"
+    },
+    {
+     "date": "2025-09-18",
+     "title": "#227 Der deutsche Staat ist das Problem. (Frauke Petry & Thomas Kemmerich)"
+    },
+    {
+     "date": "2025-02-15",
+     "title": "#164 AfD-Gründerin: Darum sind so viele Politiker inkompetent (Frauke Petry)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Gerald Hüther",
+   "slug": "gerald_huether",
+   "snippet": "Hirnforscher und Bestsellerautor, spricht über Lebendigsein, das Ende von Hierarchien und seine Flucht aus der DDR.",
+   "episodes": [
+    {
+     "date": "2026-04-25",
+     "title": "#290 - Deshalb fühlst du dich schlecht (Gerald Hüther)"
+    }
+   ],
+   "in_ronzheimer_r3": true
+  },
+  {
+   "name": "Gerd Ganteför",
+   "slug": "gerd_gantefoer",
+   "snippet": "Pensionierter Physikprofessor, der über Klimadebatten, Meinungsfreiheit an Universitäten und den Zustand Deutschlands spricht.",
+   "episodes": [
+    {
+     "date": "2025-11-26",
+     "title": "#247 - IQ sinkt, Wirtschaft stirbt - aber Hauptsache Klima"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Gerd Kommer",
+   "slug": "gerd_kommer",
+   "snippet": "Vermögensverwalter und Finanzexperte, der über Humankapital, finanzielle Freiheit und Generationenvermögen spricht.",
+   "episodes": [
+    {
+     "date": "2025-12-13",
+     "title": "#252 - Der einzige Podcast über Finanzen, den Du brauchst"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Giuseppe Fusaro",
+   "slug": "giuseppe_fusaro",
+   "snippet": "Früherer Nürnberger Promi-Wirt mit krimineller Jugend, der später seinen Besitz verlor und auf Sinnsuche ging.",
+   "episodes": [
+    {
+     "date": "2026-12-02",
+     "title": "#359 - Die Mafia hatte Angst vor mir (Guiseppe Fusaro)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Gopal Norbert Klein",
+   "slug": "gopal_norbert_klein",
+   "snippet": "Trauma-Therapeut im Clip aus Folge #186 über familiäre Prägungen und psychische Gesundheit.",
+   "episodes": [
+    {
+     "date": "2025-06-20",
+     "title": "CLIP: Deine Eltern machen dich krank (Trauma-Therapeut)"
+    },
+    {
+     "date": "2025-05-01",
+     "title": "#186 Warum geht es uns schlecht, obwohl wir alles haben? (Trauma-Therapeut Gopal Norbert Klein)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Gregor Gysi",
+   "slug": "gregor_gysi",
+   "snippet": "Langjähriger Bundestagsabgeordneter und Linken-Politiker, der über die Glaubwürdigkeit der Politik und den Zustand der Demokratie spricht.",
+   "episodes": [
+    {
+     "date": "2025-01-25",
+     "title": "#158 Gregor Gysi rechnet mit Altparteien ab"
+    }
+   ],
+   "in_ronzheimer_r3": true
+  },
+  {
+   "name": "Hamed Abdel-Samad",
+   "slug": "hamed_abdel_samad",
+   "snippet": "Politologe sowie Islam- und Religionskritiker, der unter Polizeischutz lebt und über Islamismus und autoritäre Machtstrukturen spricht.",
+   "episodes": [
+    {
+     "date": "2026-11-18",
+     "title": "#354 - Sie wollen Deutschland erobern - Strategie der Islamisten"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Hamid Mossadegh",
+   "slug": "hamid_mossadegh",
+   "snippet": "Aus dem Automagazin GRIP bekannter Luxusautohändler im Clip aus Folge #185 über Erfolg und die Scheinwelt der Superreichen.",
+   "episodes": [
+    {
+     "date": "2025-07-11",
+     "title": "CLIP: Arm statt Armani: Die Tarnung der Superreichen"
+    },
+    {
+     "date": "2025-06-09",
+     "title": "CLIP: Die dreckige Wahrheit der Luxuswelt (Hamid Mossadegh)"
+    },
+    {
+     "date": "2025-04-26",
+     "title": "#185 Erfolg ist eine Scheinwelt (Hamid Mossadegh von GRIP)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Hans-Georg Maaßen",
+   "slug": "hans_georg_maassen",
+   "snippet": "Ehemaliger Präsident des Bundesamtes für Verfassungsschutz über staatliche Überwachung, seine Entlassung 2018 und die WerteUnion.",
+   "episodes": [
+    {
+     "date": "2025-06-21",
+     "title": "#201 Deutscher Geheimdienst: So werden wir alle überwacht (Hans-Georg Maaßen)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Harald Martenstein",
+   "slug": "harald_martenstein",
+   "snippet": "Langjähriger Tagesspiegel-Kolumnist und Journalist, spricht über sein Karriereende und seine Rede gegen ein AfD-Verbot.",
+   "episodes": [
+    {
+     "date": "2026-05-27",
+     "title": "#299 - Ich verteidigte nicht die AfD - sondern die Demokratie"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Helmut Sterz",
+   "slug": "helmut_sterz",
+   "snippet": "Pensionierter Pfizer-Chef-Toxikologe, kritisiert die Corona-Impfkampagnen und berichtet über seine Aussage vor der Enquetekommission.",
+   "episodes": [
+    {
+     "date": "2026-05-09",
+     "title": "#294 - Ex-Pfizer-Toxikologe: „Es war ein Menschenversuch“"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Herman-Johan Xennt",
+   "slug": "herman_johan_xennt",
+   "snippet": "Gründer und Betreiber des Cyberbunkers in Traben-Trarbach, der über das Polizeiverfahren, Verschlüsselung und staatliche Überwachung spricht.",
+   "episodes": [
+    {
+     "date": "2025-09-13",
+     "title": "#225 Die totale Überwachung ist längst Realität (Xennt)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Holger Friedrich",
+   "slug": "holger_friedrich",
+   "snippet": "Verleger und Käufer der Berliner Zeitung, spricht über seine Stasi-Vergangenheit, die Wende und Medienkritik.",
+   "episodes": [
+    {
+     "date": "2026-05-02",
+     "title": "#292 - Ost-Deutschland: „Selbst schuld, wenn die Russen kommen“"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Horst Lüning",
+   "slug": "horst_luening",
+   "snippet": "Diplom-Ingenieur und Gründer von Whisky.de, der über Staatsfinanzen, Inflation und die Sperrung seines YouTube-Kanals spricht.",
+   "episodes": [
+    {
+     "date": "2026-11-14",
+     "title": "#352 - Sie versuchen, die große Krise zu vertuschen (Horst Lüning)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Ilan Stephani",
+   "slug": "ilan_stephani",
+   "snippet": "Autorin und ehemalige Prostituierte im Clip aus Folge #214 über ihre Erfahrungen im Bordell.",
+   "episodes": [
+    {
+     "date": "2025-08-22",
+     "title": "CLIP: Im Puff wird mehr geweint als gestöhnt (Ex-Prostituierte)"
+    },
+    {
+     "date": "2025-08-12",
+     "title": "CLIP: Mein erstes Mal als Prostituierte (Ilan Stephani)"
+    },
+    {
+     "date": "2025-08-06",
+     "title": "#214 Ex-Prostituierte: 9 von 10 Menschen sind innerlich tot"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Isabel Gülck",
+   "slug": "isabel_guelck",
+   "snippet": "Partyschlager-Sängerin, bekannt als Isi Glück, die über Politik im Schlager und die Debatte um „Layla“ spricht.",
+   "episodes": [
+    {
+     "date": "2026-10-19",
+     "title": "#343 - Was verboten wird, wird erst richtig groß (Ballermann-Star)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Jack Nasher",
+   "slug": "jack_nasher",
+   "snippet": "Verhandlungsexperte und Professor im Clip aus Folge #205 über Strategien der Verhandlungspsychologie.",
+   "episodes": [
+    {
+     "date": "2025-07-15",
+     "title": "CLIP: Das verbotene Wissen der Superreichen (Jack Nasher)"
+    },
+    {
+     "date": "2025-07-05",
+     "title": "#205 Verhandlungs-Psychologie: So geben Dir andere, was Du willst (Jack Nasher)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Jan Leyk",
+   "slug": "jan_leyk",
+   "snippet": "Influencer und Reality-TV-Darsteller im direkten Schlagabtausch mit Christian Wolf nach einem hitzigen Online-Streit.",
+   "episodes": [
+    {
+     "date": "2025-07-19",
+     "title": "#209 Streit eskaliert komplett: Christian Wolf vs Jan Leyk"
+    },
+    {
+     "date": "2025-05-19",
+     "title": "#191 Kaputte Gesellschaft: Was mit der Welt nicht stimmt (Jan Leyk)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Jan van Aken",
+   "slug": "jan_van_aken",
+   "snippet": "Promovierter Biologe und Linken-Vorsitzender, spricht über sein gekürztes Bundestagsgehalt, ein AfD-Verbot, Migration und Vermögensverteilung.",
+   "episodes": [
+    {
+     "date": "2026-03-07",
+     "title": "#276 - Die Faschos sitzen jetzt neben mir (Jan van Aken)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Jasmin Friesen",
+   "slug": "jasmin_friesen",
+   "snippet": "Gründerin von „Liebe zur Bibel“ im Clip aus Folge #203 über Satanismus und christlichen Glauben.",
+   "episodes": [
+    {
+     "date": "2025-07-08",
+     "title": "CLIP: Deshalb verkaufen sie ihre Seele an Satan! (Jasmin Friesen)"
+    },
+    {
+     "date": "2025-06-28",
+     "title": "#203 Ich wollte sterben – dann kam Jesus! (Jasmin Friesen)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Jens Lehrich",
+   "slug": "jens_lehrich",
+   "snippet": "Comedian („Baumann und Clausen“) und Moderator des alternativen Medienformats „Fair Talk“.",
+   "episodes": [
+    {
+     "date": "2025-04-02",
+     "title": "#178 Wer entscheidet, was wir wissen dürfen? (Jens Lehrich - Fair Talk)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Jens Söring",
+   "slug": "jens_soering",
+   "snippet": "Ehemaliger Häftling eines US-Doppelmord-Prozesses, der über 33 Jahre Haft, den Fall Haysom und sein Leben danach spricht.",
+   "episodes": [
+    {
+     "date": "2025-09-27",
+     "title": "#230 Jens Söring: Ist die Wahrheit anders, als alle denken?"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Joachim Gerlach",
+   "slug": "joachim_gerlach",
+   "snippet": "Unternehmer, Informatiker und Long-Covid-Experte, der zu Umweltgiften sowie Long-Covid- und Post-Vac-Erkrankungen forscht.",
+   "episodes": [
+    {
+     "date": "2026-09-16",
+     "title": "#332 - Zwei Drittel infiziert: Bin ich auch betroffen?"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Joachim Steinhöfel",
+   "slug": "joachim_steinhoefel",
+   "snippet": "Medienanwalt, der Ben Berndt in der Klage gegen die Landesanstalt für Medien NRW vertritt.",
+   "episodes": [
+    {
+     "date": "2026-10-28",
+     "title": "#346 - EILMELDUNG: Ich verklage die Landesanstalt für Medien NRW"
+    },
+    {
+     "date": "2026-05-16",
+     "title": "#296 - Ich habe Deutschland 16 Mal verklagt - und gewonnen"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Joana Cotar",
+   "slug": "joana_cotar",
+   "snippet": "Bundestagsabgeordnete, die über Transparenz, Politikbetrieb und Missstände hinter den Kulissen des Bundestags spricht.",
+   "episodes": [
+    {
+     "date": "2025-03-29",
+     "title": "#177 Der Bundestag ist nur Fassade (Abgeordnete enthüllt)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Johannes Hartl",
+   "slug": "johannes_hartl",
+   "snippet": "Theologe und Philosoph, der über Glauben, Selbsttäuschung und moderne Moralvorstellungen spricht.",
+   "episodes": [
+    {
+     "date": "2025-10-18",
+     "title": "#236 Warum du ohne Glauben nicht leben kannst (Johannes Hartl)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "John Leake",
+   "slug": "john_leake",
+   "snippet": "Amerikanischer True-Crime-Autor, der über Verbrechen sowie seine Thesen zu Impfung und Virus-Ursprung der Corona-Pandemie spricht.",
+   "episodes": [
+    {
+     "date": "2026-12-05",
+     "title": "#360 - Corona war nur eins ihrer Spielchen (John Leake)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Jonathan Laufer",
+   "slug": "jonathan_laufer",
+   "snippet": "YouTube-Stratege, aus dessen Gespräch in Folge #222 dieser Ausschnitt über politische Gäste bei {ungeskriptet} stammt.",
+   "episodes": [
+    {
+     "date": "2025-09-12",
+     "title": "CLIP: Rechte kommen, Linke nicht – woran liegt das? (Ben)"
+    },
+    {
+     "date": "2025-09-03",
+     "title": "#222 Deshalb ist {ungeskriptet} explodiert - Dr. YouTube"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Joyce Ilg",
+   "slug": "joyce_ilg",
+   "snippet": "Diplom-Ingenieurin, Schauspielerin, Autorin und YouTuberin, spricht über Shitstorms, Cancel Culture, Humor und Spiritualität.",
+   "episodes": [
+    {
+     "date": "2026-04-11",
+     "title": "#286 - Ein Alien zeigte mir, was in 2026 passieren wird (Joyce Ilg)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Julia Klöckner",
+   "slug": "julia_kloeckner",
+   "snippet": "CDU-Bundestagsabgeordnete und Schatzmeisterin, die über Migration, Wirtschaftspolitik und innere Sicherheit spricht.",
+   "episodes": [
+    {
+     "date": "2025-01-29",
+     "title": "#159 Wie machen wir Deutschland wieder sicher? (Julia Klöckner, CDU)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Julia Ruhs",
+   "slug": "julia_ruhs",
+   "snippet": "Journalistin, die über ihre ARD-Reportage zu Migration, ihren Abschied beim Format und Meinungsvielfalt im ÖRR spricht.",
+   "episodes": [
+    {
+     "date": "2025-09-20",
+     "title": "#228 ÖRR am Tiefpunkt: Julia Ruhs gecancelt"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Julia Wilke",
+   "slug": "julia_wilke",
+   "snippet": "Ärztin, die über ihre Erfahrungen im Kassenmodell, Gesundheit und Prävention spricht.",
+   "episodes": [
+    {
+     "date": "2025-04-28",
+     "title": "#184 Das Gesundheitssystem braucht dich krank (Ärztin packt aus)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Julian Reichelt",
+   "slug": "julian_reichelt",
+   "snippet": "Ehemaliger Kriegsreporter und früherer Chefredakteur der Bild-Zeitung, der über Politik, Medien und Konformitätsdruck spricht.",
+   "episodes": [
+    {
+     "date": "2026-11-07",
+     "title": "#350 - Unser blinder Gehorsam wird uns umbringen - Julian Reichelt"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Jörg Dahlmann",
+   "slug": "joerg_dahlmann",
+   "snippet": "Langjähriger Fußballkommentator und TV-Moderator, spricht über das Ende seiner TV-Karriere und die „Sprachpolizei“ bei Sendern.",
+   "episodes": [
+    {
+     "date": "2026-06-20",
+     "title": "#306 - Fußball-Moderator: Die Sprachpolizei beendete meine Karriere"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Jörg Sprave",
+   "slug": "joerg_sprave",
+   "snippet": "Erfolgreicher YouTuber, Spiegel-Bestsellerautor und Waffenhändler, der über Selbstverteidigung und das deutsche Waffenrecht spricht.",
+   "episodes": [
+    {
+     "date": "2025-05-10",
+     "title": "#189 Deutschland will, dass du wehrlos bist  (Jörg Sprave)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Jürgen Höller",
+   "slug": "juergen_hoeller",
+   "snippet": "Motivationstrainer und Unternehmer, der über seine Insolvenz, seinen Neuanfang und Persönlichkeitsentwicklung spricht.",
+   "episodes": [
+    {
+     "date": "2025-01-01",
+     "title": "#151 Niemand wird dich retten (Motivations-Guru Jürgen Höller)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Kai Diekmann",
+   "slug": "kai_diekmann",
+   "snippet": "Ehemaliger Chefredakteur der BILD-Zeitung, der über die Macht der Medien, Helmut Kohl und die Wulff-Affäre spricht.",
+   "episodes": [
+    {
+     "date": "2026-07-11",
+     "title": "#312 - Ex-BILD-Chef zerlegt meine größte Überzeugung"
+    }
+   ],
+   "in_ronzheimer_r3": true
+  },
+  {
+   "name": "Kai-Uwe Steck",
+   "slug": "kai_uwe_steck",
+   "snippet": "Ehemaliger Wirtschaftsanwalt und Cum-Ex-Kronzeuge, spricht über den Cum-Ex-Finanzskandal und politische Verstrickungen.",
+   "episodes": [
+    {
+     "date": "2026-01-24",
+     "title": "#264 - ENTHÜLLUNG: Politiker vertuschen Milliarden-Betrug"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Karl Ess",
+   "slug": "karl_ess",
+   "snippet": "Unternehmer und Fitness-Influencer, der in diesem Ausschnitt aus Folge #67 über Geld, Frauen und Veganismus spricht.",
+   "episodes": [
+    {
+     "date": "2025-10-14",
+     "title": "CLIP: Die dreckige Doppelmoral der Frauen (Karl Ess)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Kassra Zargaran",
+   "slug": "kassra_zargaran",
+   "snippet": "Ehemaliger Hells Angel und Ex-Zuhälter, der über zwölf Jahre Haft, seinen Ausstieg aus dem Milieu und sein Leben als Vater spricht.",
+   "episodes": [
+    {
+     "date": "2025-11-08",
+     "title": "#242 - 12 Jahre Knast: Bin ich ein guter Mensch? (Ex-Hells Angel)"
+    },
+    {
+     "date": "2025-03-01",
+     "title": "#169 Ex-Mitglied riskiert sein Leben: Wahrheit über Hells Angels"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Kaya Yanar",
+   "slug": "kaya_yanar",
+   "snippet": "Comedian und TV-Moderator, spricht über seinen Erfolg mit „Was guckst du?“, abgelehnte Millionenverträge und seine Karriere.",
+   "episodes": [
+    {
+     "date": "2026-02-18",
+     "title": "#271 - Sie boten mir Millionen - Ich sollte mit meiner Seele bezahlen"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Kayvan Soufi-Siavash",
+   "slug": "kayvan_soufi_siavash",
+   "snippet": "Ehemaliger Reporter (auch bekannt als Ken Jebsen), der über Cancel Culture, Mediennarrative und persönliche Ausgrenzung spricht.",
+   "episodes": [
+    {
+     "date": "2025-12-20",
+     "title": "#254 - Verbotener Gast: Darf dieser Podcast online bleiben?"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Kemal Üres",
+   "slug": "kemal_ueres",
+   "snippet": "Gastronom und Berater („Gastroflüsterer“), spricht über schwere Depressionen trotz finanziellem Erfolg und seinen persönlichen Durchbruch.",
+   "episodes": [
+    {
+     "date": "2026-02-04",
+     "title": "#267 - Als ich alles hatte, wollte ich nicht mehr leben"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Kevin Tewe",
+   "slug": "kevin_tewe",
+   "snippet": "Gründer einer der größten Influencer-Management-Agenturen Deutschlands, der über gesellschaftliche Spaltung und Social Media spricht.",
+   "episodes": [
+    {
+     "date": "2025-01-04",
+     "title": "#152 Deswegen ist die Gesellschaft so gespalten (Kevin Tewe)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Kuni",
+   "slug": "kuni",
+   "snippet": "Ehemaliger SEK-Beamter und YouTuber, der über Krisenszenarien, innere Sicherheit und Vorbereitung auf den Ernstfall spricht.",
+   "episodes": [
+    {
+     "date": "2025-01-08",
+     "title": "#153 Kommt der Krieg auch zu uns? (Ex-SEK Kuni packt aus)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Lars Winkelsdorf",
+   "slug": "lars_winkelsdorf",
+   "snippet": "Investigativjournalist und gerichtlich bestellter Sachverständiger für Schusswaffen, der über illegale Waffen und die Justiz spricht.",
+   "episodes": [
+    {
+     "date": "2026-09-19",
+     "title": "#333 - Wie kann ich mir illegal eine Waffe besorgen?"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Manuel Ostermann",
+   "slug": "manuel_ostermann",
+   "snippet": "Bundespolizist und Gewerkschafter, der über seine Einsätze seit 2015 und Bedrohungen gegen seine Person spricht.",
+   "episodes": [
+    {
+     "date": "2026-11-11",
+     "title": "#351 - “Ich habe gesehen, was auf Deutschland zurollt\" (Polizist)"
+    }
+   ],
+   "in_ronzheimer_r3": true
+  },
+  {
+   "name": "Marc Friedrich",
+   "slug": "marc_friedrich",
+   "snippet": "Clip aus Folge #208 mit Marc Friedrich über die wirtschaftliche und gesellschaftliche Zukunft Deutschlands.",
+   "episodes": [
+    {
+     "date": "2025-09-05",
+     "title": "CLIP: Wohin, wenn Deutschland scheitert? (Marc Friedrich)"
+    },
+    {
+     "date": "2025-08-19",
+     "title": "CLIP: Sie wollen nicht, dass du das über den Tod weißt (Marc Friedrich)"
+    },
+    {
+     "date": "2025-08-08",
+     "title": "CLIP: Unser Geld wird wertlos - Warum Politiker jetzt Krieg brauchen (Marc Friedrich)"
+    },
+    {
+     "date": "2025-07-22",
+     "title": "CLIP: Millionäre verlassen Deutschland – wissen sie mehr als wir? (Marc Friedrich)"
+    },
+    {
+     "date": "2025-07-18",
+     "title": "CLIP: Deutschland am Abgrund - Das Schlimmste kommt erst noch (Marc Friedrich)"
+    },
+    {
+     "date": "2025-07-16",
+     "title": "#208 Deutschland scheitert (Marc Friedrich)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Marcel Miserius",
+   "slug": "marcel_miserius",
+   "snippet": "Ehemaliger Schulleiter in Brandenburg und früherer Athletiktrainer, der über Gewalt an Schulen, Gerichtsverfahren und seinen Absturz spricht.",
+   "episodes": [
+    {
+     "date": "2026-09-26",
+     "title": "#335 - Ich traue mich, die Wahrheit zu sagen - Ex-Schulleiter"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Marcin Zabinski",
+   "slug": "marcin_zabinski",
+   "snippet": "Weltreisender („Freiformation“), der über seine Erfahrungen im Ausland und gesellschaftliche Entwicklungen in Deutschland spricht.",
+   "episodes": [
+    {
+     "date": "2025-06-11",
+     "title": "#198 Deutschland verändert sich - Ich bin raus! (Marcin Zabinski / Freiformation)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Marco Scheel",
+   "slug": "marco_scheel",
+   "snippet": "Wirtschaftsingenieur und Gründer von Nordwolle auf Rügen, der über seine Erfahrungen mit der deutschen Bürokratie berichtet.",
+   "episodes": [
+    {
+     "date": "2026-09-09",
+     "title": "#330 - Unsere Bürokratie bricht uns das Genick (Nordwolle-Gründer)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Marcus Prinz von Anhalt",
+   "slug": "marcus_prinz_von_anhalt",
+   "snippet": "Clip aus Folge #217 über den Aufstieg von Marcus Prinz von Anhalt im Rotlicht-Milieu.",
+   "episodes": [
+    {
+     "date": "2025-08-29",
+     "title": "CLIP: So wurde ich zum König des Rotlichts (Prinz Marcus)"
+    },
+    {
+     "date": "2025-08-16",
+     "title": "#217 Prinz Marcus: Warum er nicht so ist, wie alle denken"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Markus Krall",
+   "slug": "markus_krall",
+   "snippet": "Banken-Berater und Risikomanager, der über das Finanzsystem, politische Korruption und wirtschaftliche Interessen hinter Kriegen spricht.",
+   "episodes": [
+    {
+     "date": "2026-10-17",
+     "title": "#342 - Das Ende von Deutschland steht bevor (Markus Krall)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Markus Rühl",
+   "slug": "markus_ruehl",
+   "snippet": "Ehemaliger Profi-Bodybuilder, Unternehmer und Content-Creator, der über Leistungssport, Steroide und Disziplin spricht.",
+   "episodes": [
+    {
+     "date": "2026-07-25",
+     "title": "#317 - Dumme Bodybuilder bringen sich um (Markus Rühl)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Martin Wehrle",
+   "slug": "martin_wehrle",
+   "snippet": "Karriereberater, YouTuber und Buchautor, der über Politik, Demokratie und gesellschaftliches Miteinander spricht.",
+   "episodes": [
+    {
+     "date": "2025-05-02",
+     "title": "#187 Ist die Demokratie noch zu retten? (Martin Wehrle)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Mathilda Huss",
+   "slug": "mathilda_huss",
+   "snippet": "Promovierte Biologin und Betreiberin der Location des Potsdamer Treffens 2024, die über die Correctiv-Reportage und ihre Sicht darauf spricht.",
+   "episodes": [
+    {
+     "date": "2025-10-25",
+     "title": "#237 - Verfassungsschutz jagt Biologin – die verbotene Wahrheit"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Matthias A. Narr",
+   "slug": "matthias_a_narr",
+   "snippet": "YouTuber und Autor („BiasedSkeptic“), der mit Boris von Morgenstern über dessen Video und politische Themen diskutiert.",
+   "episodes": [
+    {
+     "date": "2025-02-05",
+     "title": "#161 Rechter YouTuber im Kreuzfeuer: Die Abrechnung (Morgenstern vs BiasedSkeptic)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Matthias Beerbaum",
+   "slug": "matthias_beerbaum",
+   "snippet": "Immobilien-Experte und Investor, der über den Aufbau eines Immobilienportfolios ohne Eigenkapital spricht.",
+   "episodes": [
+    {
+     "date": "2026-07-22",
+     "title": "#316 - So profitierst du von Deutschlands Absturz"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Max Mannhart",
+   "slug": "max_mannhart",
+   "snippet": "Chefredakteur von Apollo News, der über den Aufbau seiner Redaktion und Angriffe auf seine Reporter berichtet.",
+   "episodes": [
+    {
+     "date": "2026-10-10",
+     "title": "#340 - Die Pressefreiheit ist bedroht - wir sind der Beweis"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Maximilian Krah",
+   "slug": "maximilian_krah",
+   "snippet": "AfD-Politiker und Abgeordneter im Europäischen Parlament, der über seine Partei und politische Lösungsansätze spricht.",
+   "episodes": [
+    {
+     "date": "2025-01-18",
+     "title": "#156 AfD-Realtalk mit Dr. Maximilian Krah"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Maximilian Millmann",
+   "slug": "maximilian_millmann",
+   "snippet": "Ehemaliger Fallschirmjäger-Feldwebel und Afghanistan-Veteran, der über Kriegserfahrungen, das Töten und PTBS spricht.",
+   "episodes": [
+    {
+     "date": "2026-11-30",
+     "title": "#358 - Töten hat mir Spaß gemacht (Max Millmann)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Melanie Amann",
+   "slug": "melanie_amann",
+   "snippet": "Ehemalige SPIEGEL-Chefredakteurin und AfD-Expertin, diskutiert über Journalismus, die AfD und Verantwortung im Podcasting.",
+   "episodes": [
+    {
+     "date": "2026-05-20",
+     "title": "#297 - Ex-Spiegel-Chefredakteurin: \"Dein Podcast ist gefährlich\""
+    }
+   ],
+   "in_ronzheimer_r3": true
+  },
+  {
+   "name": "Melanie Schneppershoff",
+   "slug": "melanie_schneppershoff",
+   "snippet": "Berichtet von ihrer von Gewalt und Verwahrlosung geprägten Kindheit, ihrer Zeit im Kinderheim und ihrem Leben als junge Mutter.",
+   "episodes": [
+    {
+     "date": "2026-05-06",
+     "title": "#293 - Der Staat wollte mich für's Kinderkriegen bezahlen"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Michael Kyrath",
+   "slug": "michael_kyrath",
+   "snippet": "Vater einer erstochenen Tochter über den Verlust seines Kindes, systemisches Versagen und die Suche nach Gerechtigkeit.",
+   "episodes": [
+    {
+     "date": "2025-08-30",
+     "title": "#221 Meine Tochter wurde erstochen - und Deutschland schweigt"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Michael Lüders",
+   "slug": "michael_lueders",
+   "snippet": "Nahost-Experte, spricht über Geopolitik, Moralismus in der Politik und drohende Versorgungsengpässe.",
+   "episodes": [
+    {
+     "date": "2026-05-13",
+     "title": "#295 - Ende 2026: Es wird uns am Nötigsten mangeln (Nahost-Experte)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Michael Nehls",
+   "slug": "michael_nehls",
+   "snippet": "Mediziner und ehemaliger Leiter einer Biotech-Firma, spricht über Lithium, mentale Gesundheit und Pandemien.",
+   "episodes": [
+    {
+     "date": "2026-04-04",
+     "title": "#284 - Pharma-Insider enthüllt: So werden Pandemien geplant"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Michael Schmidt-Salomon",
+   "slug": "michael_schmidt_salomon",
+   "snippet": "Philosoph, Autor und Sprecher einer religionskritischen Denkfabrik, der über Lagerdenken und die politische Brandmauer spricht.",
+   "episodes": [
+    {
+     "date": "2026-11-21",
+     "title": "#355 - Die Brandmauer hat unser Miteinander zerstört (Philosoph)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Michael Spitzbart",
+   "slug": "michael_spitzbart",
+   "snippet": "Arzt für Prävention und Kritiker der Pharmaindustrie, spricht über essentielle Medizin und Krankheitsprophylaxe.",
+   "episodes": [
+    {
+     "date": "2026-07-01",
+     "title": "#309 - So manipuliert die Pharmaindustrie unsere Ärzte"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Michael Steiner",
+   "slug": "michael_steiner",
+   "snippet": "Biohacker (bekannt als Iron Mike), der über Peptide, Hormone und leistungssteigernde Substanzen spricht.",
+   "episodes": [
+    {
+     "date": "2025-11-22",
+     "title": "#246 Diese illegalen Substanzen machen Ärzte arbeitslos"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Michelle Gollan",
+   "slug": "michelle_gollan",
+   "snippet": "YouTuberin („Eingollan“) im Clip aus Folge #199 über Journalismus und mediale Berichterstattung.",
+   "episodes": [
+    {
+     "date": "2025-07-04",
+     "title": "CLIP: Y-Kollektiv: Wie viel Lüge verträgt der Journalismus? (Eingollan)"
+    },
+    {
+     "date": "2025-06-24",
+     "title": "CLIP: Sie nennen mich N*azi, weil ich ehrlich bin (Youtuberin Eingollan)"
+    },
+    {
+     "date": "2025-06-14",
+     "title": "#199 Bin ich radikal oder seid ihr blind? (Youtuberin Eingollan)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Mike Wappler",
+   "slug": "mike_wappler",
+   "snippet": "Als „Milliarden Mike“ bekannter Betrüger, der über seine millionenschweren Betrügereien berichtet.",
+   "episodes": [
+    {
+     "date": "2026-07-18",
+     "title": "#314 - Diese Geschichte ist zu verrückt, um wahr zu sein"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Naomi Seibt",
+   "slug": "naomi_seibt",
+   "snippet": "Als „Anti-Greta“ bekannt gewordene YouTuberin, die in den USA politisches Asyl beantragt hat.",
+   "episodes": [
+    {
+     "date": "2026-11-16",
+     "title": "#353 - Ich kenne Merkels größtes Geheimnis (Naomi Seibt)"
+    }
+   ],
+   "in_ronzheimer_r3": true
+  },
+  {
+   "name": "Nikita Udovichenko",
+   "slug": "nikita_udovichenko",
+   "snippet": "Content Creator und Reisender (Nikibrah), berichtet von seiner Reise nach Syrien und Begegnungen mit IS-Kämpfern.",
+   "episodes": [
+    {
+     "date": "2026-01-21",
+     "title": "#263 - Urlaub in Syrien: Meine Reise zum IS"
+    },
+    {
+     "date": "2025-12-27",
+     "title": "#256 - VEGAN-BEEF eskaliert komplett! (Raffaela vs. Nikita)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Niko Rittenau",
+   "slug": "niko_rittenau",
+   "snippet": "Ernährungswissenschaftler und Bestsellerautor über Ernährungsmythen, vegane Ernährung und wissenschaftliche Erkenntnisse.",
+   "episodes": [
+    {
+     "date": "2025-08-09",
+     "title": "#215 Alles was du über gesunde Ernährung weißt ist falsch  (Niko Rittenau)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Nina Maleika",
+   "slug": "nina_maleika",
+   "snippet": "Deutschsprachige Aktivistin auf palästinensischer Seite, die über den Gaza-Konflikt und ihren persönlichen Weg spricht.",
+   "episodes": [
+    {
+     "date": "2025-02-01",
+     "title": "#160 Verstehen wir den Gaza Konflikt falsch? (Nina Maleika)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Oliver Munz",
+   "slug": "oliver_munz",
+   "snippet": "Produzent des Hip-Hop-Duos Genetikk (bekannt als Sikk), der über künstlerische Unabhängigkeit und Gesellschaftskritik spricht.",
+   "episodes": [
+    {
+     "date": "2025-09-10",
+     "title": "#224 Wir haben das System angegriffen - und wurden gecancelt (Genetikk)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Oliver Pocher",
+   "slug": "oliver_pocher",
+   "snippet": "Comedian, der in diesem Ausschnitt aus Folge #235 Deutschlands Entwicklung und Meinungskultur kritisiert.",
+   "episodes": [
+    {
+     "date": "2025-10-31",
+     "title": "CLIP: Pocher rechnet ab: Deshalb hat Deutschland keine Zukunft mehr!"
+    },
+    {
+     "date": "2025-10-28",
+     "title": "CLIP: Woke-Diktatur: Lachen verboten?! (Oliver Pocher)"
+    },
+    {
+     "date": "2025-10-17",
+     "title": "#235 Früher war ich lustig - Heute bin ich N@zi (Oliver Pocher)"
+    }
+   ],
+   "in_ronzheimer_r3": true
+  },
+  {
+   "name": "Oliver Ruppel",
+   "slug": "oliver_ruppel",
+   "snippet": "Hypnosetherapeut, der im Streitgespräch über gesellschaftliche Muster, Realitätsbezug und das Böse diskutiert.",
+   "episodes": [
+    {
+     "date": "2025-12-06",
+     "title": "#250 Wer heute Woke ist, wäre früher N@zi gewesen (Therapeuten)"
+    },
+    {
+     "date": "2025-02-13",
+     "title": "#163 Wir haben nichts aus der Nazi-Zeit gelernt (Oliver Ruppel)"
+    },
+    {
+     "date": "2025-01-11",
+     "title": "#154 Angst bestimmt dein Leben - Du merkst es nur nicht (Oliver Ruppel)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Oliver Schröm",
+   "slug": "oliver_schroem",
+   "snippet": "Investigativjournalist und ehemaliger CORRECTIV-Chefredakteur, der über den Cum-Ex-Skandal und die Nord-Stream-Sprengung spricht.",
+   "episodes": [
+    {
+     "date": "2026-10-14",
+     "title": "#341 - Er verrät mir, wer Nord Stream gesprengt hat (Journalist)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Oskar Lafontaine",
+   "slug": "oskar_lafontaine",
+   "snippet": "Ehemaliger saarländischer Ministerpräsident, Bundesfinanzminister und BSW-Mitbegründer, der über Krieg und Frieden sowie deutsche Politik spricht.",
+   "episodes": [
+    {
+     "date": "2026-08-22",
+     "title": "#325 - Merz führt uns in den Krieg - und keiner stoppt ihn"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Ottogerd Karasch",
+   "slug": "ottogerd_karasch",
+   "snippet": "Ehemaliger Elitesoldat und Survival-YouTuber, bekannt als Otto Bulletproof, der am Lagerfeuer in Schweden über Heimat und Wehrhaftigkeit spricht.",
+   "episodes": [
+    {
+     "date": "2026-07-20",
+     "title": "#315 - Elitesoldat: „Nur Feiglinge fliehen nach Dubai“"
+    },
+    {
+     "date": "2025-08-15",
+     "title": "CLIP: Deutsche Soldaten in Afghanistan - Die Wahrheit"
+    },
+    {
+     "date": "2025-08-03",
+     "title": "#213 Elite Soldat: Die brutale Realität des Krieges (Otto Bulletproof)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Paola Maria Ingoglia",
+   "slug": "paola_maria_ingoglia",
+   "snippet": "Influencerin und Webvideoproduzentin (bekannt als Paola Maria), spricht Ben Berndt auf eine frühere Folge an und blickt hinter ihre öffentliche Fassade.",
+   "episodes": [
+    {
+     "date": "2026-03-21",
+     "title": "#280 - Du hast mein Leben ruiniert – heute stelle ich dich zur Rede"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Paul Ronzheimer",
+   "slug": "paul_ronzheimer",
+   "snippet": "Kriegsreporter und stellvertretender Chefredakteur der BILD, der über Propaganda und Medienberichterstattung spricht.",
+   "episodes": [
+    {
+     "date": "2025-05-24",
+     "title": "#193 Kriegs-Propaganda: So manipulieren uns Medien (BILD, Paul Ronzheimer)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Pavel Saper",
+   "slug": "pavel_saper",
+   "snippet": "E-Commerce-Insider, Berater und Unternehmer über die Geschäftspraktiken und das System hinter Amazon.",
+   "episodes": [
+    {
+     "date": "2025-08-20",
+     "title": "#218 Amazon exposed: Das größte Abzocker-System der Welt? (Pavel Saper)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Peter Hahne",
+   "slug": "peter_hahne",
+   "snippet": "Langjähriger ZDF-Moderator, spricht über den Öffentlich-Rechtlichen Rundfunk, Politik und Medienkritik.",
+   "episodes": [
+    {
+     "date": "2026-03-28",
+     "title": "#282 - Der ZDF-Mann, der zu viel weiß (Peter Hahne)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Petra Bracht",
+   "slug": "petra_bracht",
+   "snippet": "Ärztin und Teil des Gesundheits-YouTube-Duos „Liebscher & Bracht“, das über Schmerztherapie und Ernährung spricht.",
+   "episodes": [
+    {
+     "date": "2025-04-09",
+     "title": "#180 Liebscher & Bracht: Warum werden sie vom System bekämpft?"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Philip Hopf",
+   "slug": "philip_hopf",
+   "snippet": "Finanzanalyst und Podcaster, der in diesem Ausschnitt aus Folge #197 politische Entwicklungen in Deutschland kommentiert.",
+   "episodes": [
+    {
+     "date": "2025-10-17",
+     "title": "CLIP:  Jetzt ist die Demokratie wirklich abgeschafft (Philip Hopf)"
+    },
+    {
+     "date": "2025-06-27",
+     "title": "CLIP: So zerstört der Staat seine eigenen Bürger (Philip Hopf)"
+    },
+    {
+     "date": "2025-06-07",
+     "title": "#197 So verrät Deutschland sein eigenes Volk (Philip Hopf)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Philipp Burger",
+   "slug": "philipp_burger",
+   "snippet": "Lead-Sänger der Rockband Frei.Wild, der über seine Vergangenheit in der Skinhead-Szene und jahrelanges Canceln spricht.",
+   "episodes": [
+    {
+     "date": "2026-01-03",
+     "title": "#258 - Frei.Wild heißt die Band - Freiwild sind die Fans"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Philipp Rafetseder",
+   "slug": "philipp_rafetseder",
+   "snippet": "Frontmann der Partyschlager-Band Mountain Crew, der über den dreijährigen Kampf hinter dem viralen Hit 'Der Oktopus' spricht.",
+   "episodes": [
+    {
+     "date": "2026-01-08",
+     "title": "#259 - Sie lachten über diesen Song - Jetzt singen ihn Millionen"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Pierre Vogel",
+   "slug": "pierre_vogel",
+   "snippet": "Ehemaliger Profiboxer und einer der bekanntesten islamischen Prediger Deutschlands.",
+   "episodes": [
+    {
+     "date": "2025-05-31",
+     "title": "#195 Wie gefährlich ist der Islam wirklich? (Pierre Vogel)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Raffaela Raab",
+   "slug": "raffaela_raab",
+   "snippet": "Überzeugte Veganerin und Aktivistin, die in einer dreistündigen Debatte über Ernährung und Moral diskutiert.",
+   "episodes": [
+    {
+     "date": "2025-12-27",
+     "title": "#256 - VEGAN-BEEF eskaliert komplett! (Raffaela vs. Nikita)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Rainer Langhans",
+   "slug": "rainer_langhans",
+   "snippet": "85-jähriger Mitbegründer der Kommune 1, der über die 68er-Bewegung, seine Krebserkrankung und den Umgang mit dem Tod spricht.",
+   "episodes": [
+    {
+     "date": "2025-11-12",
+     "title": "#243 Das Leben hat mir Krebs geschenkt (Rainer Langhans)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Rainer Schanz",
+   "slug": "rainer_schanz",
+   "snippet": "Ehemaliger Elitepolizist nach 35 Jahren bei Spezialeinheiten, Personenschutz und BND, der über Missstände in Deutschland spricht.",
+   "episodes": [
+    {
+     "date": "2025-12-10",
+     "title": "#251 - Elitepolizist: Deutschland hat die Kontrolle verloren"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Rainer Zitelmann",
+   "slug": "rainer_zitelmann",
+   "snippet": "Historiker und ehemaliger Linksextremer über seinen politischen Wandel sowie seine Forschung zu Nationalsozialismus und Sozialismus.",
+   "episodes": [
+    {
+     "date": "2025-07-26",
+     "title": "#211  Sind wir blind für die Gefahren unserer Zeit? (Dr. Dr. Rainer Zitelmann)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Ralf Schuler",
+   "slug": "ralf_schuler",
+   "snippet": "Ehemaliger BILD-Kanzlerkorrespondent und Politikchef bei NIUS, der über Machtmechanismen in Berlin und seinen Bruch mit Axel Springer spricht.",
+   "episodes": [
+    {
+     "date": "2026-08-01",
+     "title": "#319 - Merkel-Insider: Ich habe gesehen, wie sie uns manipulierte"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Randolf Jorberg",
+   "slug": "randolf_jorberg",
+   "snippet": "Unternehmer und ehemaliger Barbesitzer in Kapstadt, spricht über seinen Kampf gegen die Mafia, seine ADHS-Diagnose und deutsche Ängste.",
+   "episodes": [
+    {
+     "date": "2026-01-31",
+     "title": "#266 - Angst regiert Deutschland - und zerstört unsere Zukunft"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Raphael Bonelli",
+   "slug": "raphael_bonelli",
+   "snippet": "Psychiater und Psychoanalytiker, der im Streitgespräch über moralischen Narzissmus und das Böse im Menschen diskutiert.",
+   "episodes": [
+    {
+     "date": "2025-12-06",
+     "title": "#250 Wer heute Woke ist, wäre früher N@zi gewesen (Therapeuten)"
+    },
+    {
+     "date": "2025-11-07",
+     "title": "CLIP: Karriere und Familie ist ein Märchen (Psychiater)"
+    },
+    {
+     "date": "2025-10-24",
+     "title": "CLIP: Psychiater: Diese Männer bleiben für immer allein"
+    },
+    {
+     "date": "2025-08-01",
+     "title": "CLIP: Für viele Frauen ist P**nosucht wie Ehebruch (Dr. Raphael Bonelli)"
+    },
+    {
+     "date": "2025-07-25",
+     "title": "CLIP: Das Märchen der modernen Frau (Dr. Raphael Bonelli)"
+    },
+    {
+     "date": "2025-07-01",
+     "title": "CLIP: Deshalb sind \"Traumfrauen\" einsam (Dr. Raphael Bonelli)"
+    },
+    {
+     "date": "2025-06-18",
+     "title": "#200 Deshalb zerbrechen Beziehungen (Psychiater Dr. Raphael Bonelli)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Ricarda Lang",
+   "slug": "ricarda_lang",
+   "snippet": "Ehemalige Grünen-Parteivorsitzende, spricht über Politik, Corona-Aufarbeitung, Sondervermögen, Migration und die AfD.",
+   "episodes": [
+    {
+     "date": "2026-06-13",
+     "title": "#304 - Corona, Migration, AfD - Ricarda Lang im Realtalk"
+    }
+   ],
+   "in_ronzheimer_r3": true
+  },
+  {
+   "name": "Rick Azas",
+   "slug": "rick_azas",
+   "snippet": "Erfolgreicher deutscher TikToker und Social-Media-Influencer, der über seinen Werdegang und die Schattenseiten des Erfolgs spricht.",
+   "episodes": [
+    {
+     "date": "2025-03-26",
+     "title": "#176 Wie dumme Inhalte Millionen bringen (Rick Azas)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Robert Fleischer",
+   "slug": "robert_fleischer",
+   "snippet": "Journalist und Gründer von Exopolitik Deutschland, der seit Jahren zum UFO-Phänomen recherchiert.",
+   "episodes": [
+    {
+     "date": "2026-10-21",
+     "title": "#344 - Hier geht etwas vor sich – keiner weiß, was (UFO-Experte)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Roger Köppel",
+   "slug": "roger_koeppel",
+   "snippet": "Eigentümer der „Weltwoche“, früherer Schweizer Nationalrat und ehemaliger Chefredakteur der „Welt“, der die deutsche Politik kritisiert.",
+   "episodes": [
+    {
+     "date": "2026-09-12",
+     "title": "#331 - Schweizer: Deutschland hat Demokratie nicht verstanden"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Roland Liebscher-Bracht",
+   "slug": "roland_liebscher_bracht",
+   "snippet": "Teil des Gesundheits-YouTube-Duos „Liebscher & Bracht“, das über Schmerztherapie und Kritik am Gesundheitssystem spricht.",
+   "episodes": [
+    {
+     "date": "2025-04-09",
+     "title": "#180 Liebscher & Bracht: Warum werden sie vom System bekämpft?"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Roman Reher",
+   "slug": "roman_reher",
+   "snippet": "Als „Blocktrainer“ bekannter Bitcoin-Erklärer und Unternehmer, der über das Geldsystem und Bitcoin spricht.",
+   "episodes": [
+    {
+     "date": "2026-08-05",
+     "title": "#320 - Das Geldsystem kippt gerade - und keiner merkt es"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Ronen Steinke",
+   "slug": "ronen_steinke",
+   "snippet": "Promovierter Jurist und leitender Politikredakteur der Süddeutschen Zeitung, der ein AfD-Verbotsverfahren befürwortet.",
+   "episodes": [
+    {
+     "date": "2026-10-05",
+     "title": "#338 - AfD-Verbot: Ich diskutiere mit einem linken Journalisten"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Sabine Mertens",
+   "slug": "sabine_mertens",
+   "snippet": "Ehemalige Mitarbeiterin eines Impfzentrums, spricht über den Tod ihres Sohnes Pascal nach der COVID-Impfung und ihre Klage gegen BioNTech.",
+   "episodes": [
+    {
+     "date": "2026-01-28",
+     "title": "#265 - Ich impfte gegen COVID - dann starb mein Sohn"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Sahra Wagenknecht",
+   "slug": "sahra_wagenknecht",
+   "snippet": "Gründerin des BSW und Spitzenpolitikerin, die über Medien, das Parteiensystem und Konflikte in ihrer Partei spricht.",
+   "episodes": [
+    {
+     "date": "2026-09-02",
+     "title": "#328 - Sie tanzen, während das Land brennt - Sahra Wagenknecht"
+    },
+    {
+     "date": "2025-12-03",
+     "title": "#249 - Geheimer Wahlbetrug: Merz bald vorbei?"
+    },
+    {
+     "date": "2025-02-20",
+     "title": "#166 So beeinflussen Medien die Wahl - Sahra Wagenknecht packt aus"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Salim Samatou",
+   "slug": "salim_samatou",
+   "snippet": "Comedian und studierter Historiker, spricht über die wirtschaftliche Demontage Deutschlands, Geburtenraten und digitale Zensur.",
+   "episodes": [
+    {
+     "date": "2026-07-04",
+     "title": "#310 - Sie zerstören eure Heimat! (Salim Samatou)"
+    },
+    {
+     "date": "2025-10-10",
+     "title": "CLIP: Wir werden alle vera*scht - und merken es nicht"
+    },
+    {
+     "date": "2025-10-08",
+     "title": "#231 Migrant schockiert - Wie können Deutsche nur so blind sein?"
+    },
+    {
+     "date": "2025-10-03",
+     "title": "CLIP: Der gefährlichste Podcast der Geschichte (Salim Samatou)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Sarah Manseck",
+   "slug": "sarah_manseck",
+   "snippet": "Ehemalige Top-Managerin eines DAX-Konzerns und Partnerin von Ben Berndt, die über Karriere, Mutterschaft und ihren Zusammenbruch spricht.",
+   "episodes": [
+    {
+     "date": "2025-12-23",
+     "title": "#255 - Ex-Managerin: Was erfolgreiche Frauen verschweigen"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Sascha Drache",
+   "slug": "sascha_drache",
+   "snippet": "Stiftungsexperte und Gründer einer Bildungsstiftung, der über Vermögensschutz und Familienstiftungen spricht.",
+   "episodes": [
+    {
+     "date": "2026-08-12",
+     "title": "#322 - So sichern elitäre Familien ihre Macht (Stiftungsexperte)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Sebastian Diemer",
+   "slug": "sebastian_diemer",
+   "snippet": "Unternehmer und mehrfacher Gründer über Millionen-Exits, finanzielle Freiheit und Vermögensaufbau.",
+   "episodes": [
+    {
+     "date": "2025-06-25",
+     "title": "#202 Warum andere reich werden – und Du nicht (Sebastian Diemer)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Sebastian Kurz",
+   "slug": "sebastian_kurz",
+   "snippet": "Ehemaliger österreichischer Bundeskanzler und Außenminister, der über die Migrationskrise 2015 und die Schließung der Balkanroute spricht.",
+   "episodes": [
+    {
+     "date": "2026-11-25",
+     "title": "#356 - 2015: Ich war der Böse in Europa (Sebastian Kurz)"
+    }
+   ],
+   "in_ronzheimer_r3": true
+  },
+  {
+   "name": "Sepehr Bahadori",
+   "slug": "sepehr_bahadori",
+   "snippet": "Erfolgreicher deutscher Natural Bodybuilder („BroSep“) und Fitness-Unternehmer, der über Training und Ernährung spricht.",
+   "episodes": [
+    {
+     "date": "2025-05-07",
+     "title": "#188 Mit Eis und Pizza zum Traumkörper (BroSep)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Serdar Karabiyik",
+   "slug": "serdar_karabiyik",
+   "snippet": "Comedian (Künstlername Serdar Karibik), der über seinen steinigen Weg von der Hauptschule und einem Neuanfang in Australien bis auf große Comedy-Bühnen spricht.",
+   "episodes": [
+    {
+     "date": "2026-01-10",
+     "title": "#260 - Sie lachen über meine Gags – aber nie über meinen Weg"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Serdar Somuncu",
+   "slug": "serdar_somuncu",
+   "snippet": "Comedian und Provokateur, der über Meinungsfreiheit, Medienkritik und seine schwere Kindheit spricht.",
+   "episodes": [
+    {
+     "date": "2025-11-15",
+     "title": "#244 Comedian schockiert - Wie können Deutsche nur so feige sein?"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Sergei Netschajew",
+   "slug": "sergei_netschajew",
+   "snippet": "Botschafter der Russischen Föderation in Deutschland, der über die angespannten deutsch-russischen Beziehungen spricht.",
+   "episodes": [
+    {
+     "date": "2026-09-05",
+     "title": "#329 - Eskalation mit Russland: Das muss jetzt passieren!"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Shayan Garcia",
+   "slug": "shayan_garcia",
+   "snippet": "YouTuber, Comedian und Podcaster („Die Deutschen“), der über Herkunft, Migration und seine Erfahrungen beim ZDF spricht.",
+   "episodes": [
+    {
+     "date": "2026-09-30",
+     "title": "#336 - “Migranten lachen über unsere Justiz” - Shayan Garcia"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Shi Heng Yi",
+   "slug": "shi_heng_yi",
+   "snippet": "Shaolin-Meister des Shaolin Temple Europe im Clip aus Folge #211 über die Kontrolle durch das Unterbewusstsein.",
+   "episodes": [
+    {
+     "date": "2025-09-02",
+     "title": "CLIP: Dein Unter-Bewusstsein kontrolliert dich (du merkst es nicht)"
+    },
+    {
+     "date": "2025-08-05",
+     "title": "CLIP: So entwickelst du mentale Stärke (Shaolin-Geheimnis)"
+    },
+    {
+     "date": "2025-07-29",
+     "title": "CLIP: Dein Ego will nicht, dass du DAS erkennst (Shi Heng Yi)"
+    },
+    {
+     "date": "2025-07-24",
+     "title": "#210 Shaolin Meister: Der Westen ist krank und alle schweigen"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Shi Heng Zuan",
+   "slug": "shi_heng_zuan",
+   "snippet": "Shaolin-Meister des Shaolin Temple Europe im Clip aus Folge #211 über die Kontrolle durch das Unterbewusstsein.",
+   "episodes": [
+    {
+     "date": "2025-09-02",
+     "title": "CLIP: Dein Unter-Bewusstsein kontrolliert dich (du merkst es nicht)"
+    },
+    {
+     "date": "2025-08-05",
+     "title": "CLIP: So entwickelst du mentale Stärke (Shaolin-Geheimnis)"
+    },
+    {
+     "date": "2025-07-24",
+     "title": "#210 Shaolin Meister: Der Westen ist krank und alle schweigen"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Simon Bergmann",
+   "slug": "simon_bergmann",
+   "snippet": "Medienanwalt, der über Verdachtsberichterstattung und das bewusste Kalkulieren der Presse mit Rechtsbrüchen spricht.",
+   "episodes": [
+    {
+     "date": "2026-01-14",
+     "title": "#261 - Promi-Anwalt: Die Presse bricht bewusst das Gesetz"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Sophie-Marie Schulz",
+   "slug": "sophie_marie_schulz",
+   "snippet": "Politik-Ressortleiterin bei der Berliner Zeitung, diskutiert über ihren Artikel zum Höcke-Gespräch und Haltungsjournalismus.",
+   "episodes": [
+    {
+     "date": "2026-06-17",
+     "title": "#305 - Streitgespräch: Ich stelle Hauptstadt-Journalistin zur Rede"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Stefan Homburg",
+   "slug": "stefan_homburg",
+   "snippet": "Finanzwissenschaftler und Mitglied der Enquetekommission des Bundestags, spricht über RKI-Protokolle und die Corona-Aufarbeitung.",
+   "episodes": [
+    {
+     "date": "2026-04-22",
+     "title": "#289 - Neue Beweise: Alles war gelogen (Prof. Dr. Homburg)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Stefan Lemcke",
+   "slug": "stefan_lemcke",
+   "snippet": "Mitgründer von Ankerkraut, der über Unternehmensgründung, Depressionen und die Reaktionen auf den Verkauf an Nestlé spricht.",
+   "episodes": [
+    {
+     "date": "2026-08-26",
+     "title": "#326 - F*ck You Money ist nicht real (Ankerkraut-Gründer)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Stefan Weissgerber",
+   "slug": "stefan_weissgerber",
+   "snippet": "Physiotherapeut, Personal Trainer und Fitness-YouTuber („Coach Stef“), der mit der Fitness-Influencer-Branche abrechnet.",
+   "episodes": [
+    {
+     "date": "2025-04-16",
+     "title": "#182 Fitness Influencer haben keine Ahnung - Coach Stef rechnet ab"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Steffen Henssler",
+   "slug": "steffen_henssler",
+   "snippet": "TV-Koch, Unternehmer und Gastronom, spricht über den Tod seiner Mutter, die Sterneküche, Scheitern und Erfolg.",
+   "episodes": [
+    {
+     "date": "2026-02-25",
+     "title": "#273 - Der Tod lehrte mich die Lust am Leben"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Stephan Pütz",
+   "slug": "stephan_puetz",
+   "snippet": "Mehrfacher MMA-Champion, Extremsportler und Tierschützer, der über sein Nahtod-Erlebnis und mentale Stärke spricht.",
+   "episodes": [
+    {
+     "date": "2025-04-05",
+     "title": "#179  Warum der Tod ihm keine Angst mehr macht (Stephan Pütz)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Sylvia Pantel",
+   "slug": "sylvia_pantel",
+   "snippet": "Ehemalige CDU-Bundestagsabgeordnete und WerteUnion-Mitglied, die über ihren Parteiaustritt und das politische System spricht.",
+   "episodes": [
+    {
+     "date": "2025-02-08",
+     "title": "#162 So wird unsere Heimat ruiniert – Sylvia Pantel spricht Klartext!"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Tahir Chaudhry",
+   "slug": "tahir_chaudhry",
+   "snippet": "Deutschsprachiger Journalist, spricht über seine langjährigen Recherchen zu den Epstein-Files, Geheimdiensten und Machteliten.",
+   "episodes": [
+    {
+     "date": "2026-03-14",
+     "title": "#278 - Epstein: Es ist noch widerlicher, als wir glauben"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Tarek Baé",
+   "slug": "tarek_bae",
+   "snippet": "Journalist sowie Gründer und Chefredakteur des Berliner Mediums Itidal, der über den Gaza-Krieg und die deutsche Berichterstattung spricht.",
+   "episodes": [
+    {
+     "date": "2026-11-28",
+     "title": "#357 - “Israel verübt einen Genozid in Gaza” - Tarek Baé"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Thomas Kemmerich",
+   "slug": "thomas_kemmerich",
+   "snippet": "Ehemaliger FDP-Politiker und kurzzeitiger Ministerpräsident Thüringens, der über den Politkrimi 2020 und seinen Parteiaustritt spricht.",
+   "episodes": [
+    {
+     "date": "2025-09-18",
+     "title": "#227 Der deutsche Staat ist das Problem. (Frauke Petry & Thomas Kemmerich)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Thomas Stein",
+   "slug": "thomas_stein",
+   "snippet": "Ehemaliger Musik-Manager und DSDS-Juror, gibt Einblicke hinter die Kulissen der Musikbranche und spricht über Arbeitsmoral.",
+   "episodes": [
+    {
+     "date": "2026-06-06",
+     "title": "#302 - Merz hat recht: Wir sollten mehr arbeiten (Ex-Manager)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Tim Heldt",
+   "slug": "tim_heldt",
+   "snippet": "YouTuber und Meinungsblogger (KuchenTV), spricht über Klagen, hohe Anwaltskosten, Beef und das deutsche Rechtssystem.",
+   "episodes": [
+    {
+     "date": "2026-01-18",
+     "title": "#262 - Was darf man noch sagen?"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Tobias Huch",
+   "slug": "tobias_huch",
+   "snippet": "Politischer Streamer, ehemaliger Hacker und Flüchtlingshelfer in Kriegsgebieten, der über Morddrohungen, Exil und seine Pro-Israel-Position spricht.",
+   "episodes": [
+    {
+     "date": "2025-12-17",
+     "title": "#253 Hacker schockiert: Die schlagen Köpfe ab und feiern"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Tom-Oliver Regenauer",
+   "slug": "tom_oliver_regenauer",
+   "snippet": "System- und Elitenkritiker sowie ehemaliger Musik-Produzent und IT-Berater, der über Machtstrukturen und ein Leben abseits des Systems spricht.",
+   "episodes": [
+    {
+     "date": "2026-08-29",
+     "title": "#327 - Ich habe Angst, dass er recht hat (Tom-Oliver Regenauer)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Tomislav Primorac",
+   "slug": "tomislav_primorac",
+   "snippet": "Immobilien-Influencer („Immo Tommy“) über seinen geschäftlichen Aufstieg, Vorwürfe zu Schrottimmobilien und Morddrohungen.",
+   "episodes": [
+    {
+     "date": "2025-07-12",
+     "title": "#207 Schrott-Immobilien & Abzocke? Die Wahrheit über Immo Tommy"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Torsten Heinrich",
+   "slug": "torsten_heinrich",
+   "snippet": "Militär-Experte und Betreiber des YouTube-Kanals „Militär & Geschichte“, spricht über Geopolitik, den Ukraine-Krieg und seine Auswanderung.",
+   "episodes": [
+    {
+     "date": "2026-04-18",
+     "title": "288 - Was dir die Tagesschau verschweigt (Militär-Experte)"
+    }
+   ],
+   "in_ronzheimer_r3": true
+  },
+  {
+   "name": "Ulf Poschardt",
+   "slug": "ulf_poschardt",
+   "snippet": "Ehemaliger Chefredakteur der WELT und promovierter Kulturwissenschaftler, der über Journalismus, Corona-Maßnahmen und Europa spricht.",
+   "episodes": [
+    {
+     "date": "2026-08-19",
+     "title": "#324 - Die Journalisten sind gescheitert - du bist der Beweis"
+    }
+   ],
+   "in_ronzheimer_r3": true
+  },
+  {
+   "name": "Ulrich Siegmund",
+   "slug": "ulrich_siegmund",
+   "snippet": "AfD-Spitzenkandidat für das Ministerpräsidentenamt in Sachsen-Anhalt, der über seinen politischen Weg und seine Ziele spricht.",
+   "episodes": [
+    {
+     "date": "2026-08-15",
+     "title": "#323 - Der gefährlichste Mann Deutschlands: Ulrich Siegmund"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Ulrike Guérot",
+   "slug": "ulrike_guerot",
+   "snippet": "Ehemalige Professorin für Europapolitik, spricht über ihre Entlassung, Cancel Culture, Covid und Europa.",
+   "episodes": [
+    {
+     "date": "2026-02-28",
+     "title": "#274 - Epstein, Ukraine, Covid - Uns müsste schlecht werden"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Ursula Ehrhorn",
+   "slug": "ursula_ehrhorn",
+   "snippet": "Ärztin, die gemeinsam mit Joachim Gerlach Long-Covid- und Post-Vac-Patienten behandelt.",
+   "episodes": [
+    {
+     "date": "2026-09-16",
+     "title": "#332 - Zwei Drittel infiziert: Bin ich auch betroffen?"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Uwe Boll",
+   "slug": "uwe_boll",
+   "snippet": "Deutscher Filmregisseur und promovierter Literaturwissenschaftler, der über seinen Film „Citizen Vigilante“, die FSK und Politik spricht.",
+   "episodes": [
+    {
+     "date": "2026-10-24",
+     "title": "#345 - Wir dürfen seinen Film nicht sehen (Filmemacher)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Vince Ebert",
+   "slug": "vince_ebert",
+   "snippet": "Physiker, Bestsellerautor und Kabarettist, der über Politikverdrossenheit und das Schweigen der gesellschaftlichen Mitte spricht.",
+   "episodes": [
+    {
+     "date": "2025-10-01",
+     "title": "#229 Dieser Comedian sagt, was ALLE denken (aber nicht sagen)"
+    },
+    {
+     "date": "2025-09-30",
+     "title": "CLIP: Millionäre haben Angst vor Diversity-Tanten (Ben rastet aus)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Wolfgang M. Schmitt",
+   "slug": "wolfgang_m_schmitt",
+   "snippet": "Linker Autor und Podcaster, der über soziale Ungleichheit, Löhne, Mieten und die Migrationsdebatte als Ablenkung spricht.",
+   "episodes": [
+    {
+     "date": "2025-10-08",
+     "title": "#233 Migration ist ein Scheinproblem - Und ködert nur Idioten!"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Wolfram Jarosch",
+   "slug": "wolfram_jarosch",
+   "snippet": "Vater von Maja T., kritisiert die rechtswidrige Auslieferung seines Kindes nach Ungarn und die Haftbedingungen in Budapest.",
+   "episodes": [
+    {
+     "date": "2026-03-18",
+     "title": "#279 - Der deutsche Staat hat mein Kind entführt (Maja T.’s Vater)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Yousefali Bidarian Nejad",
+   "slug": "yousefali_bidarian_nejad",
+   "snippet": "Rapper, Musikproduzent und Podcaster („B-Lash“), der über globale Machtstrukturen und Verschwörungstheorien spricht.",
+   "episodes": [
+    {
+     "date": "2025-04-19",
+     "title": "#183 Diese Verschwörungstheorien sind wahr geworden (B-LASH)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  },
+  {
+   "name": "Çetin Gültekin",
+   "slug": "cetin_gueltekin",
+   "snippet": "Bruder eines Opfers des Anschlags von Hanau, der über den Verlust seines Bruders Gökhan, Rassismus und die Tat spricht.",
+   "episodes": [
+    {
+     "date": "2025-01-15",
+     "title": "#155 Terror von Hanau: So war es wirklich (Çetin Gültekin)"
+    }
+   ],
+   "in_ronzheimer_r3": false
+  }
+ ]
+}

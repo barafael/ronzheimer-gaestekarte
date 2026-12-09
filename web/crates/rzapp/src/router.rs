@@ -1,5 +1,5 @@
 //! Hash-Routen: jede Ansicht ist ein teilbarer Link, die Seite bleibt reines Static Hosting.
-//! `#/`, `#/person/<key>`, `#/notebook?q=…`, `#/about`.
+//! `#/`, `#/person/<key>`, `#/ungeskriptet`, `#/ungeskriptet/person/<key>`, `#/notebook?q=…`, `#/about`.
 
 use leptos::prelude::*;
 use wasm_bindgen::prelude::*;
@@ -8,6 +8,8 @@ use wasm_bindgen::prelude::*;
 pub enum Route {
     Home,
     Person(String),
+    Ungeskriptet,
+    UngeskriptetPerson(String),
     Notebook(Option<String>),
     About,
 }
@@ -42,6 +44,13 @@ pub fn parse(hash: &str) -> Route {
             .filter(|a| valid_key(a))
             .map(Route::Person)
             .unwrap_or(Route::Home),
+        "ungeskriptet" => match arg.as_deref() {
+            Some(rest) => match rest.strip_prefix("person/") {
+                Some(k) if valid_key(k) => Route::UngeskriptetPerson(k.to_string()),
+                _ => Route::Ungeskriptet,
+            },
+            None => Route::Ungeskriptet,
+        },
         "notebook" => Route::Notebook(query.strip_prefix("q=").map(decode)),
         "about" => Route::About,
         _ => Route::Home,
@@ -52,6 +61,8 @@ pub fn href(r: &Route) -> String {
     match r {
         Route::Home => "#/".into(),
         Route::Person(k) => format!("#/person/{}", encode(k)),
+        Route::Ungeskriptet => "#/ungeskriptet".into(),
+        Route::UngeskriptetPerson(k) => format!("#/ungeskriptet/person/{}", encode(k)),
         Route::Notebook(None) => "#/notebook".into(),
         Route::Notebook(Some(q)) => format!("#/notebook?q={}", encode(q)),
         Route::About => "#/about".into(),

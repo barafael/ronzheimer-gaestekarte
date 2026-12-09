@@ -79,11 +79,19 @@ impl Person {
     }
 }
 
-pub async fn fetch_viewer_bundle(build: &str) -> Result<ViewerBundle, String> {
+pub async fn fetch_bundle(file: &str, build: &str) -> Result<ViewerBundle, String> {
     let win = web_sys::window().ok_or_else(|| "kein Browser-Fenster".to_string())?;
-    let url = format!("./data/viewer.json?v={build}");
-    let text = rzcore::web::response_text(win.fetch_with_str(&url), "viewer.json").await?;
-    serde_json::from_str(&text).map_err(|e| format!("viewer.json: {e}"))
+    let url = format!("./data/{file}?v={build}");
+    let text = rzcore::web::response_text(win.fetch_with_str(&url), file).await?;
+    serde_json::from_str(&text).map_err(|e| format!("{file}: {e}"))
+}
+
+pub async fn fetch_viewer_bundle(build: &str) -> Result<ViewerBundle, String> {
+    fetch_bundle("viewer.json", build).await
+}
+
+pub async fn fetch_ungeskriptet_bundle(build: &str) -> Result<ViewerBundle, String> {
+    fetch_bundle("ungeskriptet.json", build).await
 }
 
 pub fn topic_label(topic: &str) -> &'static str {

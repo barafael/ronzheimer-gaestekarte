@@ -198,6 +198,9 @@ def main():
             f.write(text)
     with open(os.path.join(OUT, "viewer.json"), "w", encoding="utf-8") as f:
         f.write(viewer_json)
+    ug_src = os.path.join(CORPUS, "ungeskriptet", "ungeskriptet.json")
+    if os.path.exists(ug_src):
+        shutil.copyfile(ug_src, os.path.join(OUT, "ungeskriptet.json"))
     with open(mpath, "w", encoding="utf-8") as f:
         json.dump(m, f, indent=1, ensure_ascii=False)
         f.write("\n")

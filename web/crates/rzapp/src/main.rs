@@ -21,13 +21,23 @@ use person::PersonPage;
 use router::{Route, Router, href};
 use viewer::Viewer as CloudPage;
 
+#[derive(Clone, Copy, PartialEq, Eq)]
+pub enum Podcast {
+    Ronzheimer,
+    Ungeskriptet,
+}
+
 /// Die aktuell angeklickte Person; `plot3d.js` setzt sie über `window.rzOnSelect`.
 #[derive(Clone, Copy)]
 pub struct Selection(pub RwSignal<Option<String>>);
 
-/// Sofort geladener Datensatz für Karte & Dossiers (`data/viewer.json`).
+/// Sofort geladener Datensatz für Ronzheimer (`data/viewer.json`).
 #[derive(Clone, Copy)]
 pub struct ViewerData(pub LocalResource<Result<ViewerBundle, String>>);
+
+/// Sofort geladener Datensatz für {ungeskriptet} (`data/ungeskriptet.json`).
+#[derive(Clone, Copy)]
+pub struct UngeskriptetData(pub LocalResource<Result<ViewerBundle, String>>);
 
 fn main() {
     console_error_panic_hook::set_once();
@@ -48,21 +58,31 @@ fn App() -> impl IntoView {
     provide_context(kb);
     let viewer_data = LocalResource::new(|| async { data::fetch_viewer_bundle(BUILD).await });
     provide_context(ViewerData(viewer_data));
+    let ungeskriptet_data =
+        LocalResource::new(|| async { data::fetch_ungeskriptet_bundle(BUILD).await });
+    provide_context(UngeskriptetData(ungeskriptet_data));
     let Router(route) = Router::start();
     provide_context(Router(route));
     let selected = RwSignal::new(None::<String>);
     provide_context(Selection(selected));
     install_select_callback(selected);
+    Effect::new(move |_| {
+        let _ = route.get();
+        selected.set(None);
+    });
 
     view! {
         <header class="site-header">
             <a class="brand" href="#/">
-                <span class="title">"Die Ronzheimer-Gästekarte"</span>
-                <span class="subtitle">"Drei Achsen · 307 Gäste · ein Podcast"</span>
+                <span class="title">"Podcast-Gästekarte"</span>
+                <span class="subtitle">"Drei Achsen · Ronzheimer & {ungeskriptet}"</span>
             </a>
             <nav>
                 <a class="tab" class:active=move || matches!(route.get(), Route::Home | Route::Person(_)) href="#/">
-                    "Punktwolke"
+                    "Ronzheimer"
+                </a>
+                <a class="tab" class:active=move || matches!(route.get(), Route::Ungeskriptet | Route::UngeskriptetPerson(_)) href="#/ungeskriptet">
+                    "{ungeskriptet}"
                 </a>
                 <a class="tab" class:active=move || matches!(route.get(), Route::Notebook(_)) href="#/notebook">
                     "Notizbuch"
@@ -75,8 +95,10 @@ fn App() -> impl IntoView {
         </header>
         <main>
             {move || match route.get() {
-                Route::Home => view! { <CloudPage /> }.into_any(),
-                Route::Person(key) => view! { <PersonPage slug=key /> }.into_any(),
+                Route::Home => view! { <CloudPage podcast=Podcast::Ronzheimer /> }.into_any(),
+                Route::Person(key) => view! { <PersonPage slug=key podcast=Podcast::Ronzheimer /> }.into_any(),
+                Route::Ungeskriptet => view! { <CloudPage podcast=Podcast::Ungeskriptet /> }.into_any(),
+                Route::UngeskriptetPerson(key) => view! { <PersonPage slug=key podcast=Podcast::Ungeskriptet /> }.into_any(),
                 Route::Notebook(q) => view! { <NotebookPage initial=q /> }.into_any(),
                 Route::About => view! { <About /> }.into_any(),
             }}

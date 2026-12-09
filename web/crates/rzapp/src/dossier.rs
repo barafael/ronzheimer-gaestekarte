@@ -73,7 +73,11 @@ fn short_source_label(url: &str) -> String {
 }
 
 #[component]
-pub fn Dossier(person: Person, #[prop(default = true)] link: bool) -> impl IntoView {
+pub fn Dossier(
+    person: Person,
+    #[prop(default = true)] link: bool,
+    #[prop(default = true)] show_notebook: bool,
+) -> impl IntoView {
     let conf = person.conf_label();
     let status = person.status_label();
     let identity = person.identity.clone();
@@ -160,15 +164,17 @@ pub fn Dossier(person: Person, #[prop(default = true)] link: bool) -> impl IntoV
                     </ul>
                 </div>
             })}
-            <p class="dossier-links">
-                {link.then(|| view! {
-                    <>
+            {(link || show_notebook).then(|| view! {
+                <p class="dossier-links">
+                    {link.then(|| view! {
                         <a href=href(&Route::Person(person.key.clone()))>"Eigene Seite"</a>
-                        " · "
-                    </>
-                })}
-                <a href=notebook>"Im Notizbuch abfragen"</a>
-            </p>
+                    })}
+                    {(link && show_notebook).then(|| " · ")}
+                    {show_notebook.then(|| view! {
+                        <a href=notebook>"Im Notizbuch abfragen"</a>
+                    })}
+                </p>
+            })}
         </div>
     }
 }
