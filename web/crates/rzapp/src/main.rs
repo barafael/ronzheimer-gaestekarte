@@ -95,9 +95,9 @@ fn App() -> impl IntoView {
         </header>
         <main>
             {move || match route.get() {
-                Route::Home => view! { <CloudPage podcast=Podcast::Ronzheimer /> }.into_any(),
+                Route::Home => view! { <div class="podcast-ronzheimer"><CloudPage podcast=Podcast::Ronzheimer /></div> }.into_any(),
                 Route::Person(key) => view! { <PersonPage slug=key podcast=Podcast::Ronzheimer /> }.into_any(),
-                Route::Ungeskriptet => view! { <CloudPage podcast=Podcast::Ungeskriptet /> }.into_any(),
+                Route::Ungeskriptet => view! { <article class="podcast-ungeskriptet"><CloudPage podcast=Podcast::Ungeskriptet /></article> }.into_any(),
                 Route::UngeskriptetPerson(key) => view! { <PersonPage slug=key podcast=Podcast::Ungeskriptet /> }.into_any(),
                 Route::Notebook(q) => view! { <NotebookPage initial=q /> }.into_any(),
                 Route::About => view! { <About /> }.into_any(),
