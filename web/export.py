@@ -189,6 +189,8 @@ def main():
             sys.exit("kein Datensatz ausgestellt")
         sys.exit(0 if cur.get("version") == m["version"] else "Datensatz ist veraltet")
 
+    ug_path = os.path.join(OUT, "ungeskriptet.json")
+    ug_backup = open(ug_path, encoding="utf-8").read() if os.path.exists(ug_path) else None
     if os.path.isdir(OUT):
         shutil.rmtree(OUT)
     for rel, text in entries:
@@ -196,6 +198,9 @@ def main():
         os.makedirs(os.path.dirname(dst), exist_ok=True)
         with open(dst, "w", encoding="utf-8") as f:
             f.write(text)
+    if ug_backup is not None:
+        with open(ug_path, "w", encoding="utf-8") as f:
+            f.write(ug_backup)
     with open(os.path.join(OUT, "viewer.json"), "w", encoding="utf-8") as f:
         f.write(viewer_json)
     ug_src = os.path.join(CORPUS, "ungeskriptet", "ungeskriptet.json")
