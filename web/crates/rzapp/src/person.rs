@@ -21,7 +21,7 @@ pub fn PersonPage(slug: String, #[prop(default = Podcast::Ronzheimer)] podcast: 
             href(&Route::Ungeskriptet),
             "← zurück zur {ungeskriptet}-Gästekarte",
             "Ein Gast bei {ungeskriptet} (Ben Berndt), eingeordnet auf drei Achsen.",
-            false,
+            true,
         ),
     };
     view! {

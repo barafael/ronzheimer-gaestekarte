@@ -1,6 +1,6 @@
 import json, glob, re, sys, collections, os
 base = os.path.dirname(os.path.abspath(__file__))
-R = os.path.join(base, 'research')
+R = os.path.join(base, '..', '..', 'research')
 rows, problems = [], []
 for i in range(1, 11):
     inp = [l.split(' :: ')[0] for l in open(f'{R}/batch_{i:02d}_input.txt') if ' :: ' in l]

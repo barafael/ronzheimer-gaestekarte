@@ -448,8 +448,7 @@
     });
   }
 
-  window.rzCloudRender = function (pointsJson, optsJson) {
-    const el = document.getElementById("cloud");
+  window.rzCloudRender = function (el, pointsJson, optsJson) {
     if (!el || !window.Plotly) return;
     const points = JSON.parse(pointsJson);
     const opts = JSON.parse(optsJson);

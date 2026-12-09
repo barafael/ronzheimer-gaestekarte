@@ -383,6 +383,8 @@ main { padding: clamp(0.9rem, 2vw, 1.5rem) clamp(1rem, 2.8vw, 2.2rem) 2.5rem; ma
 .stance-date { font-family: var(--mono); font-size: 0.69rem; color: var(--muted); }
 .stance-src { margin-left: auto; font-size: 0.72rem; color: var(--muted); }
 .stance-src:hover { color: var(--accent); }
+.stance-src.expired, .sources li.expired { color: var(--muted); font-style: italic; cursor: help; }
+.stance-src.expired:hover { color: var(--muted); }
 .stance-pos { font-size: 0.81rem; line-height: 1.45; margin: 0; color: #d3ddeb; }
 .stance-quote {
   margin: 0.28rem 0 0;

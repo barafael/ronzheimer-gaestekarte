@@ -5,12 +5,17 @@ Liest die laufende SurrealDB (db/ronzheimer.db, Container ronzheimer-surrealdb) 
 schreibt daraus SurrealQL-Dateien, die der Web-Worker beim Seitenaufruf lädt:
 
     schema.surql            das Schema aus ../schema.surql (nur SELECT-Rechte für Gäste)
-    data/person.surql       307 Personen
-    data/episode.surql      714 Folgen
-    data/appeared_in.surql  588 Auftritte
-    data/assessment.surql   614 Bewertungen (Runde 1 & 2)
-    data/stance.surql       belegte Einzelpositionen (Runde 2)
+    data/person.surql       493 Personen (beide Podcasts)
+    data/episode.surql      963 Folgen (Feld podcast: ronzheimer | ungeskriptet)
+    data/appeared_in.surql  844 Auftritte
+    data/assessment.surql   1107 Bewertungen (Runde 1–3)
+    data/stance.surql       1716 belegte Einzelpositionen
     manifest.json           Ladereihenfolge, Größen, Inhaltsversion
+
+Dazu die beiden sofort geladenen Bundles für Karte und Dossiers (je Podcast, aktuelle Runde web_r3):
+
+    viewer.json             RONZHEIMER.
+    ungeskriptet.json       {ungeskriptet}
 
     python3 web/export.py            # Datensatz schreiben
     python3 web/export.py --check    # Exit 1, wenn der Datensatz veraltet ist
@@ -107,8 +112,20 @@ def manifest(entries):
     }
 
 
-def build_viewer_bundle(counts):
-    people = query("SELECT * FROM person ORDER BY name;")
+def build_podcast_bundle(podcast):
+    eps = query(f"SELECT id FROM episode WHERE podcast = {json.dumps(podcast)};")
+    ep_ids = {e["id"] for e in eps}
+    edges = query("SELECT in, out FROM appeared_in;")
+    person_ids = set()
+    app_count = 0
+    for edge in edges:
+        out_id = edge["out"]["id"] if isinstance(edge["out"], dict) else edge["out"]
+        in_id = edge["in"]["id"] if isinstance(edge["in"], dict) else edge["in"]
+        if out_id in ep_ids:
+            person_ids.add(in_id)
+            app_count += 1
+
+    people = [p for p in query("SELECT * FROM person ORDER BY name;") if p["id"] in person_ids]
     assessments = query("SELECT * FROM assessment WHERE round = 'web_r3';")
     stances = query("SELECT * FROM stance WHERE round = 'web_r3';")
 
@@ -117,17 +134,19 @@ def build_viewer_bundle(counts):
         pid = a.get("person")
         if isinstance(pid, dict):
             pid = pid.get("id")
-        if pid:
+        if pid in person_ids:
             by_person[pid] = a
 
     stances_by_person = {}
+    stance_count = 0
     for st in stances:
         pid = st.get("person")
         if isinstance(pid, dict):
             pid = pid.get("id")
         pos = (st.get("position") or "").strip()
-        if not pid or not pos:
+        if pid not in person_ids or not pos:
             continue
+        stance_count += 1
         stances_by_person.setdefault(pid, []).append({
             "topic": st.get("topic") or "sonstiges",
             "axis": st.get("axis"),
@@ -163,6 +182,13 @@ def build_viewer_bundle(counts):
             "sources": [s for s in (a.get("sources") or []) if isinstance(s, str)],
             "stances": st_list,
         })
+    counts = {
+        "person": len(out_people),
+        "episode": len(ep_ids),
+        "appeared_in": app_count,
+        "assessment": len(by_person),
+        "stance": stance_count,
+    }
     return {"tables": counts, "people": out_people}
 
 
@@ -173,7 +199,8 @@ def main():
             table: query(f"SELECT count() FROM {table} GROUP ALL;")[0]["count"]
             for table, _ in TABLES
         }
-        viewer_json = json.dumps(build_viewer_bundle(counts_map), ensure_ascii=False, separators=(",", ":"))
+        viewer_json = json.dumps(build_podcast_bundle("ronzheimer"), ensure_ascii=False, separators=(",", ":"))
+        ug_json = json.dumps(build_podcast_bundle("ungeskriptet"), ensure_ascii=False, separators=(",", ":"))
     except Exception as e:  # noqa: BLE001
         sys.exit(
             f"SurrealDB nicht erreichbar ({e}).\n"
@@ -189,8 +216,6 @@ def main():
             sys.exit("kein Datensatz ausgestellt")
         sys.exit(0 if cur.get("version") == m["version"] else "Datensatz ist veraltet")
 
-    ug_path = os.path.join(OUT, "ungeskriptet.json")
-    ug_backup = open(ug_path, encoding="utf-8").read() if os.path.exists(ug_path) else None
     if os.path.isdir(OUT):
         shutil.rmtree(OUT)
     for rel, text in entries:
@@ -198,23 +223,19 @@ def main():
         os.makedirs(os.path.dirname(dst), exist_ok=True)
         with open(dst, "w", encoding="utf-8") as f:
             f.write(text)
-    if ug_backup is not None:
-        with open(ug_path, "w", encoding="utf-8") as f:
-            f.write(ug_backup)
     with open(os.path.join(OUT, "viewer.json"), "w", encoding="utf-8") as f:
         f.write(viewer_json)
-    ug_src = os.path.join(CORPUS, "ungeskriptet", "ungeskriptet.json")
-    if os.path.exists(ug_src):
-        shutil.copyfile(ug_src, os.path.join(OUT, "ungeskriptet.json"))
+    with open(os.path.join(OUT, "ungeskriptet.json"), "w", encoding="utf-8") as f:
+        f.write(ug_json)
     with open(mpath, "w", encoding="utf-8") as f:
         json.dump(m, f, indent=1, ensure_ascii=False)
         f.write("\n")
 
     counts = ", ".join(f"{table} {n}" for table, n in counts_map.items())
     print(
-        f"{len(entries) + 1} Dateien, {(sum(f['bytes'] for f in m['files']) + len(viewer_json.encode())) // 1024} KiB "
-        f"(viewer.json {len(viewer_json.encode()) // 1024} KiB), "
-        f"Version {m['version']} -> {os.path.relpath(OUT)}\n{counts}"
+        f"{len(entries) + 2} Dateien, Version {m['version']} -> {os.path.relpath(OUT)}\n"
+        f"viewer.json {len(viewer_json.encode()) // 1024} KiB | ungeskriptet.json {len(ug_json.encode()) // 1024} KiB\n"
+        f"{counts}"
     )
 
 

@@ -1,57 +1,62 @@
-# Ronzheimer-Gästekarte
+# Podcast-Gästekarte (Ronzheimer & {ungeskriptet})
 
-Die Gäste des Podcasts von Paul Ronzheimer und Filipp Piatov als dreidimensionale Punktwolke —
-links–rechts, liberal–autoritär, kollektivistisch–individualistisch — mit Personendossiers,
-Filtern und einem SurrealQL-Notizbuch.
+Politische Einordnung der Gäste von **RONZHEIMER.** (Paul Ronzheimer & Filipp Piatov, 307 Gäste, 714 Folgen)
+und **{ungeskriptet}** (Ben Berndt, 198 Gäste, 249 Folgen) im Zeitraum 2025/2026 auf drei kontinuierlichen
+Achsen (`−2.0 … +2.0`): **links–rechts**, **liberal–autoritär** und **kollektivistisch–individualistisch** —
+mit 2D-Projektionen, 3D-Raum, Personendossiers (inkl. belegter Einzelpositionen/Stances) und einem
+SurrealQL-Notizbuch direkt im Browser.
 
 **Website:** <https://barafael.github.io/ronzheimer-gaestekarte/>
 
-Die Seite ist statisch: SurrealDB 3.3 läuft als WebAssembly in einem Web-Worker, lädt den Korpus
-beim Aufruf aus `web/crates/rzapp/public/data/` und wird danach schreibgeschützt versiegelt.
-Abfragen verlassen den Browser nicht.
+Die Seite ist reines Static Hosting: Karte und Dossiers laden sofort aus kompakten JSON-Bundles
+(`viewer.json`, `ungeskriptet.json`); für das SurrealQL-Notizbuch startet SurrealDB 3.3 bei Bedarf als
+WebAssembly in einem Web-Worker und wird schreibgeschützt versiegelt. Abfragen verlassen den Browser nicht.
 
 ## Inhalt
 
-- `web/` — Leptos-Frontend, Worker, Datensatz-Export und nativer Check
-  (Details in [`web/README.md`](web/README.md))
-- `db/ronzheimer.db/` — SurrealDB-Snapshot der Recherche
-- `schema.surql` — Schema mit Lese-Rechten für Gäste
-- `research/`, `feed/`, `*.md` — Quellen, Folgen und Einordnungen der Recherche
-- `*.py` — Import-, Merge- und Export-Skripte
+- `web/` — Leptos-Frontend, Worker, Datensatz-Export und nativer Check ([`web/README.md`](web/README.md))
+- `schema.surql` — SurrealDB-Schema (`option<float>`-Achsen, `podcast`-Feld auf `episode`, `SELECT`-Rechte für Gäste)
+- `research/` — Ronzheimer-Recherche (Runden 1–3), Validierer (`check_round.py r2|r3`) und Blind-Audit (`AUDIT_R3_BLIND.md`)
+- `ungeskriptet/` — `{ungeskriptet}`-RSS-Feed, Gäste-Extraktion, Recherche (`guests_all.jsonl`) und Blind-Audit (`AUDIT_BLIND.md`)
+- `sdb.py`, `import_r1.py`, `import_round.py r2|r3`, `import_ungeskriptet.py` — SurrealDB-Client und Importer
+- `archive/r1/` — frühe Runde-0/1-Skripte und Zwischenausgaben (siehe dortiges README)
 
-## Lokal bauen
+## Lokal entwickeln & bauen
 
 ```bash
-# Datenbank starten (nur für den Export nötig)
+# 1. Datenbank starten (nur zum Importieren/Exportieren nötig)
 docker start ronzheimer-surrealdb
-
+python3 -I research/check_round.py r3
+python3 -I import_round.py r3          # vollständiger Neuaufbau: import_r1.py, import_round.py r2, … r3
+python3 -I import_ungeskriptet.py
 python3 web/export.py
-web/build.sh
 
-# nativer Check: laden, versiegeln, Beispielabfragen, Schreibschutz
+# 2. Nativer Check: laden, versiegeln, alle Beispielabfragen, Schreibschutz
 (cd web && cargo run -p rzcheck --release)
-```
 
-`web/build.sh` legt die fertige Seite in `web/crates/rzapp/dist/`. Zum Ausprobieren genügt ein
-beliebiger statischer Webserver:
+# 3. Lokal mit Trunk ausliefern (http://127.0.0.1:8772)
+(cd web/crates/rzapp && trunk serve --release)
 
-```bash
-python3 -m http.server -d web/crates/rzapp/dist
+# 4. Produktions-Build nach web/crates/rzapp/dist/
+./web/build.sh
 ```
 
 ## Veröffentlichen
 
-`.github/workflows/pages.yml` baut bei jedem Push auf `main` und veröffentlicht
-`web/crates/rzapp/dist/` über GitHub Pages. Der Build setzt `PUBLIC_URL` auf den Repo-Pfad
-(`/ronzheimer-gaestekarte/`), damit die Assets unter der Projektseite gefunden werden.
+`.github/workflows/pages.yml` baut bei jedem Push auf `main` mit Trunk (`PUBLIC_URL=/<repo>/`) und
+veröffentlicht `web/crates/rzapp/dist/` über GitHub Pages.
 
-## Daten und Deutung
+## Daten und Methodik
 
-Die Einordnung ist keine Vermessung, sondern eine mit Quellen belegte Einschätzung. `0` heißt
-Mitte, `NONE` heißt „nicht belegbar“ — fehlende Werte werden nie als 0 gelesen. Nur 24 der 307
-Gäste haben alle drei Achsen und stehen deshalb im 3D-Raum.
+- Quellen sind kanonische URLs. Die Recherche-Agenten lieferten zunächst Google-Grounding-Weiterleitungen
+  (`vertexaisearch.cloud.google.com/grounding-api-redirect/…`); sie wurden einmalig per HTTP auf ihr Ziel
+  aufgelöst. Die wenigen, die schon abgelaufen waren (HTTP 404) und der einzige Beleg sind, bleiben stehen und
+  werden im Dossier als „Quelle abgelaufen“ angezeigt.
+- Alle Achsen laufen von `−2.0` bis `+2.0` (1 Nachkommastelle); `0.0` heißt Mitte, `NONE` heißt „nicht belegbar“.
+- Alle eingeordneten Gäste beider Podcasts wurden durch unabhängige Blind-Agenten gegengeprüft
+  (`r = 0,95–0,99`, kaum Bias; Abweichungen dokumentiert in `research/AUDIT_R3_BLIND.md` und `ungeskriptet/AUDIT_BLIND.md`).
 
 ## Lizenzen
 
-Eigener Code: MIT OR Apache-2.0. SurrealDB steht unter der Business Source License 1.1; Plotly
+Eigener Code: MIT OR Apache-2.0. SurrealDB steht unter der Business Source License 1.1; Plotly (`gl3d`)
 unter der MIT-Lizenz. Die zitierten Inhalte und Quellen gehören ihren jeweiligen Urhebern.

@@ -30,12 +30,14 @@ DEFINE TABLE IF NOT EXISTS episode SCHEMAFULL
   PERMISSIONS FOR select FULL
   COMMENT 'Eine Folge aus dem offiziellen RSS-Feed';
 DEFINE FIELD IF NOT EXISTS guid        ON episode TYPE string;
+DEFINE FIELD IF NOT EXISTS podcast     ON episode TYPE string DEFAULT 'ronzheimer';
 DEFINE FIELD IF NOT EXISTS date        ON episode TYPE datetime;
 DEFINE FIELD IF NOT EXISTS title       ON episode TYPE string;
 DEFINE FIELD IF NOT EXISTS url         ON episode TYPE option<string>;
 DEFINE FIELD IF NOT EXISTS description ON episode TYPE option<string>;
 DEFINE INDEX IF NOT EXISTS episode_guid ON episode FIELDS guid UNIQUE;
 DEFINE INDEX IF NOT EXISTS episode_date ON episode FIELDS date;
+DEFINE INDEX IF NOT EXISTS episode_podcast ON episode FIELDS podcast;
 
 DEFINE TABLE IF NOT EXISTS appeared_in TYPE RELATION IN person OUT episode SCHEMAFULL
   PERMISSIONS FOR select FULL

@@ -24,6 +24,12 @@ fi
 echo "Baue Gästekarte $VERSION …"
 (cd crates/rzapp && trunk "${ARGS[@]}")
 
+# Der SurrealDB-Worker wird ohne Symbolnamen ausgeliefert (38 MB -> 26 MB, gzip 8,5 -> 7,3 MB).
+# Cargo strippt nur Debuginfo (strip = "debuginfo"), weil strip = true auch die
+# target_features-Sektion entfernt, die wasm-bindgen erwartet. Die Namen entfernt danach
+# strip_wasm.py byte-genau (wasm-opt würde neu kodieren). Der Worker hat kein SRI-Attribut.
+python3 -I strip_wasm.py crates/rzapp/dist/rzworker_bg.wasm
+
 echo
 echo "Fertig: crates/rzapp/dist/ (Version $VERSION, PUBLIC_URL=${PUBLIC_URL:-/})"
 du -sh crates/rzapp/dist

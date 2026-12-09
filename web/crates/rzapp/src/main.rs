@@ -56,13 +56,40 @@ fn install_select_callback(selected: RwSignal<Option<String>>) {
 fn App() -> impl IntoView {
     let kb = Kb::new();
     provide_context(kb);
-    let viewer_data = LocalResource::new(|| async { data::fetch_viewer_bundle(BUILD).await });
-    provide_context(ViewerData(viewer_data));
-    let ungeskriptet_data =
-        LocalResource::new(|| async { data::fetch_ungeskriptet_bundle(BUILD).await });
-    provide_context(UngeskriptetData(ungeskriptet_data));
     let Router(route) = Router::start();
     provide_context(Router(route));
+    let need_rz = RwSignal::new(false);
+    let need_ug = RwSignal::new(false);
+    Effect::new(move |_| match route.get() {
+        Route::Ungeskriptet | Route::UngeskriptetPerson(_) => need_ug.set(true),
+        Route::About => {
+            need_rz.set(true);
+            need_ug.set(true);
+        }
+        _ => need_rz.set(true),
+    });
+    let viewer_data = LocalResource::new(move || {
+        let go = need_rz.get();
+        async move {
+            if go {
+                data::fetch_viewer_bundle(BUILD).await
+            } else {
+                Err(String::new())
+            }
+        }
+    });
+    provide_context(ViewerData(viewer_data));
+    let ungeskriptet_data = LocalResource::new(move || {
+        let go = need_ug.get();
+        async move {
+            if go {
+                data::fetch_ungeskriptet_bundle(BUILD).await
+            } else {
+                Err(String::new())
+            }
+        }
+    });
+    provide_context(UngeskriptetData(ungeskriptet_data));
     let selected = RwSignal::new(None::<String>);
     provide_context(Selection(selected));
     install_select_callback(selected);
@@ -106,20 +133,30 @@ fn App() -> impl IntoView {
         <footer class="site-footer">
             <div>
                 {move || {
-                    let t = viewer_data
-                        .get()
-                        .and_then(Result::ok)
-                        .map(|b| b.tables)
-                        .unwrap_or_else(|| kb.tables.get());
+                    let is_ug = matches!(route.get(), Route::Ungeskriptet | Route::UngeskriptetPerson(_));
+                    let t = if is_ug {
+                        ungeskriptet_data
+                            .get()
+                            .and_then(Result::ok)
+                            .map(|b| b.tables)
+                            .unwrap_or_default()
+                    } else {
+                        viewer_data
+                            .get()
+                            .and_then(Result::ok)
+                            .map(|b| b.tables)
+                            .unwrap_or_else(|| kb.tables.get())
+                    };
                     let n = |k: &str| t.get(k).copied().unwrap_or(0);
+                    let label = if is_ug { "{ungeskriptet}: " } else { "Ronzheimer: " };
                     view! {
                         <span>{format!(
-                            "{} Gäste · {} Folgen · {} Auftritte · {} Bewertungen · {} Positionen",
-                            n("person"), n("episode"), n("appeared_in"), n("assessment"), n("stance")
+                            "{label}{} Gäste · {} Folgen · {} Auftritte · {} Positionen",
+                            n("person"), n("episode"), n("appeared_in"), n("stance")
                         )}</span>
                     }
                 }}
-                " · Datenstand 7. Dezember 2026 · "
+                " · Datenstand 9. Dezember 2026 · "
                 <a href=href(&Route::About)>"Methode und Grenzen"</a>
             </div>
             <div class="fine">
@@ -135,18 +172,26 @@ fn App() -> impl IntoView {
 fn LoadStatus() -> impl IntoView {
     let kb = expect_context::<Kb>();
     let vd = expect_context::<ViewerData>();
+    let ud = expect_context::<UngeskriptetData>();
+    let Router(route) = expect_context::<Router>();
     move || match kb.status.get() {
-        Status::Idle => match vd.0.get() {
-            Some(Ok(b)) => view! {
-                <div class="status ready">{format!("{} Gäste · bereit", b.people.len())}</div>
+        Status::Idle => {
+            let active = match route.get() {
+                Route::Ungeskriptet | Route::UngeskriptetPerson(_) => ud.0.get(),
+                _ => vd.0.get(),
+            };
+            match active {
+                Some(Ok(b)) => view! {
+                    <div class="status ready">{format!("{} Gäste · bereit", b.people.len())}</div>
+                }
+                .into_any(),
+                Some(Err(e)) if !e.is_empty() => {
+                    view! { <div class="status failed">{format!("Laden fehlgeschlagen: {e}")}</div> }
+                        .into_any()
+                }
+                _ => view! { <div class="status loading">"Gästekarte lädt …"</div> }.into_any(),
             }
-            .into_any(),
-            Some(Err(e)) => {
-                view! { <div class="status failed">{format!("Laden fehlgeschlagen: {e}")}</div> }
-                    .into_any()
-            }
-            None => view! { <div class="status loading">"Gästekarte lädt …"</div> }.into_any(),
-        },
+        }
         Status::Loading(p) if p.file == "wasm" => view! {
             <div class="status loading" title="SurrealDB WebAssembly-Engine wird geladen">
                 <span>"SurrealDB-Engine lädt …"</span>
@@ -194,33 +239,32 @@ fn About() -> impl IntoView {
 
             <h2>"Was hier steht"</h2>
             <p>
-                "Grundlage sind 714 Folgen aus dem offiziellen RSS-Feed (2025 und 2026) und 307 Personen, die darin "
-                "als Gäste auftreten, mit 588 Auftritten. Für jede Person wurde im Web recherchiert, wie sie "
-                "politisch einzuordnen ist. Das Ergebnis steht in der SurrealDB-Datenbank "
-                <code>"db/ronzheimer.db"</code>" und wird auf dieser Seite in den Browser geladen."
+                "Die Gästekarte erfasst zwei deutsche Politik- und Gesellschaftspodcasts im Zeitraum 2025/2026 auf derselben "
+                "dreiachsigen Skala: "<b>"RONZHEIMER."</b>" (Paul Ronzheimer & Filipp Piatov: 714 Folgen, 307 Gäste, 588 Auftritte) "
+                "sowie "<b>"{ungeskriptet}"</b>" (Ben Berndt: 249 Folgen, 198 Gäste, 256 Auftritte; 12 Gäste traten in beiden Podcasts auf). "
+                "Alle 493 Personen, 963 Folgen, Bewertungen und belegten Einzelpositionen (Stances) liegen vereint in einer "
+                "SurrealDB-Datenbank, die im Notizbuch direkt im Browser abgefragt werden kann."
             </p>
 
             <h2>"Die drei Achsen"</h2>
             <p>"Jede Achse läuft kontinuierlich von −2,0 bis +2,0 (auf eine Nachkommastelle kalibriert). 0,0 ist die Mitte; "<code>"NONE"</code>" heißt, dass sich die Position nicht belegen ließ."</p>
             <ul class="axis-help wide">
-                <li><b>"Links ↔ Rechts"</b>" — wirtschafts- und gesellschaftspolitische Gesamtposition, −2 links, +2 rechts."</li>
-                <li><b>"Liberal ↔ Autoritär"</b>" — −2 liberal, +2 autoritär bzw. ordnungsorientiert."</li>
-                <li><b>"Kollektivistisch ↔ Individualistisch"</b>" — −2 kollektivistisch, +2 individualistisch, vor allem Wirtschaft und Soziales."</li>
+                <li><b>"Links ↔ Rechts"</b>" — wirtschafts- und gesellschaftspolitische Gesamtposition, −2,0 links, +2,0 rechts."</li>
+                <li><b>"Liberal ↔ Autoritär"</b>" — −2,0 liberal, +2,0 autoritär bzw. ordnungsorientiert (+1,0 heißt ordnungsorientiert, nicht demokratiefeindlich)."</li>
+                <li><b>"Kollektivistisch ↔ Individualistisch"</b>" — −2,0 kollektivistisch, +2,0 individualistisch, vor allem Wirtschaft und Soziales."</li>
             </ul>
             <p class="small muted">
                 "Außen- und Sicherheitspolitik ist keine eigene Achse. Sie ist ein Faktor, der in die drei Achsen "
-                "einfließt, wo er für die Einordnung aussagekräftig ist: Wer etwa Bündnisse und Völkerrecht "
-                "grundsätzlich infrage stellt, kann auf der liberal–autoritären Achse anders liegen als jemand, "
-                "der Menschenrechte und multilaterale Institutionen betont."
+                "einfließt, wo er für die Einordnung aussagekräftig ist; sonstige außen- und innenpolitische "
+                "Aussagen stehen als belegte Einzelpositionen (Stances) im jeweiligen Dossier."
             </p>
+
+            <h2>"Qualitätssicherung & Blind-Audit"</h2>
             <p>
-                "Die drei Achsen sind empirisch gekoppelt. Bei den 24 vollständig eingeordneten Gästen korrelieren "
-                "links–rechts und liberal–autoritär mit r = 0,82, links–rechts und kollektivistisch–individualistisch "
-                "mit r = 0,71, die beiden übrigen mit r = 0,65. Die erste Hauptkomponente erklärt 82 % der Varianz und "
-                "liegt fast genau auf der Diagonalen. Die sichtbare Diagonale in der Punktwolke ist deshalb kein "
-                "Darstellungsfehler: Rechte Einordnungen gehen in dieser Runde häufig mit autoritären und "
-                "individualistischen Einordnungen einher — und umgekehrt. Wer die Achsen unabhängig auswerten will, "
-                "kann das im Notizbuch tun."
+                "Alle eingeordneten Gäste beider Podcasts wurden nach der Recherche einem unabhängigen "<b>"Blind-Audit"</b>" unterzogen "
+                "(Recherche-Agenten ohne Einsicht in bestehende Werte oder Belege). Die Übereinstimmung lag über alle Achsen bei "
+                "r = 0,95–0,99 (mittlere Abweichung 0,11–0,20 Punkte, ohne systematischen Bias); alle größeren Abweichungen wurden "
+                "anhand von Primärquellen abgeglichen und dokumentiert."
             </p>
 
             <h2>"Wie die Einordnung entsteht"</h2>
@@ -243,19 +287,17 @@ fn About() -> impl IntoView {
 
             <h2>"Was hier fehlt"</h2>
             <ul>
-                <li>"Nur 30 der 307 Gäste haben alle drei Achsen. Nur sie erscheinen im 3D-Raum; auf den drei 2D-Projektionen sind alle Gäste mit dem jeweiligen Achsenpaar sichtbar, alle übrigen über Suche, Filter und die Gästeliste."</li>
-                <li>"Fehlende Werte werden nie als 0 behandelt."</li>
-                <li>"Außen- und Sicherheitspolitik ist keine eigene Achse, sondern ein Faktor für die drei Achsen, wo sie aussagekräftig ist. Weitere außen- und innenpolitische Einzelaussagen stehen als belegte Positionen (Stances) im Dossier."</li>
+                <li>"Nicht jeder Gast hat alle drei Achsen (31 von 307 bei Ronzheimer, 39 von 198 bei {ungeskriptet}). Auf den drei 2D-Projektionen erscheinen alle Gäste mit dem jeweiligen Achsenpaar; alle übrigen sind über Suche, Filter und die Gästeliste erreichbar."</li>
+                <li>"Fehlende Werte werden nie als 0,0 behandelt."</li>
                 <li>"Ein Podcast-Gast zu sein, heißt nicht, dass jemand zu jedem Thema spricht. Die Achsen fassen zusammen, was öffentlich belegt ist."</li>
             </ul>
 
             <h2>"Technik"</h2>
             <p>
-                "Diese Seite ist statisch. SurrealDB 3.3 läuft als WebAssembly in einem Web-Worker, lädt den Korpus "
-                "beim Besuch in den Arbeitsspeicher und wird danach für Gäste schreibgeschützt versiegelt. "
-                "Das Notizbuch führt echtes SurrealQL gegen diese In-Memory-Datenbank aus; die Punktwolke zeichnet "
-                "Plotly. Kein Server sieht deine Abfragen. Gebaut mit Leptos, nach dem Vorbild des "
-                "Omdurman-Archivs und des bavovniatko-Explorers."
+                "Diese Seite ist reines Static Hosting. Karte und Dossiers laden direkt aus kompakten JSON-Bundles "
+                "(ohne Wartezeit auf WebAssembly); für das Notizbuch startet SurrealDB 3.3 als WebAssembly in einem "
+                "Web-Worker und wird schreibgeschützt versiegelt. Die Diagramme zeichnet Plotly (gl3d-Teilpaket). "
+                "Kein Server sieht deine Abfragen. Gebaut mit Leptos."
             </p>
             <h2>"Datenstand"</h2>
             <div class="chips wide">

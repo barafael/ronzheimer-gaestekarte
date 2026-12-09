@@ -113,6 +113,7 @@ fn plot_point(p: &Person) -> PlotPoint {
 }
 
 fn render_cloud(
+    el: &web_sys::HtmlDivElement,
     points: &[PlotPoint],
     mode: &'static str,
     selected: Option<String>,
@@ -134,8 +135,9 @@ fn render_cloud(
         selected,
     })
     .unwrap_or_else(|_| "{}".into());
-    let _ = f.call2(
+    let _ = f.call3(
         &JsValue::NULL,
+        el.as_ref(),
         &JsValue::from_str(&points),
         &JsValue::from_str(&opts),
     );
@@ -226,8 +228,8 @@ pub fn Viewer(#[prop(default = Podcast::Ronzheimer)] podcast: Podcast) -> impl I
         let sel = selection.0.get();
         let jit = jitter.get();
         let lbl = labels.get();
-        if cloud_ref2.get().is_some() {
-            render_cloud(&v.points, m, sel, jit, lbl);
+        if let Some(el) = cloud_ref2.get() {
+            render_cloud(&el, &v.points, m, sel, jit, lbl);
         }
     });
 
@@ -246,7 +248,7 @@ pub fn Viewer(#[prop(default = Podcast::Ronzheimer)] podcast: Podcast) -> impl I
         Podcast::Ungeskriptet => (
             "{ungeskriptet} — 198 Gäste",
             "Politische Einordnung der Gäste von Ben Berndt ({ungeskriptet}, 2025/2026) auf denselben drei Achsen — unabhängig recherchiert und blind-auditiert.",
-            false,
+            true,
         ),
     };
 

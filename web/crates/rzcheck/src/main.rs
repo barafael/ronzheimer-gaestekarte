@@ -52,11 +52,11 @@ async fn main() {
         println!("  {t:<12} {n}");
     }
     let expected = [
-        ("person", 307u64),
-        ("episode", 714),
-        ("appeared_in", 588),
-        ("assessment", 921),
-        ("stance", 1436),
+        ("person", 493u64),
+        ("episode", 963),
+        ("appeared_in", 844),
+        ("assessment", 1107),
+        ("stance", 1716),
     ];
     for (t, n) in expected {
         if tables.get(t).copied() != Some(n) {
@@ -132,7 +132,7 @@ async fn main() {
         .and_then(|v| v.get("n"))
         .and_then(|v| v.as_u64())
         .unwrap_or(0);
-    if n != 307 {
+    if n != 493 {
         fail(&format!("Personenzahl nach Schreibversuchen: {n}"));
     }
     println!("fertig: {n} Personen unverändert.");

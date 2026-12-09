@@ -6,8 +6,8 @@ from sdb import query
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
-# --- Gast-Erkennung (wie in build.py) ---
-src = open(os.path.join(HERE, 'build.py')).read()
+# --- Gast-Erkennung (wie in archive/r1/build.py) ---
+src = open(os.path.join(HERE, 'archive', 'r1', 'build.py')).read()
 ns = {}
 exec(src.split('years={')[0].replace("r=ET.parse(sys.argv[1]).getroot()", "r=None"), ns)
 extra, norm, HOST = ns['extra'], ns['norm'], ns['HOST']

@@ -66,4 +66,12 @@ pub const GALLERY: &[(&str, &str)] = &[
         "Belegte Positionen zu Ukraine und Russland",
         "SELECT person.name AS gast, position, date, source\nFROM stance\nWHERE round = \"web_r3\" AND topic = \"ukraine_russland\"\nORDER BY date DESC\nLIMIT 20;",
     ),
+    (
+        "Gäste in beiden Podcasts (Ronzheimer & {ungeskriptet})",
+        "SELECT name, lr, la, ki, confidence\nFROM person\nWHERE count(->appeared_in->episode[WHERE podcast = \"ronzheimer\"]) > 0\n  AND count(->appeared_in->episode[WHERE podcast = \"ungeskriptet\"]) > 0\nORDER BY name;",
+    ),
+    (
+        "Folgen pro Podcast im Korpus",
+        "SELECT podcast, count() AS folgen\nFROM episode\nGROUP BY podcast;",
+    ),
 ];
